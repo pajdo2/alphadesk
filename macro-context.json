@@ -1,74 +1,150 @@
 {
     "dxy":  103.6,
-    "changeSummary":  "Fear & Greed gotovo nepromijenjen (12→13), DXY stabilan na 103.6, BTC dominacija blago pala s 59.3% na 58.8% uz nastavak ETF odljeva i bearish makro okoline.",
-    "lastUpdated":  "2026-11-17T17:00:00Z",
+    "changeSummary":  "BTC dominance porasla s 58.8% na 59.3%, ETF odljev trend zaustavljen i Rusija otvorila retail pristup kriptovalutama kao novi pozitivni katalizatori, dok F&G ostaje na 13 (ekstremni strah) a DXY stabilan na 103.6.",
+    "lastUpdated":  "2026-11-17T20:00:00Z",
     "warnings":  {
-                     "ACT":  [],
-                     "MEME":  [],
-                     "ANIME":  [],
+                     "ACT":  [
+
+                             ],
+                     "MEME":  [
+
+                              ],
+                     "ANIME":  [
+
+                               ],
                      "XRP":  [
-                                 "Testira donju podršku, rizik daljnjeg pada u prosincu"
+                                 "XRP testira niže razine podrške"
                              ],
-                     "BNB":  [],
-                     "SUI":  [],
-                     "AVAX":  [],
-                     "PENGU":  [],
-                     "BOME":  [],
-                     "DOGS":  [],
-                     "NOT":  [],
-                     "PEOPLE":  [],
-                     "SOL":  [],
-                     "ADA":  [],
-                     "PNUT":  [],
-                     "AIXBT":  [],
+                     "BNB":  [
+                                 "Binance hack wallets aktivni - rizik za sentiment"
+                             ],
+                     "SUI":  [
+
+                             ],
+                     "AVAX":  [
+
+                              ],
+                     "PENGU":  [
+
+                               ],
+                     "BOME":  [
+
+                              ],
+                     "DOGS":  [
+
+                              ],
+                     "NOT":  [
+
+                             ],
+                     "PEOPLE":  [
+
+                                ],
+                     "SOL":  [
+
+                             ],
+                     "ADA":  [
+
+                             ],
+                     "PNUT":  [
+
+                              ],
+                     "AIXBT":  [
+
+                               ],
                      "ETH":  [
-                                 "NK haker pomiče $137M ETH, rizik od masovne prodaje"
+                                 "74,881 ETH premješteno iz Binance hacka ($137M)",
+                                 "ETH na višemjesečnom minimumu"
                              ],
-                     "LINK":  [],
-                     "PUMP":  [],
-                     "TRUMP":  [],
+                     "LINK":  [
+
+                              ],
+                     "PUMP":  [
+
+                              ],
+                     "TRUMP":  [
+
+                               ],
                      "BTC":  [
-                                 "ETF odljevi nastavljaju, BTC drži $64k uz jak pritisak"
+                                 "BTC ETF odljevi $2.1B u studenom",
+                                 "Prosincanske Fed rate hike šanse 92%"
                              ]
                  },
-    "sp500Ret5d":  -1.9,
+    "sp500Ret5d":  -1.8,
     "fearGreed":  13,
     "macroPenalty":  0,
     "catalysts":  {
-                      "ACT":  [],
-                      "MEME":  [],
-                      "ANIME":  [],
+                      "ACT":  [
+
+                              ],
+                      "MEME":  [
+
+                               ],
+                      "ANIME":  [
+
+                                ],
                       "XRP":  [
-                                  "Zahtjev za spaljivanje 31.1B tokena — potencijalni bullish"
+                                  "XRP kitovi kupili $127M na Binanceu ispod $1"
                               ],
-                      "BNB":  [],
-                      "SUI":  [],
-                      "AVAX":  [],
-                      "PENGU":  [],
-                      "BOME":  [],
-                      "DOGS":  [],
-                      "NOT":  [],
-                      "PEOPLE":  [],
+                      "BNB":  [
+
+                              ],
+                      "SUI":  [
+
+                              ],
+                      "AVAX":  [
+
+                               ],
+                      "PENGU":  [
+
+                                ],
+                      "BOME":  [
+
+                               ],
+                      "DOGS":  [
+
+                               ],
+                      "NOT":  [
+
+                              ],
+                      "PEOPLE":  [
+
+                                 ],
                       "SOL":  [
-                                  "Bitwise bull case: SOL $1,100 do 2031 — tokenizacija"
+                                  "Zelle integrira SOL za ZelleUSD stablecoin i plaćanja",
+                                  "Solana Foundation preuzima CoinGecko"
                               ],
-                      "ADA":  [],
-                      "PNUT":  [],
-                      "AIXBT":  [],
+                      "ADA":  [
+
+                              ],
+                      "PNUT":  [
+
+                               ],
+                      "AIXBT":  [
+
+                                ],
                       "ETH":  [
-                                  "Kitovi akumuliraju 82k ETH na padu"
+                                  "Rusija otvara retail pristup ETH putem licenciranih posrednika"
                               ],
-                      "LINK":  [],
-                      "PUMP":  [],
-                      "TRUMP":  [],
-                      "BTC":  []
+                      "LINK":  [
+
+                               ],
+                      "PUMP":  [
+
+                               ],
+                      "TRUMP":  [
+                                    "Trump imenuje nove čelnike SEC-a i CFTC-a"
+                                ],
+                      "BTC":  [
+                                  "CFTC odobrio prvu blockchain burzu i klirinšku kuću",
+                                  "ETF odljevi zaustavljeni, oporavak moguć"
+                              ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
                            "ACT":  0,
                            "MEME":  0,
                            "ANIME":  0,
-                           "XRP":  -1,
+                           "XRP":  1,
                            "BNB":  -1,
                            "SUI":  0,
                            "AVAX":  0,
@@ -77,19 +153,19 @@
                            "DOGS":  0,
                            "NOT":  0,
                            "PEOPLE":  0,
-                           "SOL":  1,
+                           "SOL":  2,
                            "ADA":  0,
                            "PNUT":  0,
                            "AIXBT":  0,
                            "ETH":  -1,
                            "LINK":  0,
                            "PUMP":  0,
-                           "TRUMP":  0,
-                           "BTC":  -2
+                           "TRUMP":  1,
+                           "BTC":  0
                        },
-    "aiSummary":  "DXY ostaje stabilan na 103.6, ali indeks straha i pohlepe zadržava razinu ekstremnog straha (13), BTC se drži oko $64,800 pod pritiskom ETF odljeva i bearish makro signala uz S&P pad od 1.9% na tjednoj razini. Oporavak je moguć jedino ako BTC čvrsto zadrži podršku iznad $62k-$64k, bez novih hawkish signala Feda ili eskalacije makro rizika.",
+    "aiSummary":  "DXY se zadržava stabilno na 103.6 uz rastuće tržišne šanse za Fedovo povišenje kamatnih stopa u prosincu (92%), dok indeks straha i pohlepe ostaje u zoni ekstremnog straha (13) što potvrđuje naglašen bearish sentiment. BTC konsolidira između $64k i $65k, odbijen pri otporu od $65k, no kraj negativnog trenda ETF odljeva i Rusijino otvaranje retail pristupa BTC/ETH/USDT mogu signalizirati kratkoročno dno. Oporavak tržišta ostaje uvjetovan Fed pivotom ili čvrstim zadržavanjem BTC-a iznad $65k uz smanjenje makro pritisaka.",
     "warActive":  false,
-    "btcDom":  58.8,
-    "stableDom":  7.2,
+    "btcDom":  59.3,
+    "stableDom":  13.1,
     "oil":  85.2
 }
