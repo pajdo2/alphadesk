@@ -1,167 +1,95 @@
 {
     "dxy":  103.6,
-    "changeSummary":  "Ispravljen macroPenalty na 0 (min. granica), BTC četveromjesečni minimum $64.8k, F&G=12 ekstremni strah.",
-    "lastUpdated":  "2026-11-17T14:00:00Z",
+    "changeSummary":  "Fear & Greed gotovo nepromijenjen (12→13), DXY stabilan na 103.6, BTC dominacija blago pala s 59.3% na 58.8% uz nastavak ETF odljeva i bearish makro okoline.",
+    "lastUpdated":  "2026-11-17T17:00:00Z",
     "warnings":  {
-                     "ACT":  [
-                             "Ekstremni strah, meme tokeni visoki rizik"
-                             ],
-                     "MEME":  [
-                              "Ekstremni strah, meme tokeni visoki rizik"
-                              ],
-                     "ANIME":  [
-                               "Mala kap., visok rizik u bear tržištu"
-                               ],
+                     "ACT":  [],
+                     "MEME":  [],
+                     "ANIME":  [],
                      "XRP":  [
-                             "Testira donju granicu podrške (Bollinger)"
+                                 "Testira donju podršku, rizik daljnjeg pada u prosincu"
                              ],
-                     "BNB":  [
-
-                             ],
-                     "SUI":  [
-
-                             ],
-                     "AVAX":  [
-                              "Bear sentiment, nema katalitičkih vijesti"
-                              ],
-                     "PENGU":  [
-                               "NFT meme token - visok rizik, ekstremni strah"
-                               ],
-                     "BOME":  [
-                              "Meme token u ekstremnom strahu, visok rizik"
-                              ],
-                     "DOGS":  [
-                              "Meme token - visok rizik u ekstremnom strahu"
-                              ],
-                     "NOT":  [
-                             "Telegram meme token pod prodajnim pritiskom"
-                             ],
-                     "PEOPLE":  [
-                                "Mala kapitalizacija, visok rizik"
-                                ],
-                     "SOL":  [
-
-                             ],
-                     "ADA":  [
-
-                             ],
-                     "PNUT":  [
-                              "Meme token - visok rizik u ekstremnom strahu"
-                              ],
-                     "AIXBT":  [
-
-                               ],
+                     "BNB":  [],
+                     "SUI":  [],
+                     "AVAX":  [],
+                     "PENGU":  [],
+                     "BOME":  [],
+                     "DOGS":  [],
+                     "NOT":  [],
+                     "PEOPLE":  [],
+                     "SOL":  [],
+                     "ADA":  [],
+                     "PNUT":  [],
+                     "AIXBT":  [],
                      "ETH":  [
-                             "$399M ETF odljevi tjedno, prodajni pritisak"
+                                 "NK haker pomiče $137M ETH, rizik od masovne prodaje"
                              ],
-                     "LINK":  [
-
-                              ],
-                     "PUMP":  [
-                              "Meme token - visok rizik u ekstremnom strahu"
-                              ],
-                     "TRUMP":  [
-
-                               ],
+                     "LINK":  [],
+                     "PUMP":  [],
+                     "TRUMP":  [],
                      "BTC":  [
-                             "F&G=12, BTC četveromjes. minimum, $1B ETF odljevi"
+                                 "ETF odljevi nastavljaju, BTC drži $64k uz jak pritisak"
                              ]
                  },
-    "sp500Ret5d":  -1.5,
-    "fearGreed":  12,
+    "sp500Ret5d":  -1.9,
+    "fearGreed":  13,
     "macroPenalty":  0,
     "catalysts":  {
-                      "ACT":  [
-
-                              ],
-                      "MEME":  [
-
-                               ],
-                      "ANIME":  [
-
-                                ],
+                      "ACT":  [],
+                      "MEME":  [],
+                      "ANIME":  [],
                       "XRP":  [
-
+                                  "Zahtjev za spaljivanje 31.1B tokena — potencijalni bullish"
                               ],
-                      "BNB":  [
-
-                              ],
-                      "SUI":  [
-
-                              ],
-                      "AVAX":  [
-
-                               ],
-                      "PENGU":  [
-
-                                ],
-                      "BOME":  [
-
-                               ],
-                      "DOGS":  [
-
-                               ],
-                      "NOT":  [
-
-                              ],
-                      "PEOPLE":  [
-
-                                 ],
+                      "BNB":  [],
+                      "SUI":  [],
+                      "AVAX":  [],
+                      "PENGU":  [],
+                      "BOME":  [],
+                      "DOGS":  [],
+                      "NOT":  [],
+                      "PEOPLE":  [],
                       "SOL":  [
-
+                                  "Bitwise bull case: SOL $1,100 do 2031 — tokenizacija"
                               ],
-                      "ADA":  [
-
-                              ],
-                      "PNUT":  [
-
-                               ],
-                      "AIXBT":  [
-
-                                ],
+                      "ADA":  [],
+                      "PNUT":  [],
+                      "AIXBT":  [],
                       "ETH":  [
-                              "Kitovi kupuju dip, cijena ~$1,800"
+                                  "Kitovi akumuliraju 82k ETH na padu"
                               ],
-                      "LINK":  [
-
-                               ],
-                      "PUMP":  [
-
-                               ],
-                      "TRUMP":  [
-                                "Trump imenuje SEC i CFTC nominacije"
-                                ],
-                      "BTC":  [
-                              "Backpack CFTC suglasnost; HK širi crypto licenciranje"
-                              ]
+                      "LINK":  [],
+                      "PUMP":  [],
+                      "TRUMP":  [],
+                      "BTC":  []
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
-                           "ACT":  -1,
-                           "MEME":  -1,
-                           "ANIME":  -1,
+                           "ACT":  0,
+                           "MEME":  0,
+                           "ANIME":  0,
                            "XRP":  -1,
-                           "BNB":  0,
+                           "BNB":  -1,
                            "SUI":  0,
-                           "AVAX":  -1,
-                           "PENGU":  -1,
-                           "BOME":  -1,
-                           "DOGS":  -1,
-                           "NOT":  -1,
-                           "PEOPLE":  -1,
-                           "SOL":  0,
+                           "AVAX":  0,
+                           "PENGU":  0,
+                           "BOME":  0,
+                           "DOGS":  0,
+                           "NOT":  0,
+                           "PEOPLE":  0,
+                           "SOL":  1,
                            "ADA":  0,
-                           "PNUT":  -1,
+                           "PNUT":  0,
                            "AIXBT":  0,
-                           "ETH":  0,
+                           "ETH":  -1,
                            "LINK":  0,
-                           "PUMP":  -1,
-                           "TRUMP":  1,
-                           "BTC":  -1
+                           "PUMP":  0,
+                           "TRUMP":  0,
+                           "BTC":  -2
                        },
-    "aiSummary":  "DXY se drži na 103.6, pritisak na kripto umjeren ali Fed signalizira mogući porast kamatnih stopa u prosincu što povećava rizik pada. Indeks straha i pohlepe ostaje na ekstremnih 12, BTC doseže četveromjesečni minimum oko $64,800 uz $1B+ tjednih ETF odljeva i S&P padom od 1.92% danas. Oporavak je moguć samo ako BTC čvrsto zadrži razinu $62k-$64k bez eskalacije Fedovih hawkish signala.",
+    "aiSummary":  "DXY ostaje stabilan na 103.6, ali indeks straha i pohlepe zadržava razinu ekstremnog straha (13), BTC se drži oko $64,800 pod pritiskom ETF odljeva i bearish makro signala uz S&P pad od 1.9% na tjednoj razini. Oporavak je moguć jedino ako BTC čvrsto zadrži podršku iznad $62k-$64k, bez novih hawkish signala Feda ili eskalacije makro rizika.",
     "warActive":  false,
-    "btcDom":  59.3,
-    "stableDom":  8.0,
-    "oil":  73.0
+    "btcDom":  58.8,
+    "stableDom":  7.2,
+    "oil":  85.2
 }
