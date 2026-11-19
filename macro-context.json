@@ -1,19 +1,19 @@
 {
-    "dxy":  103.8,
-    "changeSummary":  "Sitni pad indeksa straha s 11 na 10 i blaga korekcija BTC dominacije s 59.3% na 59.0% potvrđuju nastavak bear trenda bez značajnih promjena u makro slici.",
-    "lastUpdated":  "2026-11-19T16:00:00Z",
+    "dxy":  103.81,
+    "changeSummary":  "Aktiviran warActive signal zbog napada na brodove u Hormuškom tjesnacu podiže macroPenalty na 1, dok DXY stagnira na 103.81, indeks straha blago raste s 10 na 11, a BTC dominacija pada na 58.93%.",
+    "lastUpdated":  "2026-11-19T18:00:00Z",
     "warnings":  {
                      "ACT":  [
 
                              ],
                      "MEME":  [
-                               "Ekstremni strah (FG=10); meme coini pod pritiskom"
+
                               ],
                      "ANIME":  [
 
                                ],
                      "XRP":  [
-                               "XRP izgubio $1 razinu; medvjeđi pritisak"
+                                 "XRP na višemjesečnom minimumu ispod $1"
                              ],
                      "BNB":  [
 
@@ -28,7 +28,7 @@
 
                                ],
                      "BOME":  [
-                               "High-risk meme; ekstremni strah, visok rizik"
+
                               ],
                      "DOGS":  [
 
@@ -40,19 +40,19 @@
 
                                 ],
                      "SOL":  [
-
+                                 "CoinShares prodao 50% SOL treasury"
                              ],
                      "ADA":  [
 
                              ],
                      "PNUT":  [
-                               "High-risk small cap; bear tržište, visok rizik"
+
                               ],
                      "AIXBT":  [
 
                                ],
                      "ETH":  [
-                               "ETF odljevi $39.8M (18.11); ETH ispod $1800"
+                                 "CoinShares prodao sve ETH treasury za $19M"
                              ],
                      "LINK":  [
 
@@ -61,15 +61,15 @@
 
                               ],
                      "TRUMP":  [
-                                "Regulatorni rizik od novog vladinog programa"
+
                                ],
                      "BTC":  [
-                               "ETF odljevi $307M (18.11); BTC -12% tjedno"
+                                 "ETF odljevi $306M, BTC pada ispod $63k"
                              ]
                  },
-    "sp500Ret5d":  -1.5,
-    "fearGreed":  10,
-    "macroPenalty":  0,
+    "sp500Ret5d":  -3.15,
+    "fearGreed":  11,
+    "macroPenalty":  1,
     "catalysts":  {
                       "ACT":  [
 
@@ -81,10 +81,10 @@
 
                                 ],
                       "XRP":  [
-                                "XRP holiday season bullish predikcija (Uphold)"
+
                               ],
                       "BNB":  [
-                                "OKX/KuCoin tokenized stocks listing"
+                                  "Binance dobio sudski nalog vs hakere $6.5B"
                               ],
                       "SUI":  [
 
@@ -129,39 +129,39 @@
 
                                ],
                       "TRUMP":  [
-                                 "Trump Threat Disruption Center → kripto suradnja"
+
                                 ],
                       "BTC":  [
-                                "Tokenized stocks na OKX/KuCoin → volumen"
+
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
                            "ACT":  -1,
-                           "MEME":  -2,
+                           "MEME":  -1,
                            "ANIME":  -1,
-                           "XRP":  -1,
-                           "BNB":  0,
+                           "XRP":  -2,
+                           "BNB":  1,
                            "SUI":  -1,
                            "AVAX":  -1,
                            "PENGU":  -1,
-                           "BOME":  -2,
+                           "BOME":  -1,
                            "DOGS":  -1,
                            "NOT":  -1,
                            "PEOPLE":  -1,
                            "SOL":  -1,
                            "ADA":  -1,
-                           "PNUT":  -2,
+                           "PNUT":  -1,
                            "AIXBT":  -1,
                            "ETH":  -2,
                            "LINK":  -1,
                            "PUMP":  -1,
-                           "TRUMP":  0,
-                           "BTC":  -2
+                           "TRUMP":  -1,
+                           "BTC":  -1
                        },
-    "aiSummary":  "DXY ostaje povišen oko 103.8 uz FOMC minute koje gotovo sigurno potvrđuju Fedovo povišenje kamatnih stopa u prosincu, dok indeks straha i pohlepe pada na 10 — najniža razina ovog ciklusa i signal ekstremnog straha. BTC konsolidira oko $63k uz ETF odljeve od $307M u jednom danu i tjedni pad od 12%, dok ETH klizi ispod $1800 uz dodatnih $39.8M odljeva i XRP gubi ključnu $1 razinu. Oporavak ostaje uvjetovan Fed pivotom ili čvrstim institucionalnim kupovnim pritiskom, a kratkoročni rizik daljnjih likvidacija visok je bez makroekonomskog okidača.",
-    "warActive":  false,
-    "btcDom":  59.0,
-    "stableDom":  8.5,
-    "oil":  85.0
+    "aiSummary":  "DXY ostaje stabilan na 103.81 dok FOMC minute gotovo sigurno potvrđuju povišenje kamatnih stopa u prosincu, a indeks straha i pohlepe ostaje na 11 što označava ekstremni strah. BTC konsolidira ispod $64k uz ETF odljeve od $306M i tjedni pad S&P500 od 3.15%, dok ETH klizi ispod $1800 uslijed institucionalnih prodaja, a napadi u Hormuškom tjesnacu aktiviraju warActive signal i povećavaju geopolitičku nesigurnost. Oporavak kripto tržišta ostaje uvjetovan Fed pivotom koji nije u izgledu, uz povišen makro rizik.",
+    "warActive":  true,
+    "btcDom":  58.93,
+    "stableDom":  10.0,
+    "oil":  83.27
 }
