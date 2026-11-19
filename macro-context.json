@@ -1,92 +1,90 @@
 {
-    "dxy":  103.9,
-    "changeSummary":  "Sentiment se pogoršao — F&G pao s 13 na 11, DXY blago ojačao na 103.9, BTC konsolidira ispod $63k uz kumulativne ETF odljeve od $2.6B i whale likvidacije dok S&P 500 pada -3.1% tjedno.",
-    "lastUpdated":  "2026-11-19T12:00:00Z",
+    "dxy":  103.8,
+    "changeSummary":  "Sitni pad indeksa straha s 11 na 10 i blaga korekcija BTC dominacije s 59.3% na 59.0% potvrđuju nastavak bear trenda bez značajnih promjena u makro slici.",
+    "lastUpdated":  "2026-11-19T16:00:00Z",
     "warnings":  {
                      "ACT":  [
-                             "FOMC signalizira povišenje kamata u prosincu"
+
                              ],
                      "MEME":  [
-
+                               "Ekstremni strah (FG=10); meme coini pod pritiskom"
                               ],
                      "ANIME":  [
-                               "FOMC signalizira povišenje kamata u prosincu"
+
                                ],
                      "XRP":  [
-                             "XRP izgubio razinu $1, kratkoročno bearish"
+                               "XRP izgubio $1 razinu; medvjeđi pritisak"
                              ],
                      "BNB":  [
-                             "FOMC signalizira povišenje kamata u prosincu"
+
                              ],
                      "SUI":  [
-                             "FOMC signalizira povišenje kamata u prosincu"
+
                              ],
                      "AVAX":  [
-                              "FOMC signalizira povišenje kamata u prosincu"
+
                               ],
                      "PENGU":  [
-                               "FOMC signalizira povišenje kamata u prosincu"
+
                                ],
                      "BOME":  [
-                              "FOMC signalizira povišenje kamata u prosincu"
+                               "High-risk meme; ekstremni strah, visok rizik"
                               ],
                      "DOGS":  [
-                              "FOMC signalizira povišenje kamata u prosincu"
+
                               ],
                      "NOT":  [
-                             "FOMC signalizira povišenje kamata u prosincu"
+
                              ],
                      "PEOPLE":  [
-                                "FOMC signalizira povišenje kamata u prosincu"
+
                                 ],
                      "SOL":  [
-                             "FOMC signalizira povišenje kamata u prosincu"
+
                              ],
                      "ADA":  [
-                             "FOMC signalizira povišenje kamata u prosincu"
+
                              ],
                      "PNUT":  [
-                              "FOMC signalizira povišenje kamata u prosincu"
+                               "High-risk small cap; bear tržište, visok rizik"
                               ],
                      "AIXBT":  [
-                               "FOMC signalizira povišenje kamata u prosincu"
+
                                ],
                      "ETH":  [
-                             "Ethereum Foundation prodaje ETH, rizik pada",
-                             "Pad ispod $1800, bearish momentum nastavlja"
+                               "ETF odljevi $39.8M (18.11); ETH ispod $1800"
                              ],
                      "LINK":  [
-                              "FOMC signalizira povišenje kamata u prosincu"
+
                               ],
                      "PUMP":  [
-                              "FOMC signalizira povišenje kamata u prosincu"
+
                               ],
                      "TRUMP":  [
-                               "FOMC signalizira povišenje kamata u prosincu"
+                                "Regulatorni rizik od novog vladinog programa"
                                ],
                      "BTC":  [
-                             "ETF odljevi $2.6B u studenom, bear trend nastavlja",
-                             "6 kitova likvidirano za 618 BTC na Hyperliquid"
+                               "ETF odljevi $307M (18.11); BTC -12% tjedno"
                              ]
                  },
-    "sp500Ret5d":  -3.1,
-    "fearGreed":  11,
+    "sp500Ret5d":  -1.5,
+    "fearGreed":  10,
     "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
 
                               ],
                       "MEME":  [
-                               "GTA 6 lansiranje povećava interes za meme tokene"
+
                                ],
                       "ANIME":  [
 
                                 ],
                       "XRP":  [
-                              "Pozitivne prognoze za XRP u doba blagdana"
+                                "XRP holiday season bullish predikcija (Uphold)"
                               ],
                       "BNB":  [
-
+                                "OKX/KuCoin tokenized stocks listing"
                               ],
                       "SUI":  [
 
@@ -122,7 +120,7 @@
 
                                 ],
                       "ETH":  [
-                              "Kitovi akumuliraju ETH dok Ethereum Foundation prodaje"
+
                               ],
                       "LINK":  [
 
@@ -131,39 +129,39 @@
 
                                ],
                       "TRUMP":  [
-
+                                 "Trump Threat Disruption Center → kripto suradnja"
                                 ],
                       "BTC":  [
-
+                                "Tokenized stocks na OKX/KuCoin → volumen"
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
                            "ACT":  -1,
-                           "MEME":  1,
+                           "MEME":  -2,
                            "ANIME":  -1,
-                           "XRP":  0,
-                           "BNB":  -1,
+                           "XRP":  -1,
+                           "BNB":  0,
                            "SUI":  -1,
                            "AVAX":  -1,
                            "PENGU":  -1,
-                           "BOME":  -1,
+                           "BOME":  -2,
                            "DOGS":  -1,
                            "NOT":  -1,
                            "PEOPLE":  -1,
                            "SOL":  -1,
                            "ADA":  -1,
-                           "PNUT":  -1,
+                           "PNUT":  -2,
                            "AIXBT":  -1,
                            "ETH":  -2,
                            "LINK":  -1,
                            "PUMP":  -1,
-                           "TRUMP":  -1,
+                           "TRUMP":  0,
                            "BTC":  -2
                        },
-    "aiSummary":  "DXY je blago ojačao na 103.9 uz FOMC minute koje potvrđuju gotovo sigurno Fedovo povišenje kamatnih stopa u prosincu, dok indeks straha i pohlepe pada na 11 — razinu ekstremnog straha nižu od prijašnjeg tjedna. BTC konsolidira ispod $63k uz kumulativne ETF odljeve od $2.6B u studenom i whale likvidacije od 618 BTC na Hyperliquid, dok ETH klizi ispod $1800 uslijed prodaje od strane Ethereum Foundation. Oporavak tržišta ostaje uvjetovan Fed pivotom ili čvrstim makroekonomskim okidačem, uz kratkoročno visok rizik daljnjeg pada.",
+    "aiSummary":  "DXY ostaje povišen oko 103.8 uz FOMC minute koje gotovo sigurno potvrđuju Fedovo povišenje kamatnih stopa u prosincu, dok indeks straha i pohlepe pada na 10 — najniža razina ovog ciklusa i signal ekstremnog straha. BTC konsolidira oko $63k uz ETF odljeve od $307M u jednom danu i tjedni pad od 12%, dok ETH klizi ispod $1800 uz dodatnih $39.8M odljeva i XRP gubi ključnu $1 razinu. Oporavak ostaje uvjetovan Fed pivotom ili čvrstim institucionalnim kupovnim pritiskom, a kratkoročni rizik daljnjih likvidacija visok je bez makroekonomskog okidača.",
     "warActive":  false,
-    "btcDom":  59.3,
-    "stableDom":  8.0,
-    "oil":  85.5
+    "btcDom":  59.0,
+    "stableDom":  8.5,
+    "oil":  85.0
 }
