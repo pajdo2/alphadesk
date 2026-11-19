@@ -1,89 +1,89 @@
 {
-    "dxy":  103.6,
-    "changeSummary":  "BTC dominance porasla s 58.8% na 59.3%, ETF odljev trend zaustavljen i Rusija otvorila retail pristup kriptovalutama kao novi pozitivni katalizatori, dok F&G ostaje na 13 (ekstremni strah) a DXY stabilan na 103.6.",
-    "lastUpdated":  "2026-11-17T20:00:00Z",
+    "dxy":  103.9,
+    "changeSummary":  "Sentiment se pogoršao — F&G pao s 13 na 11, DXY blago ojačao na 103.9, BTC konsolidira ispod $63k uz kumulativne ETF odljeve od $2.6B i whale likvidacije dok S&P 500 pada -3.1% tjedno.",
+    "lastUpdated":  "2026-11-19T12:00:00Z",
     "warnings":  {
                      "ACT":  [
-
+                             "FOMC signalizira povišenje kamata u prosincu"
                              ],
                      "MEME":  [
 
                               ],
                      "ANIME":  [
-
+                               "FOMC signalizira povišenje kamata u prosincu"
                                ],
                      "XRP":  [
-                                 "XRP testira niže razine podrške"
+                             "XRP izgubio razinu $1, kratkoročno bearish"
                              ],
                      "BNB":  [
-                                 "Binance hack wallets aktivni - rizik za sentiment"
+                             "FOMC signalizira povišenje kamata u prosincu"
                              ],
                      "SUI":  [
-
+                             "FOMC signalizira povišenje kamata u prosincu"
                              ],
                      "AVAX":  [
-
+                              "FOMC signalizira povišenje kamata u prosincu"
                               ],
                      "PENGU":  [
-
+                               "FOMC signalizira povišenje kamata u prosincu"
                                ],
                      "BOME":  [
-
+                              "FOMC signalizira povišenje kamata u prosincu"
                               ],
                      "DOGS":  [
-
+                              "FOMC signalizira povišenje kamata u prosincu"
                               ],
                      "NOT":  [
-
+                             "FOMC signalizira povišenje kamata u prosincu"
                              ],
                      "PEOPLE":  [
-
+                                "FOMC signalizira povišenje kamata u prosincu"
                                 ],
                      "SOL":  [
-
+                             "FOMC signalizira povišenje kamata u prosincu"
                              ],
                      "ADA":  [
-
+                             "FOMC signalizira povišenje kamata u prosincu"
                              ],
                      "PNUT":  [
-
+                              "FOMC signalizira povišenje kamata u prosincu"
                               ],
                      "AIXBT":  [
-
+                               "FOMC signalizira povišenje kamata u prosincu"
                                ],
                      "ETH":  [
-                                 "74,881 ETH premješteno iz Binance hacka ($137M)",
-                                 "ETH na višemjesečnom minimumu"
+                             "Ethereum Foundation prodaje ETH, rizik pada",
+                             "Pad ispod $1800, bearish momentum nastavlja"
                              ],
                      "LINK":  [
-
+                              "FOMC signalizira povišenje kamata u prosincu"
                               ],
                      "PUMP":  [
-
+                              "FOMC signalizira povišenje kamata u prosincu"
                               ],
                      "TRUMP":  [
-
+                               "FOMC signalizira povišenje kamata u prosincu"
                                ],
                      "BTC":  [
-                                 "BTC ETF odljevi $2.1B u studenom",
-                                 "Prosincanske Fed rate hike šanse 92%"
+                             "ETF odljevi $2.6B u studenom, bear trend nastavlja",
+                             "6 kitova likvidirano za 618 BTC na Hyperliquid"
                              ]
                  },
-    "sp500Ret5d":  -1.8,
-    "fearGreed":  13,
+    "sp500Ret5d":  -3.1,
+    "fearGreed":  11,
     "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
 
                               ],
                       "MEME":  [
-
+                               "GTA 6 lansiranje povećava interes za meme tokene"
                                ],
                       "ANIME":  [
 
                                 ],
                       "XRP":  [
-                                  "XRP kitovi kupili $127M na Binanceu ispod $1"
+                              "Pozitivne prognoze za XRP u doba blagdana"
                               ],
                       "BNB":  [
 
@@ -110,8 +110,7 @@
 
                                  ],
                       "SOL":  [
-                                  "Zelle integrira SOL za ZelleUSD stablecoin i plaćanja",
-                                  "Solana Foundation preuzima CoinGecko"
+
                               ],
                       "ADA":  [
 
@@ -123,7 +122,7 @@
 
                                 ],
                       "ETH":  [
-                                  "Rusija otvara retail pristup ETH putem licenciranih posrednika"
+                              "Kitovi akumuliraju ETH dok Ethereum Foundation prodaje"
                               ],
                       "LINK":  [
 
@@ -132,40 +131,39 @@
 
                                ],
                       "TRUMP":  [
-                                    "Trump imenuje nove čelnike SEC-a i CFTC-a"
+
                                 ],
                       "BTC":  [
-                                  "CFTC odobrio prvu blockchain burzu i klirinšku kuću",
-                                  "ETF odljevi zaustavljeni, oporavak moguć"
+
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
-                           "ACT":  0,
-                           "MEME":  0,
-                           "ANIME":  0,
-                           "XRP":  1,
+                           "ACT":  -1,
+                           "MEME":  1,
+                           "ANIME":  -1,
+                           "XRP":  0,
                            "BNB":  -1,
-                           "SUI":  0,
-                           "AVAX":  0,
-                           "PENGU":  0,
-                           "BOME":  0,
-                           "DOGS":  0,
-                           "NOT":  0,
-                           "PEOPLE":  0,
-                           "SOL":  2,
-                           "ADA":  0,
-                           "PNUT":  0,
-                           "AIXBT":  0,
-                           "ETH":  -1,
-                           "LINK":  0,
-                           "PUMP":  0,
-                           "TRUMP":  1,
-                           "BTC":  0
+                           "SUI":  -1,
+                           "AVAX":  -1,
+                           "PENGU":  -1,
+                           "BOME":  -1,
+                           "DOGS":  -1,
+                           "NOT":  -1,
+                           "PEOPLE":  -1,
+                           "SOL":  -1,
+                           "ADA":  -1,
+                           "PNUT":  -1,
+                           "AIXBT":  -1,
+                           "ETH":  -2,
+                           "LINK":  -1,
+                           "PUMP":  -1,
+                           "TRUMP":  -1,
+                           "BTC":  -2
                        },
-    "aiSummary":  "DXY se zadržava stabilno na 103.6 uz rastuće tržišne šanse za Fedovo povišenje kamatnih stopa u prosincu (92%), dok indeks straha i pohlepe ostaje u zoni ekstremnog straha (13) što potvrđuje naglašen bearish sentiment. BTC konsolidira između $64k i $65k, odbijen pri otporu od $65k, no kraj negativnog trenda ETF odljeva i Rusijino otvaranje retail pristupa BTC/ETH/USDT mogu signalizirati kratkoročno dno. Oporavak tržišta ostaje uvjetovan Fed pivotom ili čvrstim zadržavanjem BTC-a iznad $65k uz smanjenje makro pritisaka.",
+    "aiSummary":  "DXY je blago ojačao na 103.9 uz FOMC minute koje potvrđuju gotovo sigurno Fedovo povišenje kamatnih stopa u prosincu, dok indeks straha i pohlepe pada na 11 — razinu ekstremnog straha nižu od prijašnjeg tjedna. BTC konsolidira ispod $63k uz kumulativne ETF odljeve od $2.6B u studenom i whale likvidacije od 618 BTC na Hyperliquid, dok ETH klizi ispod $1800 uslijed prodaje od strane Ethereum Foundation. Oporavak tržišta ostaje uvjetovan Fed pivotom ili čvrstim makroekonomskim okidačem, uz kratkoročno visok rizik daljnjeg pada.",
     "warActive":  false,
     "btcDom":  59.3,
-    "stableDom":  13.1,
-    "oil":  85.2
+    "stableDom":  8.0,
+    "oil":  85.5
 }
