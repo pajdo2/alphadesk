@@ -1,19 +1,19 @@
 {
     "dxy":  103.78,
-    "changeSummary":  "BTC je pao s ~$64k na $62k uz kumulativne ETF odljeve od $2.9B u studenom, warActive signal je deaktiviran, no F&G ostaje u ekstremnom strahu (11→12) i ETH bilježi tehničku zapreku odgodom Glamsterdam nadogradnje do 2027.",
-    "lastUpdated":  "2026-11-20T08:00:00Z",
+    "changeSummary":  "BTC dominance naglo pada s 59.3% na 55.8%, F&G klizi s 12 na 10 (ekstremni strah), dok BTC gubi još 0.5% na $61.5k uz ETF odljeve koji premašuju $2.9B u studenom.",
+    "lastUpdated":  "2026-11-20T16:00:00Z",
     "warnings":  {
                      "ACT":  [
 
                              ],
                      "MEME":  [
-                               "Makro bear tržište pritišće sve meme tokene"
+
                               ],
                      "ANIME":  [
 
                                ],
                      "XRP":  [
-                               "Roundhill odustao od XRP income ETF plana"
+                                 "XRP klizi na višemjesečni minimum"
                              ],
                      "BNB":  [
 
@@ -22,53 +22,55 @@
 
                              ],
                      "AVAX":  [
-                               "AVAX pada zbog institucionalnih prodaja u bear trendu"
+
                               ],
                      "PENGU":  [
-                                "Meme tokeni pod pritiskom ekstremnog straha (F&G 12)"
-                               ],
-                     "BOME":  [
-                               "Meme tokeni pod pritiskom ekstremnog straha (F&G 12)"
-                              ],
-                     "DOGS":  [
-                               "TON ekosustav pod pritiskom, DOGS klizi s tržištem"
-                              ],
-                     "NOT":  [
-                               "TON ekosustav pod pritiskom prodaje u studenom"
-                             ],
-                     "PEOPLE":  [
-                                  "Meme tokeni bez katalzatora u bear okolini"
-                                ],
-                     "SOL":  [
-                               "Roundhill odustao od SOL income ETF plana"
-                             ],
-                     "ADA":  [
-                               "ADA bez jasnog katalzatora u aktualnom bear trendu"
-                             ],
-                     "PNUT":  [
-                               "Meme tokeni u ekstremnom strahu, PNUT bez podrške"
-                              ],
-                     "AIXBT":  [
 
                                ],
+                     "BOME":  [
+
+                              ],
+                     "DOGS":  [
+
+                              ],
+                     "NOT":  [
+
+                             ],
+                     "PEOPLE":  [
+
+                                ],
+                     "SOL":  [
+                                 "Roundhill odustaje od SOL income ETF planova"
+                             ],
+                     "ADA":  [
+
+                             ],
+                     "PNUT":  [
+
+                              ],
+                     "AIXBT":  [
+                                   "Hong Kong SFC dodao Hyperliquid na popis sumnjivih"
+                               ],
                      "ETH":  [
-                               "Glamsterdam upgrade odgođen, moguće do svibnja 2027."
+                                 "Haker premješta $248M ETH na burze",
+                                 "Glamsterdam nadogradnja odgođena na maj 2027"
                              ],
                      "LINK":  [
 
                               ],
                      "PUMP":  [
-                               "Pump.fun tokeni pod teškim pritiskom u bear uvjetima"
+
                               ],
                      "TRUMP":  [
-                                "Politički meme tokeni bez podrške u bear trendu"
+
                                ],
                      "BTC":  [
-                               "Spot ETF odljevi $2.9B u studenom, BTC na min. od srpnja"
+                                 "Death cross na BTC grafikonu, najniže od srpnja",
+                                 "Kumulativni ETF odljevi $2.9B u studenom"
                              ]
                  },
-    "sp500Ret5d":  -1.0,
-    "fearGreed":  12,
+    "sp500Ret5d":  -5.62,
+    "fearGreed":  10,
     "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
@@ -117,7 +119,7 @@
 
                                ],
                       "AIXBT":  [
-                                  "Anthropic IPO podiže AI narrativ, AIXBT može profitirati"
+                                    "Anthropic IPO $81.3B pokreće interes za AI kripto"
                                 ],
                       "ETH":  [
 
@@ -137,12 +139,12 @@
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
-                           "ACT":  0,
+                           "ACT":  -1,
                            "MEME":  -1,
-                           "ANIME":  0,
-                           "XRP":  -1,
-                           "BNB":  0,
-                           "SUI":  0,
+                           "ANIME":  -1,
+                           "XRP":  -2,
+                           "BNB":  -1,
+                           "SUI":  -1,
                            "AVAX":  -1,
                            "PENGU":  -1,
                            "BOME":  -1,
@@ -154,14 +156,14 @@
                            "PNUT":  -1,
                            "AIXBT":  0,
                            "ETH":  -2,
-                           "LINK":  0,
+                           "LINK":  -1,
                            "PUMP":  -1,
                            "TRUMP":  -1,
-                           "BTC":  -1
+                           "BTC":  -2
                        },
-    "aiSummary":  "DXY stabiliziran na 103.78 dok Fed signalizira povišenje kamatnih stopa u prosincu, a indeks straha i pohlepe ostaje na 12 što označava ekstremni strah. BTC pada na $62k, najniže razine od srpnja, uz kumulativne ETF odljeve od $2.9B u studenom, dok ETH klizi prema $1,750 uslijed odgode Glamsterdam nadogradnje do 2027. Oporavak tržišta ostaje uvjetovan Fed pivotom koji nije u izgledu, uz povišen institucionalni prodajni pritisak i tehničke prepreke na ETH.",
+    "aiSummary":  "DXY ostaje stabilan na 103.78 dok Fed signalizira povišenje kamatnih stopa u prosincu, a indeks straha i pohlepe dalje pada na 10 (ekstremni strah) — najniže u studenom. BTC klizi na $61.5k uz kumulativne ETF odljeve od $2.9B, a BTC dominance naglo pada s 59.3% na 55.8% dok ETH trpi dvostruki udar od hakerskog premještanja $248M i odgode Glamsterdam nadogradnje na maj 2027. Oporavak tržišta ostaje malo vjerojatan sve dok Fed ne signalizira pivot, a S&P 500 bilježi -5.62% na tjednoj razini što pojačava risk-off sentiment.",
     "warActive":  false,
-    "btcDom":  59.3,
-    "stableDom":  9.5,
-    "oil":  83.4
+    "btcDom":  55.8,
+    "stableDom":  10.0,
+    "oil":  83.2
 }
