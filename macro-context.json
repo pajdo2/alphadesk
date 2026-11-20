@@ -1,7 +1,7 @@
 {
-    "dxy":  103.78,
-    "changeSummary":  "BTC dominance naglo pada s 59.3% na 55.8%, F&G klizi s 12 na 10 (ekstremni strah), dok BTC gubi još 0.5% na $61.5k uz ETF odljeve koji premašuju $2.9B u studenom.",
-    "lastUpdated":  "2026-11-20T16:00:00Z",
+    "dxy":  103.80,
+    "changeSummary":  "Geopolitičke tenzije na Bliskom istoku (Houthi napadi na Rijad) aktiviraju ratni signal i dižu macroPenalty na 1, uz daljnji pad BTC-a na $61.5k i naftu na $82.",
+    "lastUpdated":  "2026-11-20T18:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -13,7 +13,7 @@
 
                                ],
                      "XRP":  [
-                                 "XRP klizi na višemjesečni minimum"
+                               "Pad na višemjesečne minimume"
                              ],
                      "BNB":  [
 
@@ -40,7 +40,7 @@
 
                                 ],
                      "SOL":  [
-                                 "Roundhill odustaje od SOL income ETF planova"
+                               "Generalni alt-coin raspad, risk-off"
                              ],
                      "ADA":  [
 
@@ -49,11 +49,11 @@
 
                               ],
                      "AIXBT":  [
-                                   "Hong Kong SFC dodao Hyperliquid na popis sumnjivih"
+
                                ],
                      "ETH":  [
-                                 "Haker premješta $248M ETH na burze",
-                                 "Glamsterdam nadogradnja odgođena na maj 2027"
+                               "Glamsterdam odgoda na maj 2027",
+                               "Haker premjestio $248M, pritisak prodaje"
                              ],
                      "LINK":  [
 
@@ -65,13 +65,13 @@
 
                                ],
                      "BTC":  [
-                                 "Death cross na BTC grafikonu, najniže od srpnja",
-                                 "Kumulativni ETF odljevi $2.9B u studenom"
+                               "ETF odljevi $2.89B u studenom",
+                               "BTC pao ispod $62k - najniže od srpnja"
                              ]
                  },
     "sp500Ret5d":  -5.62,
     "fearGreed":  10,
-    "macroPenalty":  0,
+    "macroPenalty":  1,
     "catalysts":  {
                       "ACT":  [
 
@@ -119,7 +119,7 @@
 
                                ],
                       "AIXBT":  [
-                                    "Anthropic IPO $81.3B pokreće interes za AI kripto"
+
                                 ],
                       "ETH":  [
 
@@ -139,31 +139,31 @@
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
-                           "ACT":  -1,
-                           "MEME":  -1,
-                           "ANIME":  -1,
-                           "XRP":  -2,
-                           "BNB":  -1,
-                           "SUI":  -1,
+                           "ACT":  0,
+                           "MEME":  0,
+                           "ANIME":  0,
+                           "XRP":  -1,
+                           "BNB":  0,
+                           "SUI":  0,
                            "AVAX":  -1,
-                           "PENGU":  -1,
-                           "BOME":  -1,
-                           "DOGS":  -1,
-                           "NOT":  -1,
-                           "PEOPLE":  -1,
+                           "PENGU":  0,
+                           "BOME":  0,
+                           "DOGS":  0,
+                           "NOT":  0,
+                           "PEOPLE":  0,
                            "SOL":  -1,
-                           "ADA":  -1,
-                           "PNUT":  -1,
+                           "ADA":  0,
+                           "PNUT":  0,
                            "AIXBT":  0,
                            "ETH":  -2,
-                           "LINK":  -1,
-                           "PUMP":  -1,
-                           "TRUMP":  -1,
-                           "BTC":  -2
+                           "LINK":  0,
+                           "PUMP":  0,
+                           "TRUMP":  0,
+                           "BTC":  -1
                        },
-    "aiSummary":  "DXY ostaje stabilan na 103.78 dok Fed signalizira povišenje kamatnih stopa u prosincu, a indeks straha i pohlepe dalje pada na 10 (ekstremni strah) — najniže u studenom. BTC klizi na $61.5k uz kumulativne ETF odljeve od $2.9B, a BTC dominance naglo pada s 59.3% na 55.8% dok ETH trpi dvostruki udar od hakerskog premještanja $248M i odgode Glamsterdam nadogradnje na maj 2027. Oporavak tržišta ostaje malo vjerojatan sve dok Fed ne signalizira pivot, a S&P 500 bilježi -5.62% na tjednoj razini što pojačava risk-off sentiment.",
-    "warActive":  false,
+    "aiSummary":  "DXY ostaje stabilan na 103.80 dok BTC klizi na $61.5k uz kumulativne ETF odljeve od $2.89B u studenom, a indeks straha i pohlepe zadržava razinu ekstremnog straha (10). ETH trpi dvostruki udar od hakerskog premještanja $248M i odgode Glamsterdam nadogradnje na maj 2027, s cijenom blizu $1,750. Oporavak tržišta ostaje malo vjerojatan sve dok Fed ne signalizira pivot, a geopolitičke tenzije na Bliskom istoku (Houthi napadi) pojačavaju risk-off sentiment uz S&P 500 na -5.62% tjedno.",
+    "warActive":  true,
     "btcDom":  55.8,
-    "stableDom":  10.0,
-    "oil":  83.2
+    "stableDom":  8.5,
+    "oil":  82.0
 }
