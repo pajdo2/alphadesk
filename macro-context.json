@@ -1,77 +1,77 @@
 {
-    "dxy":  103.80,
-    "changeSummary":  "Geopolitičke tenzije na Bliskom istoku (Houthi napadi na Rijad) aktiviraju ratni signal i dižu macroPenalty na 1, uz daljnji pad BTC-a na $61.5k i naftu na $82.",
-    "lastUpdated":  "2026-11-20T18:00:00Z",
+    "dxy":  103.85,
+    "changeSummary":  "BTC klizi na $61,5K uz novi val ETF odljeva od $582M i Anthropic IPO tech sell-off koji širi risk-off sentiment, dok Fear & Greed ostaje nepromijenjen na ekstremnom strahu (10), a DXY stagnira na 103,85.",
+    "lastUpdated":  "2026-11-20T20:00:00Z",
     "warnings":  {
                      "ACT":  [
-
+                             "Extreme fear - meme u bear modu"
                              ],
                      "MEME":  [
-
+                              "Meme tokeni pod pritiskom bear sentimenta"
                               ],
                      "ANIME":  [
-
+                               "Bear tržište, nema katalizatora"
                                ],
                      "XRP":  [
-                               "Pad na višemjesečne minimume"
+                             "Regulatorna neizvjesnost, Warren politika"
                              ],
                      "BNB":  [
-
+                             "BTC sell-off prelijeva se na altcoine"
                              ],
                      "SUI":  [
-
+                             "Altcoin FUD u bear modu"
                              ],
                      "AVAX":  [
-
+                              "Altcoin FUD, nema podrške tržišta"
                               ],
                      "PENGU":  [
-
+                               "Meme u extreme fear, visok rizik"
                                ],
                      "BOME":  [
-
+                              "Meme sell-off, prisilne likvidacije"
                               ],
                      "DOGS":  [
-
+                              "Meme bez podrške u bear modu"
                               ],
                      "NOT":  [
-
+                             "Telegram meme, nema tržišne podrške"
                              ],
                      "PEOPLE":  [
-
+                                "Meme token, bear pritisak"
                                 ],
                      "SOL":  [
-                               "Generalni alt-coin raspad, risk-off"
+                             "ETF odljevi negativni za cijeli kripto"
                              ],
                      "ADA":  [
-
+                             "Bear tržište, altcoin FUD"
                              ],
                      "PNUT":  [
-
+                              "Meme, extreme fear okolina"
                               ],
                      "AIXBT":  [
-
+                               "AI rotacija prema Anthropic IPO, rizik odljeva"
                                ],
                      "ETH":  [
-                               "Glamsterdam odgoda na maj 2027",
-                               "Haker premjestio $248M, pritisak prodaje"
+                             "Glamsterdam odgoda - možda maj 2027",
+                             "BTC ETF odljevi $2.89B u studenom"
                              ],
                      "LINK":  [
 
                               ],
                      "PUMP":  [
-
+                              "Spekulativni token u bear modu"
                               ],
                      "TRUMP":  [
-
+                               "Meme volatilnost, extreme fear okolina"
                                ],
                      "BTC":  [
-                               "ETF odljevi $2.89B u studenom",
-                               "BTC pao ispod $62k - najniže od srpnja"
+                             "ETF odljevi $582M dnevno, Anthropic sell-off",
+                             "BTC -9.7% u 24h, najniže od srpnja"
                              ]
                  },
-    "sp500Ret5d":  -5.62,
+    "sp500Ret5d":  -5.5,
     "fearGreed":  10,
-    "macroPenalty":  1,
+    "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
 
@@ -83,7 +83,7 @@
 
                                 ],
                       "XRP":  [
-
+                              "SEC nominee podržava tokenized stock rulemaking"
                               ],
                       "BNB":  [
 
@@ -134,36 +134,36 @@
 
                                 ],
                       "BTC":  [
-
+                              "Coinbase prediction markets H1 2027 - dugoročno pozitivno"
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
-                           "ACT":  0,
-                           "MEME":  0,
-                           "ANIME":  0,
-                           "XRP":  -1,
-                           "BNB":  0,
-                           "SUI":  0,
+                           "ACT":  -1,
+                           "MEME":  -1,
+                           "ANIME":  -1,
+                           "XRP":  0,
+                           "BNB":  -1,
+                           "SUI":  -1,
                            "AVAX":  -1,
-                           "PENGU":  0,
-                           "BOME":  0,
-                           "DOGS":  0,
-                           "NOT":  0,
-                           "PEOPLE":  0,
+                           "PENGU":  -1,
+                           "BOME":  -1,
+                           "DOGS":  -1,
+                           "NOT":  -1,
+                           "PEOPLE":  -1,
                            "SOL":  -1,
-                           "ADA":  0,
-                           "PNUT":  0,
-                           "AIXBT":  0,
+                           "ADA":  -1,
+                           "PNUT":  -1,
+                           "AIXBT":  -2,
                            "ETH":  -2,
                            "LINK":  0,
-                           "PUMP":  0,
-                           "TRUMP":  0,
+                           "PUMP":  -1,
+                           "TRUMP":  -2,
                            "BTC":  -1
                        },
-    "aiSummary":  "DXY ostaje stabilan na 103.80 dok BTC klizi na $61.5k uz kumulativne ETF odljeve od $2.89B u studenom, a indeks straha i pohlepe zadržava razinu ekstremnog straha (10). ETH trpi dvostruki udar od hakerskog premještanja $248M i odgode Glamsterdam nadogradnje na maj 2027, s cijenom blizu $1,750. Oporavak tržišta ostaje malo vjerojatan sve dok Fed ne signalizira pivot, a geopolitičke tenzije na Bliskom istoku (Houthi napadi) pojačavaju risk-off sentiment uz S&P 500 na -5.62% tjedno.",
-    "warActive":  true,
-    "btcDom":  55.8,
-    "stableDom":  8.5,
+    "aiSummary":  "BTC pada na $61,5K uz dnevne ETF odljeve od $582M i kumulativne novembarske odljeve od $2,89B, dok Anthropic IPO pokreće tech sell-off koji se prelijeva na kripto uz S&P 500 -2,02% danas i -5,5% tjedno. DXY ostaje stabilan na 103,85, Fear & Greed zadržava razinu ekstremnog straha (10), a ETH pati od najave odgode Glamsterdam nadogradnje na maj 2027. Oporavak je malo vjerojatan dok Fed ne signalizira pivot, a daljnji ETF odljevi i rotacija kapitala prema AI dionicama ostaju ključni rizici.",
+    "warActive":  false,
+    "btcDom":  58.3,
+    "stableDom":  7.5,
     "oil":  82.0
 }
