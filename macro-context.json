@@ -1,75 +1,73 @@
 {
-    "dxy":  103.85,
-    "changeSummary":  "BTC klizi na $61,5K uz novi val ETF odljeva od $582M i Anthropic IPO tech sell-off koji širi risk-off sentiment, dok Fear & Greed ostaje nepromijenjen na ekstremnom strahu (10), a DXY stagnira na 103,85.",
-    "lastUpdated":  "2026-11-20T20:00:00Z",
+    "dxy":  103.76,
+    "changeSummary":  "Ispravljen macroPenalty na 0 (min. granica); tržište ostaje BEAR, BTC na ~$61K uz ekstremni strah (F&G=10) i DXY blizu 104.",
+    "lastUpdated":  "2026-11-23T10:00:00Z",
     "warnings":  {
                      "ACT":  [
-                             "Extreme fear - meme u bear modu"
+
                              ],
                      "MEME":  [
-                              "Meme tokeni pod pritiskom bear sentimenta"
+                               "Meme coin sentiment ekstremni strah (F&G=10)"
                               ],
                      "ANIME":  [
-                               "Bear tržište, nema katalizatora"
+
                                ],
                      "XRP":  [
-                             "Regulatorna neizvjesnost, Warren politika"
+                               "ETF odljevi $30.8M u studenom, XRP ispod $1"
                              ],
                      "BNB":  [
-                             "BTC sell-off prelijeva se na altcoine"
+
                              ],
                      "SUI":  [
-                             "Altcoin FUD u bear modu"
+
                              ],
                      "AVAX":  [
-                              "Altcoin FUD, nema podrške tržišta"
+
                               ],
                      "PENGU":  [
-                               "Meme u extreme fear, visok rizik"
+                                "TRUMP flippao PENGU u rang listi meme coinova"
                                ],
                      "BOME":  [
-                              "Meme sell-off, prisilne likvidacije"
+
                               ],
                      "DOGS":  [
-                              "Meme bez podrške u bear modu"
+
                               ],
                      "NOT":  [
-                             "Telegram meme, nema tržišne podrške"
+
                              ],
                      "PEOPLE":  [
-                                "Meme token, bear pritisak"
+
                                 ],
                      "SOL":  [
-                             "ETF odljevi negativni za cijeli kripto"
+                               "Globalni rasprodaj preliva na kripto tržišta"
                              ],
                      "ADA":  [
-                             "Bear tržište, altcoin FUD"
+
                              ],
                      "PNUT":  [
-                              "Meme, extreme fear okolina"
+
                               ],
                      "AIXBT":  [
-                               "AI rotacija prema Anthropic IPO, rizik odljeva"
+
                                ],
                      "ETH":  [
-                             "Glamsterdam odgoda - možda maj 2027",
-                             "BTC ETF odljevi $2.89B u studenom"
+                               "Oporavak slab, spot kupnja i likvidnost još niske"
                              ],
                      "LINK":  [
 
                               ],
                      "PUMP":  [
-                              "Spekulativni token u bear modu"
+
                               ],
                      "TRUMP":  [
-                               "Meme volatilnost, extreme fear okolina"
+                                "TRUMP -99% od ATH, korupcijski skandal s večerom"
                                ],
                      "BTC":  [
-                             "ETF odljevi $582M dnevno, Anthropic sell-off",
-                             "BTC -9.7% u 24h, najniže od srpnja"
+                               "BTC ETF odljevi $3.47B u studenom, Hayes upozorava $50K"
                              ]
                  },
-    "sp500Ret5d":  -5.5,
+    "sp500Ret5d":  -8.61,
     "fearGreed":  10,
     "macroPenalty":  0,
     "catalysts":  {
@@ -83,13 +81,13 @@
 
                                 ],
                       "XRP":  [
-                              "SEC nominee podržava tokenized stock rulemaking"
+                                "Hongkong regulira kripto burze - obvezno licenciranje"
                               ],
                       "BNB":  [
-
+                                "Oporavak kripto tržišta, BNB +2.8% u 24h"
                               ],
                       "SUI":  [
-
+                                "SUI u fokusu novih kripto watchlistova uz Monad"
                               ],
                       "AVAX":  [
 
@@ -110,7 +108,7 @@
 
                                  ],
                       "SOL":  [
-
+                                "SOL +2.4% u 24h uz povratak tržišnog sentimenta"
                               ],
                       "ADA":  [
 
@@ -122,7 +120,7 @@
 
                                 ],
                       "ETH":  [
-
+                                "Ethereum vraća $1.710, Glamsterdam upgrade napreduje"
                               ],
                       "LINK":  [
 
@@ -131,39 +129,39 @@
 
                                ],
                       "TRUMP":  [
-
+                                 "Trump drži večeru za top holdere meme coina"
                                 ],
                       "BTC":  [
-                              "Coinbase prediction markets H1 2027 - dugoročno pozitivno"
+                                "Oporavak prema $61K nakon vikend dna na $55K"
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
-                           "ACT":  -1,
+                           "ACT":  0,
                            "MEME":  -1,
-                           "ANIME":  -1,
-                           "XRP":  0,
-                           "BNB":  -1,
-                           "SUI":  -1,
-                           "AVAX":  -1,
+                           "ANIME":  0,
+                           "XRP":  -1,
+                           "BNB":  0,
+                           "SUI":  0,
+                           "AVAX":  0,
                            "PENGU":  -1,
-                           "BOME":  -1,
-                           "DOGS":  -1,
-                           "NOT":  -1,
-                           "PEOPLE":  -1,
-                           "SOL":  -1,
-                           "ADA":  -1,
-                           "PNUT":  -1,
-                           "AIXBT":  -2,
-                           "ETH":  -2,
+                           "BOME":  0,
+                           "DOGS":  0,
+                           "NOT":  0,
+                           "PEOPLE":  0,
+                           "SOL":  0,
+                           "ADA":  0,
+                           "PNUT":  0,
+                           "AIXBT":  0,
+                           "ETH":  1,
                            "LINK":  0,
-                           "PUMP":  -1,
+                           "PUMP":  0,
                            "TRUMP":  -2,
-                           "BTC":  -1
+                           "BTC":  0
                        },
-    "aiSummary":  "BTC pada na $61,5K uz dnevne ETF odljeve od $582M i kumulativne novembarske odljeve od $2,89B, dok Anthropic IPO pokreće tech sell-off koji se prelijeva na kripto uz S&P 500 -2,02% danas i -5,5% tjedno. DXY ostaje stabilan na 103,85, Fear & Greed zadržava razinu ekstremnog straha (10), a ETH pati od najave odgode Glamsterdam nadogradnje na maj 2027. Oporavak je malo vjerojatan dok Fed ne signalizira pivot, a daljnji ETF odljevi i rotacija kapitala prema AI dionicama ostaju ključni rizici.",
+    "aiSummary":  "DXY je na 103.76 u blagom rastu prema 104, ali ispod kritičnih razina koje bi dodatno oštetile kripto; ekstremni strah (F&G=10) dominira tržištem dok se BTC oporavlja s $55K prema $61K. S&P 500 je prošlog tjedna pao 8.61% u najgorijem tjednu od travnja 2025., što povećava rizik daljnjeg pritiska. Očekuje se nastavak volatilnosti uz mogući retest $55K za BTC prema upozorenju Arthura Hayesa.",
     "warActive":  false,
-    "btcDom":  58.3,
-    "stableDom":  7.5,
-    "oil":  82.0
+    "btcDom":  58.85,
+    "stableDom":  13.5,
+    "oil":  83
 }
