@@ -1,7 +1,7 @@
 {
-    "dxy":  103.70,
-    "changeSummary":  "BTC oporavlja s $55K prema $61K, F&G neznatno poboljšan (10→11), DXY blago pao s 103.76 na 103.70, a BTC dominacija smanjena s 58.85% na 57.8% uz rekordne ETF odljeve.",
-    "lastUpdated":  "2026-11-23T12:00:00Z",
+    "dxy":  103.74,
+    "changeSummary":  "Makro uvjeti ostaju gotovo nepromijenjeni uz minimalne pomake DXY-a (103.74 vs 103.70) i blagi oporavak F&G s 11 na 13, no BEAR režim se nastavlja uz aktivaciju ratnog faktora (Houthi, mostovi), Binance hack i rekordne BTC ETF odljeve od $3.47B koji guraju macroPenalty na 1.",
+    "lastUpdated":  "2026-11-23T10:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -13,10 +13,10 @@
 
                                ],
                      "XRP":  [
-
+                                 "Pad na višemjesečne minimume"
                              ],
                      "BNB":  [
-
+                                 "Binance hack - gubitak milijardi dolara"
                              ],
                      "SUI":  [
 
@@ -52,7 +52,7 @@
 
                                ],
                      "ETH":  [
-                                 "AI deleveraging širi se na kripto tržišta"
+                                 "ETF odljevi, pad ispod $1,550 vikendom"
                              ],
                      "LINK":  [
 
@@ -64,13 +64,12 @@
 
                                ],
                      "BTC":  [
-                                 "Arthur Hayes: mogući pad BTC do $50K",
-                                 "Spot ETF odljevi $3.47B u studenom, IBIT -$541M"
+                                 "ETF odljevi $3.47B, analitičari ciljaju $50-55K"
                              ]
                  },
     "sp500Ret5d":  -8.61,
-    "fearGreed":  11,
-    "macroPenalty":  0,
+    "fearGreed":  13,
+    "macroPenalty":  1,
     "catalysts":  {
                       "ACT":  [
 
@@ -88,7 +87,7 @@
 
                               ],
                       "SUI":  [
-                                  "SUI aktivan uz staking trendove i Monad hype"
+                                  "Staking trendovi i rast ekosustava"
                               ],
                       "AVAX":  [
 
@@ -121,19 +120,19 @@
 
                                 ],
                       "ETH":  [
-                                  "ETH vraća $1,710, Venice AI nadmašuje BTC rebound"
+
                               ],
                       "LINK":  [
 
                                ],
                       "PUMP":  [
-                                   "PUMP +12% dnevno, testira otpor $0.00260"
+
                                ],
                       "TRUMP":  [
 
                                 ],
                       "BTC":  [
-                                  "BTC oporavak iznad $61K, short covering aktivan"
+                                  "Oporavak s $55K prema $61K, power law podrška"
                               ]
                   },
     "regime":  "BEAR",
@@ -141,8 +140,8 @@
                            "ACT":  0,
                            "MEME":  0,
                            "ANIME":  0,
-                           "XRP":  0,
-                           "BNB":  0,
+                           "XRP":  -1,
+                           "BNB":  -3,
                            "SUI":  1,
                            "AVAX":  0,
                            "PENGU":  0,
@@ -154,15 +153,15 @@
                            "ADA":  0,
                            "PNUT":  0,
                            "AIXBT":  0,
-                           "ETH":  1,
+                           "ETH":  -1,
                            "LINK":  0,
-                           "PUMP":  2,
+                           "PUMP":  0,
                            "TRUMP":  0,
                            "BTC":  -1
                        },
-    "aiSummary":  "DXY se stabilizirao na 103.70 ispod ključne razine 104, što ne dodaje dodatni pritisak na kripto tržišta i ostaje neutralan faktor. Fear & Greed indeks zadržava zonu ekstremnog straha (11) dok BTC oporavlja s $55K prema $61K, uz rekordne ETF odljeve od $3.47B u studenom i upozorenja analitičara o ponovnom testu $50K. S&P 500 je prošlog tjedna izgubio 8.61% zbog AI rasprodaje, a Thanksgiving tjedan donosi nižu likvidnost i povećan rizik volatilnosti.",
-    "warActive":  false,
+    "aiSummary":  "DXY se zadržava na 103.74, gotovo nepromijenjeno od prethodne analize, što ne dodaje dodatni pritisak na kripto tržišta i ostaje neutralan faktor. Fear & Greed indeks blago raste s 11 na 13, ali ostaje duboko u zoni ekstremnog straha dok BTC oporavlja s $55K prema $61K uz rekordne ETF odljeve od $3.47B u studenom i analitičare koji predviđaju ponovni test $50-55K razine. Binance hack, napadi na mostove (Chainflip, $12M) i niska tjednska likvidnost (tjedan zahvalnosti) povećavaju rizik od dodatne volatilnosti.",
+    "warActive":  true,
     "btcDom":  57.8,
-    "stableDom":  13.5,
-    "oil":  83.23
+    "stableDom":  13.4,
+    "oil":  83.0
 }
