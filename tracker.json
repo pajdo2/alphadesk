@@ -1,6 +1,37 @@
 {
   "predictions": [
     {
+      "id": "1795242723150",
+      "timestamp": 1795242723150,
+      "sym": "GRAM",
+      "type": "regular",
+      "direction": "LONG",
+      "date": "21. stu",
+      "entry": 0.893,
+      "target": 1.066,
+      "d1Target": 0.95355,
+      "d2Target": 1.0141,
+      "d3Target": 1.066,
+      "stop": 0.85728,
+      "conf": 60,
+      "targetPct": 19.37,
+      "status": "AKTIVAN",
+      "closePrice": null,
+      "closePct": null,
+      "autoClose": false,
+      "engineVer": "v5.392",
+      "d1Hit": false,
+      "d2Hit": false,
+      "d3Hit": false,
+      "ruleBreaks": [
+        "btcdom"
+      ],
+      "peakPrice": 0.894,
+      "peakPct": 0.11,
+      "maePrice": 0.893,
+      "maePct": 0
+    },
+    {
       "id": "1795162494602",
       "timestamp": 1795162494602,
       "sym": "WLD",
@@ -15,10 +46,10 @@
       "stop": 0.240948,
       "conf": 56,
       "targetPct": 8,
-      "status": "AKTIVAN",
-      "closePrice": null,
-      "closePct": null,
-      "autoClose": false,
+      "status": "PROMAŠAJ",
+      "closePrice": 0.2319,
+      "closePct": -6.64,
+      "autoClose": true,
       "engineVer": "v5.392",
       "d1Hit": false,
       "d2Hit": false,
@@ -28,8 +59,9 @@
       ],
       "peakPrice": 0.2492,
       "peakPct": 0.32,
-      "maePrice": 0.2481,
-      "maePct": -0.12
+      "maePrice": 0.2319,
+      "maePct": -6.64,
+      "closeReason": "🛑 Stop-loss (24/7)"
     },
     {
       "id": "1794833588723",
@@ -10294,7 +10326,33 @@
       "correct": null,
       "fwdPrice": null,
       "fwdPct": null
+    },
+    {
+      "ts": 1795242640290,
+      "price": 68456,
+      "dir": "NEUTRAL",
+      "th": 2.4,
+      "conf": 36,
+      "score": -0.95,
+      "verdict": "🔴 Preskoči",
+      "graded": false,
+      "correct": null,
+      "fwdPrice": null,
+      "fwdPct": null
+    },
+    {
+      "ts": 1795245404848,
+      "price": 56115.1,
+      "dir": "DOWN",
+      "th": 7.2,
+      "conf": 21,
+      "score": -11.92,
+      "verdict": "🔴 Preskoči",
+      "graded": false,
+      "correct": null,
+      "fwdPrice": null,
+      "fwdPct": null
     }
   ],
-  "updatedAt": "2026-11-20T09:57:25.115Z"
+  "updatedAt": "2026-11-21T07:16:47.893Z"
 }
