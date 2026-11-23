@@ -1,19 +1,19 @@
 {
-    "dxy":  103.76,
-    "changeSummary":  "Ispravljen macroPenalty na 0 (min. granica); tržište ostaje BEAR, BTC na ~$61K uz ekstremni strah (F&G=10) i DXY blizu 104.",
-    "lastUpdated":  "2026-11-23T10:00:00Z",
+    "dxy":  103.70,
+    "changeSummary":  "BTC oporavlja s $55K prema $61K, F&G neznatno poboljšan (10→11), DXY blago pao s 103.76 na 103.70, a BTC dominacija smanjena s 58.85% na 57.8% uz rekordne ETF odljeve.",
+    "lastUpdated":  "2026-11-23T12:00:00Z",
     "warnings":  {
                      "ACT":  [
 
                              ],
                      "MEME":  [
-                               "Meme coin sentiment ekstremni strah (F&G=10)"
+
                               ],
                      "ANIME":  [
 
                                ],
                      "XRP":  [
-                               "ETF odljevi $30.8M u studenom, XRP ispod $1"
+
                              ],
                      "BNB":  [
 
@@ -25,7 +25,7 @@
 
                               ],
                      "PENGU":  [
-                                "TRUMP flippao PENGU u rang listi meme coinova"
+
                                ],
                      "BOME":  [
 
@@ -40,7 +40,7 @@
 
                                 ],
                      "SOL":  [
-                               "Globalni rasprodaj preliva na kripto tržišta"
+
                              ],
                      "ADA":  [
 
@@ -52,7 +52,7 @@
 
                                ],
                      "ETH":  [
-                               "Oporavak slab, spot kupnja i likvidnost još niske"
+                                 "AI deleveraging širi se na kripto tržišta"
                              ],
                      "LINK":  [
 
@@ -61,14 +61,15 @@
 
                               ],
                      "TRUMP":  [
-                                "TRUMP -99% od ATH, korupcijski skandal s večerom"
+
                                ],
                      "BTC":  [
-                               "BTC ETF odljevi $3.47B u studenom, Hayes upozorava $50K"
+                                 "Arthur Hayes: mogući pad BTC do $50K",
+                                 "Spot ETF odljevi $3.47B u studenom, IBIT -$541M"
                              ]
                  },
     "sp500Ret5d":  -8.61,
-    "fearGreed":  10,
+    "fearGreed":  11,
     "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
@@ -81,13 +82,13 @@
 
                                 ],
                       "XRP":  [
-                                "Hongkong regulira kripto burze - obvezno licenciranje"
+
                               ],
                       "BNB":  [
-                                "Oporavak kripto tržišta, BNB +2.8% u 24h"
+
                               ],
                       "SUI":  [
-                                "SUI u fokusu novih kripto watchlistova uz Monad"
+                                  "SUI aktivan uz staking trendove i Monad hype"
                               ],
                       "AVAX":  [
 
@@ -108,7 +109,7 @@
 
                                  ],
                       "SOL":  [
-                                "SOL +2.4% u 24h uz povratak tržišnog sentimenta"
+
                               ],
                       "ADA":  [
 
@@ -120,31 +121,31 @@
 
                                 ],
                       "ETH":  [
-                                "Ethereum vraća $1.710, Glamsterdam upgrade napreduje"
+                                  "ETH vraća $1,710, Venice AI nadmašuje BTC rebound"
                               ],
                       "LINK":  [
 
                                ],
                       "PUMP":  [
-
+                                   "PUMP +12% dnevno, testira otpor $0.00260"
                                ],
                       "TRUMP":  [
-                                 "Trump drži večeru za top holdere meme coina"
+
                                 ],
                       "BTC":  [
-                                "Oporavak prema $61K nakon vikend dna na $55K"
+                                  "BTC oporavak iznad $61K, short covering aktivan"
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
                            "ACT":  0,
-                           "MEME":  -1,
+                           "MEME":  0,
                            "ANIME":  0,
-                           "XRP":  -1,
+                           "XRP":  0,
                            "BNB":  0,
-                           "SUI":  0,
+                           "SUI":  1,
                            "AVAX":  0,
-                           "PENGU":  -1,
+                           "PENGU":  0,
                            "BOME":  0,
                            "DOGS":  0,
                            "NOT":  0,
@@ -155,13 +156,13 @@
                            "AIXBT":  0,
                            "ETH":  1,
                            "LINK":  0,
-                           "PUMP":  0,
-                           "TRUMP":  -2,
-                           "BTC":  0
+                           "PUMP":  2,
+                           "TRUMP":  0,
+                           "BTC":  -1
                        },
-    "aiSummary":  "DXY je na 103.76 u blagom rastu prema 104, ali ispod kritičnih razina koje bi dodatno oštetile kripto; ekstremni strah (F&G=10) dominira tržištem dok se BTC oporavlja s $55K prema $61K. S&P 500 je prošlog tjedna pao 8.61% u najgorijem tjednu od travnja 2025., što povećava rizik daljnjeg pritiska. Očekuje se nastavak volatilnosti uz mogući retest $55K za BTC prema upozorenju Arthura Hayesa.",
+    "aiSummary":  "DXY se stabilizirao na 103.70 ispod ključne razine 104, što ne dodaje dodatni pritisak na kripto tržišta i ostaje neutralan faktor. Fear & Greed indeks zadržava zonu ekstremnog straha (11) dok BTC oporavlja s $55K prema $61K, uz rekordne ETF odljeve od $3.47B u studenom i upozorenja analitičara o ponovnom testu $50K. S&P 500 je prošlog tjedna izgubio 8.61% zbog AI rasprodaje, a Thanksgiving tjedan donosi nižu likvidnost i povećan rizik volatilnosti.",
     "warActive":  false,
-    "btcDom":  58.85,
+    "btcDom":  57.8,
     "stableDom":  13.5,
-    "oil":  83
+    "oil":  83.23
 }
