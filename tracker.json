@@ -1,6 +1,37 @@
 {
   "predictions": [
     {
+      "id": "1795421852804",
+      "timestamp": 1795421852804,
+      "sym": "BTC",
+      "type": "regular",
+      "direction": "LONG",
+      "date": "23. stu",
+      "entry": 61202.9,
+      "target": 66616.658,
+      "d1Target": 63097.7153,
+      "d2Target": 64992.5306,
+      "d3Target": 66616.658,
+      "stop": 58754.784,
+      "conf": 33,
+      "targetPct": 8.85,
+      "status": "AKTIVAN",
+      "closePrice": null,
+      "closePct": null,
+      "autoClose": false,
+      "engineVer": "v5.402",
+      "d1Hit": false,
+      "d2Hit": false,
+      "d3Hit": false,
+      "ruleBreaks": [
+        "jurenje"
+      ],
+      "peakPrice": 61225.38,
+      "peakPct": 0.04,
+      "maePrice": 61202.9,
+      "maePct": 0
+    },
+    {
       "id": "1795242723150",
       "timestamp": 1795242723150,
       "sym": "GRAM",
@@ -12,7 +43,7 @@
       "d1Target": 0.95355,
       "d2Target": 1.0141,
       "d3Target": 1.066,
-      "stop": 0.85728,
+      "stop": 0.893,
       "conf": 60,
       "targetPct": 19.37,
       "status": "AKTIVAN",
@@ -20,16 +51,19 @@
       "closePct": null,
       "autoClose": false,
       "engineVer": "v5.392",
-      "d1Hit": false,
+      "d1Hit": true,
       "d2Hit": false,
       "d3Hit": false,
       "ruleBreaks": [
         "btcdom"
       ],
-      "peakPrice": 0.894,
-      "peakPct": 0.11,
+      "peakPrice": 1.013,
+      "peakPct": 13.44,
       "maePrice": 0.893,
-      "maePct": 0
+      "maePct": 0,
+      "partialHit": true,
+      "partialPrice": 1.013,
+      "partialPct": 13.44
     },
     {
       "id": "1795162494602",
@@ -7792,8 +7826,8 @@
     "_global": {
       "rsiOversold": 0.5,
       "rsiOverbought": 1,
-      "trendUp": 0.366,
-      "trendDown": 0.427,
+      "trendUp": 0.364,
+      "trendDown": 0.425,
       "bbBelow": 1,
       "divBullish": 0.3,
       "divBearish": 0.571,
@@ -7801,13 +7835,13 @@
       "macdBearCross": 1,
       "lsRatioBull": 1,
       "lsRatioExtreme": 1,
-      "basisBack": 0.544,
+      "basisBack": 0.539,
       "takerSell": 1,
       "btcDomHigh": 1,
       "btcDomLow": 1,
-      "volSpike": 0.338,
+      "volSpike": 0.335,
       "mtfAllUp": 0.4,
-      "fgExtremeFear": 0.464,
+      "fgExtremeFear": 0.459,
       "fgFear": 0.3
     },
     "BULL": {
@@ -10296,10 +10330,10 @@
       "conf": 41,
       "score": 1.15,
       "verdict": "🔵 Spekulativno",
-      "graded": false,
-      "correct": null,
-      "fwdPrice": null,
-      "fwdPct": null
+      "graded": true,
+      "correct": false,
+      "fwdPrice": 56115.1,
+      "fwdPct": -18.03
     },
     {
       "ts": 1795164328759,
@@ -10309,10 +10343,10 @@
       "conf": 41,
       "score": 1.15,
       "verdict": "🔵 Spekulativno",
-      "graded": false,
-      "correct": null,
-      "fwdPrice": null,
-      "fwdPct": null
+      "graded": true,
+      "correct": false,
+      "fwdPrice": 56115.1,
+      "fwdPct": -18.03
     },
     {
       "ts": 1795168642064,
@@ -10322,10 +10356,10 @@
       "conf": 39,
       "score": 0.68,
       "verdict": "🔵 Spekulativno",
-      "graded": false,
-      "correct": null,
-      "fwdPrice": null,
-      "fwdPct": null
+      "graded": true,
+      "correct": false,
+      "fwdPrice": 56115.1,
+      "fwdPct": -9.39
     },
     {
       "ts": 1795242640290,
@@ -10335,10 +10369,10 @@
       "conf": 36,
       "score": -0.95,
       "verdict": "🔴 Preskoči",
-      "graded": false,
-      "correct": null,
-      "fwdPrice": null,
-      "fwdPct": null
+      "graded": true,
+      "correct": true,
+      "fwdPrice": 68456,
+      "fwdPct": 0
     },
     {
       "ts": 1795245404848,
@@ -10348,11 +10382,24 @@
       "conf": 21,
       "score": -11.92,
       "verdict": "🔴 Preskoči",
+      "graded": true,
+      "correct": false,
+      "fwdPrice": 68456,
+      "fwdPct": 21.99
+    },
+    {
+      "ts": 1795421820734,
+      "price": 68456,
+      "dir": "UP",
+      "th": 2.4,
+      "conf": 42,
+      "score": 1.65,
+      "verdict": "🔵 Spekulativno",
       "graded": false,
       "correct": null,
       "fwdPrice": null,
       "fwdPct": null
     }
   ],
-  "updatedAt": "2026-11-21T07:16:47.893Z"
+  "updatedAt": "2026-11-23T08:17:55.757Z"
 }
