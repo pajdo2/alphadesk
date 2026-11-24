@@ -1,7 +1,7 @@
 {
-    "dxy":  103.74,
-    "changeSummary":  "Makro uvjeti ostaju gotovo nepromijenjeni uz minimalne pomake DXY-a (103.74 vs 103.70) i blagi oporavak F&G s 11 na 13, no BEAR režim se nastavlja uz aktivaciju ratnog faktora (Houthi, mostovi), Binance hack i rekordne BTC ETF odljeve od $3.47B koji guraju macroPenalty na 1.",
-    "lastUpdated":  "2026-11-23T10:00:00Z",
+    "dxy":  104.31,
+    "changeSummary":  "Inicijalizacija s ispravljenim macroPenalty (0 umjesto -1) i revidiranim Fear & Greed indeksom na 12.",
+    "lastUpdated":  "2026-11-24T14:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -13,10 +13,10 @@
 
                                ],
                      "XRP":  [
-                                 "Pad na višemjesečne minimume"
+
                              ],
                      "BNB":  [
-                                 "Binance hack - gubitak milijardi dolara"
+                                 "DOJ traži oduzimanje $1.1B USDC vezanih uz Binance"
                              ],
                      "SUI":  [
 
@@ -52,7 +52,8 @@
 
                                ],
                      "ETH":  [
-                                 "ETF odljevi, pad ispod $1,550 vikendom"
+                                 "ETF odljevi $85M, 7 uzastopnih dana odljeva",
+                                 "Podrška $1.700 krhka, Nvidia rast vraćen"
                              ],
                      "LINK":  [
 
@@ -64,12 +65,13 @@
 
                                ],
                      "BTC":  [
-                                 "ETF odljevi $3.47B, analitičari ciljaju $50-55K"
+                                 "5 uzastopnih dana ETF odljeva, ukupno $570M",
+                                 "BTC roundtrip $64k u 1h – slab momentum"
                              ]
                  },
-    "sp500Ret5d":  -8.61,
-    "fearGreed":  13,
-    "macroPenalty":  1,
+    "sp500Ret5d":  -4.0,
+    "fearGreed":  12,
+    "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
 
@@ -81,13 +83,13 @@
 
                                 ],
                       "XRP":  [
-
+                                  "XRP momentum raste unatoč neuspjehu testa $1"
                               ],
                       "BNB":  [
 
                               ],
                       "SUI":  [
-                                  "Staking trendovi i rast ekosustava"
+
                               ],
                       "AVAX":  [
 
@@ -120,7 +122,7 @@
 
                                 ],
                       "ETH":  [
-
+                                  "CFTC dopušta kripto u operativnim rezervama burzi"
                               ],
                       "LINK":  [
 
@@ -132,7 +134,8 @@
 
                                 ],
                       "BTC":  [
-                                  "Oporavak s $55K prema $61K, power law podrška"
+                                  "Saylor/Strategy nastavlja kupnju BTC-a",
+                                  "BlackRock tokenizira fond u Hong Kongu"
                               ]
                   },
     "regime":  "BEAR",
@@ -140,9 +143,9 @@
                            "ACT":  0,
                            "MEME":  0,
                            "ANIME":  0,
-                           "XRP":  -1,
-                           "BNB":  -3,
-                           "SUI":  1,
+                           "XRP":  1,
+                           "BNB":  -1,
+                           "SUI":  0,
                            "AVAX":  0,
                            "PENGU":  0,
                            "BOME":  0,
@@ -159,9 +162,9 @@
                            "TRUMP":  0,
                            "BTC":  -1
                        },
-    "aiSummary":  "DXY se zadržava na 103.74, gotovo nepromijenjeno od prethodne analize, što ne dodaje dodatni pritisak na kripto tržišta i ostaje neutralan faktor. Fear & Greed indeks blago raste s 11 na 13, ali ostaje duboko u zoni ekstremnog straha dok BTC oporavlja s $55K prema $61K uz rekordne ETF odljeve od $3.47B u studenom i analitičare koji predviđaju ponovni test $50-55K razine. Binance hack, napadi na mostove (Chainflip, $12M) i niska tjednska likvidnost (tjedan zahvalnosti) povećavaju rizik od dodatne volatilnosti.",
-    "warActive":  true,
-    "btcDom":  57.8,
-    "stableDom":  13.4,
-    "oil":  83.0
+    "aiSummary":  "DXY na 104.31 – dolar ostaje jak i vrši pritisak na rizičnu imovinu. Fear & Greed indeks u dubokoj ekstremnoj zoni straha (12), BTC oscilira oko $60k uz pet uzastopnih dana ETF odljeva od ukupno $570M i S&P 500 koji je prošli tjedan pao 8.61%. Preporučuje se oprez i čekanje stabilizacije tržišta prije novih ulazaka u pozicije.",
+    "warActive":  false,
+    "btcDom":  58.5,
+    "stableDom":  6.5,
+    "oil":  72
 }
