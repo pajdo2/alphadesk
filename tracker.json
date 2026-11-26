@@ -28,8 +28,8 @@
       ],
       "peakPrice": 61225.38,
       "peakPct": 0.04,
-      "maePrice": 61202.9,
-      "maePct": 0
+      "maePrice": 60536,
+      "maePct": -1.09
     },
     {
       "id": "1795242723150",
@@ -46,10 +46,10 @@
       "stop": 0.893,
       "conf": 60,
       "targetPct": 19.37,
-      "status": "AKTIVAN",
-      "closePrice": null,
-      "closePct": null,
-      "autoClose": false,
+      "status": "POGODAK",
+      "closePrice": 0.962,
+      "closePct": 10.58,
+      "autoClose": true,
       "engineVer": "v5.392",
       "d1Hit": true,
       "d2Hit": false,
@@ -63,7 +63,8 @@
       "maePct": 0,
       "partialHit": true,
       "partialPrice": 1.013,
-      "partialPct": 13.44
+      "partialPct": 13.44,
+      "closeReason": "⏰ Vrijeme isteklo (24/7)"
     },
     {
       "id": "1795162494602",
@@ -10401,5 +10402,5 @@
       "fwdPct": null
     }
   ],
-  "updatedAt": "2026-11-23T08:17:55.757Z"
+  "updatedAt": "2026-11-26T10:50:54.451Z"
 }
