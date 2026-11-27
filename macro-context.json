@@ -1,13 +1,13 @@
 {
-    "dxy":  103.70,
-    "changeSummary":  "S&P 500 Thanksgiving rebound (+4%) podupire BTC iznad $61k, ETH kataliziran Glamsterdam upgradeom (15. 12.), TRUMP urušen ispod $1 uz regulatorni pritisak, makro faktori (DXY/nafta/F&G) ostaju nepromijenjeni.",
-    "lastUpdated":  "2026-11-27T12:00:00Z",
+    "dxy":  103.68,
+    "changeSummary":  "Bez materijalne promjene vs jutro: DXY (103.68), nafta ($85.9) i F&G (12) stagniraju, dok lansiranje prvog švicarskog spot BTC ETF-a i Thanksgiving rebound +8% pružaju pozitivan ton usprkos rekordnim ETF odljevima i padu stablecoin ponude.",
+    "lastUpdated":  "2026-11-27T18:00:00Z",
     "warnings":  {
                      "ACT":  [
 
                              ],
                      "MEME":  [
-                               "Extreme Fear F&G=12, memecoins pod posebnim pritiskom"
+                               "Extreme Fear (12) povećava rizik za meme tokene"
                               ],
                      "ANIME":  [
 
@@ -16,22 +16,22 @@
 
                              ],
                      "BNB":  [
-                               "Miješani signali, nema jasnog trenda oporavka"
+
                              ],
                      "SUI":  [
-                               "Bluefin gasí perp futures na SUI mreži"
+
                              ],
                      "AVAX":  [
-                               "Slabi trend, ispod dugoročnih MA, RSI=37"
+
                               ],
                      "PENGU":  [
 
                                ],
                      "BOME":  [
-
+                               "Extreme Fear (12) povećava rizik za meme tokene"
                               ],
                      "DOGS":  [
-
+                               "Extreme Fear (12) povećava rizik za meme tokene"
                               ],
                      "NOT":  [
 
@@ -43,16 +43,16 @@
 
                              ],
                      "ADA":  [
-                               "Ispod 30-dnevnog SMA, umjeren rebound bez potvrde"
+
                              ],
                      "PNUT":  [
-
+                               "Extreme Fear (12) povećava rizik za meme tokene"
                               ],
                      "AIXBT":  [
 
                                ],
                      "ETH":  [
-
+                              "ETH na $1700 - ispod ključnih razina otpora"
                              ],
                      "LINK":  [
 
@@ -61,11 +61,12 @@
 
                               ],
                      "TRUMP":  [
-                                "TRUMP ispod $1, pad 94% od ATH, dump rizik visok",
-                                "Trump gala-večera izazvala regulatornu pažnju"
+                                "Regulatorni pritisak, cijena ispod $1"
                                ],
                      "BTC":  [
-                               "$6.8B opcijski istjek s bearish setupom danas"
+                              "Rekordni ETF odljevi slabe potencijal oporavka",
+                              "Stablecoin ponuda pada 12% u 30 dana",
+                              "$6.8B opcijski istjek - tanki Thanksgiving likviditet"
                              ]
                  },
     "sp500Ret5d":  4.0,
@@ -82,13 +83,13 @@
 
                                 ],
                       "XRP":  [
-                                "AI-plaćanja rekord oboren, raste prema $1 otporu"
+                               "Južna Koreja postupno otvara ICO tržište"
                               ],
                       "BNB":  [
 
                               ],
                       "SUI":  [
-                                "Staking-ETF priljevi, ciljni otpor $0.754"
+
                               ],
                       "AVAX":  [
 
@@ -109,7 +110,7 @@
 
                                  ],
                       "SOL":  [
-                                "Solana AI Playground za blockchain developere"
+
                               ],
                       "ADA":  [
 
@@ -121,10 +122,10 @@
 
                                 ],
                       "ETH":  [
-                                "Glamsterdam upgrade test potvrđen za 15. prosinca"
+                               "Glamsterdam upgrade test zakazan 15. prosinca"
                               ],
                       "LINK":  [
-                                "Fidelity spot LINK ETF filing pozitivan katalizator"
+                                "Fidelity LINK ETF filing u SEC pregledu"
                                ],
                       "PUMP":  [
 
@@ -133,24 +134,25 @@
 
                                 ],
                       "BTC":  [
-                                "Drugi uzastopni tjedan oporavka, iznad $61k"
+                               "Švicarski spot BTC ETF lansiran (350 BTC, >$21M)",
+                               "Thanksgiving rebound +8%, BTC drži $61.7k"
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
                            "ACT":  0,
-                           "MEME":  -1,
+                           "MEME":  0,
                            "ANIME":  0,
-                           "XRP":  1,
+                           "XRP":  0,
                            "BNB":  0,
                            "SUI":  0,
-                           "AVAX":  -1,
+                           "AVAX":  0,
                            "PENGU":  0,
                            "BOME":  0,
                            "DOGS":  0,
                            "NOT":  0,
                            "PEOPLE":  0,
-                           "SOL":  1,
+                           "SOL":  0,
                            "ADA":  0,
                            "PNUT":  0,
                            "AIXBT":  0,
@@ -158,11 +160,11 @@
                            "LINK":  2,
                            "PUMP":  0,
                            "TRUMP":  -2,
-                           "BTC":  0
+                           "BTC":  1
                        },
-    "aiSummary":  "DXY stabilan na 103.70 bez promjene, dok Houthi napadi na saudijsku rafineriju Ras Tanura i minska polja u Hormuzskom tjesnacu drže naftu (WTI $85.9) i ratnu premiju visokom. Fear & Greed ostaje u ekstremnom strahu (12) unatoč snažnom Thanksgiving reboundu S&P 500 (+4%) i BTC-u iznad $61k koji bilježi drugi uzastopni tjedan oporavka. TRUMP meme coin urušio se ispod $1 uz regulatorni pritisak, dok ETH Glamsterdam upgrade test 15. prosinca i Fidelity LINK ETF filing pružaju selektivne pozitivne katalizatore.",
+    "aiSummary":  "DXY stabilan na 103.68 bez materijalne promjene, dok Houthi napadi na Ras Tanura rafineriju i minska polja u Hormuzskom tjesnacu zadržavaju naftu (WTI $85.9) i ratnu premiju visokom. Fear & Greed ostaje u ekstremnom strahu (12) - osma uzastopna sesija - unatoč Thanksgiving reboundu BTC-a (+8%) i lansiranju prvog europskog švicarskog spot BTC ETF-a. Rekordni ETF odljevi i pad stablecoin ponude za 12% u 30 dana upozoravaju da je oporavak BTC-a iznad $61.7k krhak, dok ETH Glamsterdam test i Fidelity LINK ETF filing pružaju selektivne pozitivne katalizatore.",
     "warActive":  true,
-    "btcDom":  57.5,
+    "btcDom":  57.8,
     "stableDom":  13.0,
     "oil":  85.9
 }
