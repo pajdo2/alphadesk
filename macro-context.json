@@ -1,13 +1,13 @@
 {
-    "dxy":  103.68,
-    "changeSummary":  "Bez materijalne promjene vs jutro: DXY (103.68), nafta ($85.9) i F&G (12) stagniraju, dok lansiranje prvog švicarskog spot BTC ETF-a i Thanksgiving rebound +8% pružaju pozitivan ton usprkos rekordnim ETF odljevima i padu stablecoin ponude.",
-    "lastUpdated":  "2026-11-27T18:00:00Z",
+    "dxy":  103.80,
+    "changeSummary":  "Makro ostaje gotovo nepromijenjeno: Fear & Greed pao na 11 (s 12), DXY blago porastao na 103.80, nafta stabilna na $85.18, BTC dominancija porasla na 58.8% dok BTC konsolidira iznad $61k.",
+    "lastUpdated":  "2026-11-27T18:30:00Z",
     "warnings":  {
                      "ACT":  [
 
                              ],
                      "MEME":  [
-                               "Extreme Fear (12) povećava rizik za meme tokene"
+
                               ],
                      "ANIME":  [
 
@@ -16,7 +16,7 @@
 
                              ],
                      "BNB":  [
-
+                                 "Neke USDC rute povlačenja ostaju pauzirane"
                              ],
                      "SUI":  [
 
@@ -28,10 +28,10 @@
 
                                ],
                      "BOME":  [
-                               "Extreme Fear (12) povećava rizik za meme tokene"
+
                               ],
                      "DOGS":  [
-                               "Extreme Fear (12) povećava rizik za meme tokene"
+
                               ],
                      "NOT":  [
 
@@ -43,16 +43,16 @@
 
                              ],
                      "ADA":  [
-
+                                 "ADA ispod svih MA, oporavak nepotvrdjen, -27.5% 30d"
                              ],
                      "PNUT":  [
-                               "Extreme Fear (12) povećava rizik za meme tokene"
+
                               ],
                      "AIXBT":  [
 
                                ],
                      "ETH":  [
-                              "ETH na $1700 - ispod ključnih razina otpora"
+
                              ],
                      "LINK":  [
 
@@ -61,16 +61,15 @@
 
                               ],
                      "TRUMP":  [
-                                "Regulatorni pritisak, cijena ispod $1"
+
                                ],
                      "BTC":  [
-                              "Rekordni ETF odljevi slabe potencijal oporavka",
-                              "Stablecoin ponuda pada 12% u 30 dana",
-                              "$6.8B opcijski istjek - tanki Thanksgiving likviditet"
+                                 "Rekordni ETF odljevi, stablecoin supply -5.8% u 30d",
+                                 "Bitcoin Core wallet otkriva node koji prati adresu"
                              ]
                  },
-    "sp500Ret5d":  4.0,
-    "fearGreed":  12,
+    "sp500Ret5d":  3.9,
+    "fearGreed":  11,
     "macroPenalty":  1,
     "catalysts":  {
                       "ACT":  [
@@ -83,10 +82,11 @@
 
                                 ],
                       "XRP":  [
-                               "Južna Koreja postupno otvara ICO tržište"
+                                  "XRP Ledger lending: 28/35 validatora glasuje za",
+                                  "XRP testira $1 po šesti put, vault aktivacija 9.12."
                               ],
                       "BNB":  [
-
+                                  "Binance uklonio zadnje post-hack suspenzije povlačenja"
                               ],
                       "SUI":  [
 
@@ -122,20 +122,20 @@
 
                                 ],
                       "ETH":  [
-                               "Glamsterdam upgrade test zakazan 15. prosinca"
+                                  "Glamsterdam zadnji testnet zakazan za 15. prosinca"
                               ],
                       "LINK":  [
-                                "Fidelity LINK ETF filing u SEC pregledu"
+                                   "Fidelity podnio S-1 za spot LINK ETF (FLNK/Nasdaq)",
+                                   "Grayscale kupio 407,300 LINK via Coinbase Prime"
                                ],
                       "PUMP":  [
 
                                ],
                       "TRUMP":  [
-
+                                    "US strateška BTC rezerva: prijedlog min. 20g držanja"
                                 ],
                       "BTC":  [
-                               "Švicarski spot BTC ETF lansiran (350 BTC, >$21M)",
-                               "Thanksgiving rebound +8%, BTC drži $61.7k"
+                                  "BTC rebound iznad $61k, dno $57.2k ostaje u leđima"
                               ]
                   },
     "regime":  "BEAR",
@@ -143,8 +143,8 @@
                            "ACT":  0,
                            "MEME":  0,
                            "ANIME":  0,
-                           "XRP":  0,
-                           "BNB":  0,
+                           "XRP":  1,
+                           "BNB":  1,
                            "SUI":  0,
                            "AVAX":  0,
                            "PENGU":  0,
@@ -153,18 +153,18 @@
                            "NOT":  0,
                            "PEOPLE":  0,
                            "SOL":  0,
-                           "ADA":  0,
+                           "ADA":  -1,
                            "PNUT":  0,
                            "AIXBT":  0,
                            "ETH":  1,
                            "LINK":  2,
                            "PUMP":  0,
-                           "TRUMP":  -2,
+                           "TRUMP":  0,
                            "BTC":  1
                        },
-    "aiSummary":  "DXY stabilan na 103.68 bez materijalne promjene, dok Houthi napadi na Ras Tanura rafineriju i minska polja u Hormuzskom tjesnacu zadržavaju naftu (WTI $85.9) i ratnu premiju visokom. Fear & Greed ostaje u ekstremnom strahu (12) - osma uzastopna sesija - unatoč Thanksgiving reboundu BTC-a (+8%) i lansiranju prvog europskog švicarskog spot BTC ETF-a. Rekordni ETF odljevi i pad stablecoin ponude za 12% u 30 dana upozoravaju da je oporavak BTC-a iznad $61.7k krhak, dok ETH Glamsterdam test i Fidelity LINK ETF filing pružaju selektivne pozitivne katalizatore.",
+    "aiSummary":  "DXY stabilan na 103.80, Houthi napadi na saudijske rafinerije drže naftu (WTI $85.18) i ratnu premiju visokom. Fear & Greed ostaje u ekstremnom strahu (11), BTC konsolidira na $61.7k nakon dna $57.2k ranije ovog tjedna uz BTC dominanciju od 58.8%. S&P 500 tjedno +3.9% vođen Nvidia-inim oporavkom pruža rizik-on signal, dok Fidelity LINK ETF filing i XRP Ledger lending glasovanje nude selektivne pozitivne katalizatore za altcoine.",
     "warActive":  true,
-    "btcDom":  57.8,
-    "stableDom":  13.0,
-    "oil":  85.9
+    "btcDom":  58.8,
+    "stableDom":  11.42,
+    "oil":  85.18
 }
