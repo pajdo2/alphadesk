@@ -1,7 +1,7 @@
 {
-    "dxy":  104.31,
-    "changeSummary":  "Inicijalizacija s ispravljenim macroPenalty (0 umjesto -1) i revidiranim Fear & Greed indeksom na 12.",
-    "lastUpdated":  "2026-11-24T14:00:00Z",
+    "dxy":  103.70,
+    "changeSummary":  "DXY je blago pao s 104.31 na 103.70, BTC se stabilizirao iznad $60k uz prvi pozitivni tjedan u 8 tjedana, ali nafta je naglo porasla na $85 zbog Houthi napada na saudijsku rafineriju što je aktiviralo warActive i podiglo macroPenalty na 1.",
+    "lastUpdated":  "2026-11-27T12:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -16,13 +16,13 @@
 
                              ],
                      "BNB":  [
-                                 "DOJ traži oduzimanje $1.1B USDC vezanih uz Binance"
+
                              ],
                      "SUI":  [
-
+                                 "SUI odbijen s $0.644, slab kratkoročni trend"
                              ],
                      "AVAX":  [
-
+                                  "AVAX -16.4% u zadnjih 7 dana - slab momentum"
                               ],
                      "PENGU":  [
 
@@ -52,8 +52,7 @@
 
                                ],
                      "ETH":  [
-                                 "ETF odljevi $85M, 7 uzastopnih dana odljeva",
-                                 "Podrška $1.700 krhka, Nvidia rast vraćen"
+                                 "BlackRock ETF odljev $68.5M ETH u tjednom periodu"
                              ],
                      "LINK":  [
 
@@ -65,13 +64,12 @@
 
                                ],
                      "BTC":  [
-                                 "5 uzastopnih dana ETF odljeva, ukupno $570M",
-                                 "BTC roundtrip $64k u 1h – slab momentum"
+                                 "BlackRock ETF klijenti prodali $329M BTC ovaj tjedan"
                              ]
                  },
-    "sp500Ret5d":  -4.0,
+    "sp500Ret5d":  3.9,
     "fearGreed":  12,
-    "macroPenalty":  0,
+    "macroPenalty":  1,
     "catalysts":  {
                       "ACT":  [
 
@@ -83,13 +81,13 @@
 
                                 ],
                       "XRP":  [
-                                  "XRP momentum raste unatoč neuspjehu testa $1"
+                                  "GraniteShares 3x XRP ETF filing kod SEC-a"
                               ],
                       "BNB":  [
 
                               ],
                       "SUI":  [
-
+                                  "Pumpfun otvorio SUI token trading 24. studenog"
                               ],
                       "AVAX":  [
 
@@ -110,7 +108,7 @@
 
                                  ],
                       "SOL":  [
-
+                                  "Povrat iznad $70 uz rast sentimenta i momenta"
                               ],
                       "ADA":  [
 
@@ -122,10 +120,10 @@
 
                                 ],
                       "ETH":  [
-                                  "CFTC dopušta kripto u operativnim rezervama burzi"
+                                  "Glamsterdam upgrade test potvrđen za 15. prosinca"
                               ],
                       "LINK":  [
-
+                                   "Fidelity filed spot LINK ETF (FLNK) kod SEC-a"
                                ],
                       "PUMP":  [
 
@@ -134,8 +132,7 @@
 
                                 ],
                       "BTC":  [
-                                  "Saylor/Strategy nastavlja kupnju BTC-a",
-                                  "BlackRock tokenizira fond u Hong Kongu"
+                                  "Oporavak iznad $60k, prvi pozitivni tjedan u 8 tjedana"
                               ]
                   },
     "regime":  "BEAR",
@@ -144,27 +141,27 @@
                            "MEME":  0,
                            "ANIME":  0,
                            "XRP":  1,
-                           "BNB":  -1,
-                           "SUI":  0,
+                           "BNB":  0,
+                           "SUI":  1,
                            "AVAX":  0,
                            "PENGU":  0,
                            "BOME":  0,
                            "DOGS":  0,
                            "NOT":  0,
                            "PEOPLE":  0,
-                           "SOL":  0,
+                           "SOL":  1,
                            "ADA":  0,
                            "PNUT":  0,
                            "AIXBT":  0,
-                           "ETH":  -1,
-                           "LINK":  0,
+                           "ETH":  1,
+                           "LINK":  2,
                            "PUMP":  0,
                            "TRUMP":  0,
                            "BTC":  -1
                        },
-    "aiSummary":  "DXY na 104.31 – dolar ostaje jak i vrši pritisak na rizičnu imovinu. Fear & Greed indeks u dubokoj ekstremnoj zoni straha (12), BTC oscilira oko $60k uz pet uzastopnih dana ETF odljeva od ukupno $570M i S&P 500 koji je prošli tjedan pao 8.61%. Preporučuje se oprez i čekanje stabilizacije tržišta prije novih ulazaka u pozicije.",
-    "warActive":  false,
-    "btcDom":  58.5,
-    "stableDom":  6.5,
-    "oil":  72
+    "aiSummary":  "DXY blago pao na 103.70 u Thanksgiving tjednu, ali Houthi napadi na saudijsku rafineriju i Hormuzski tjesnac guraju naftu (WTI $85) i aktiviraju ratnu premiju. Fear & Greed ostaje u ekstremnom strahu (12), no BTC se vratio iznad $60k i bilježi prvi pozitivni tjedan u 8 tjedana uz snažan S&P 500 (+3.9%). Fidelity spot LINK ETF filing pozitivan je katalizator za altcoins, ali ETF odljevi i geopolitički rizici preporučuju selektivan pristup.",
+    "warActive":  true,
+    "btcDom":  57.5,
+    "stableDom":  13.0,
+    "oil":  85
 }
