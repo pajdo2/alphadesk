@@ -1,13 +1,13 @@
 {
     "dxy":  103.70,
-    "changeSummary":  "DXY je blago pao s 104.31 na 103.70, BTC se stabilizirao iznad $60k uz prvi pozitivni tjedan u 8 tjedana, ali nafta je naglo porasla na $85 zbog Houthi napada na saudijsku rafineriju što je aktiviralo warActive i podiglo macroPenalty na 1.",
+    "changeSummary":  "S&P 500 Thanksgiving rebound (+4%) podupire BTC iznad $61k, ETH kataliziran Glamsterdam upgradeom (15. 12.), TRUMP urušen ispod $1 uz regulatorni pritisak, makro faktori (DXY/nafta/F&G) ostaju nepromijenjeni.",
     "lastUpdated":  "2026-11-27T12:00:00Z",
     "warnings":  {
                      "ACT":  [
 
                              ],
                      "MEME":  [
-
+                               "Extreme Fear F&G=12, memecoins pod posebnim pritiskom"
                               ],
                      "ANIME":  [
 
@@ -16,13 +16,13 @@
 
                              ],
                      "BNB":  [
-
+                               "Miješani signali, nema jasnog trenda oporavka"
                              ],
                      "SUI":  [
-                                 "SUI odbijen s $0.644, slab kratkoročni trend"
+                               "Bluefin gasí perp futures na SUI mreži"
                              ],
                      "AVAX":  [
-                                  "AVAX -16.4% u zadnjih 7 dana - slab momentum"
+                               "Slabi trend, ispod dugoročnih MA, RSI=37"
                               ],
                      "PENGU":  [
 
@@ -43,7 +43,7 @@
 
                              ],
                      "ADA":  [
-
+                               "Ispod 30-dnevnog SMA, umjeren rebound bez potvrde"
                              ],
                      "PNUT":  [
 
@@ -52,7 +52,7 @@
 
                                ],
                      "ETH":  [
-                                 "BlackRock ETF odljev $68.5M ETH u tjednom periodu"
+
                              ],
                      "LINK":  [
 
@@ -61,13 +61,14 @@
 
                               ],
                      "TRUMP":  [
-
+                                "TRUMP ispod $1, pad 94% od ATH, dump rizik visok",
+                                "Trump gala-večera izazvala regulatornu pažnju"
                                ],
                      "BTC":  [
-                                 "BlackRock ETF klijenti prodali $329M BTC ovaj tjedan"
+                               "$6.8B opcijski istjek s bearish setupom danas"
                              ]
                  },
-    "sp500Ret5d":  3.9,
+    "sp500Ret5d":  4.0,
     "fearGreed":  12,
     "macroPenalty":  1,
     "catalysts":  {
@@ -81,13 +82,13 @@
 
                                 ],
                       "XRP":  [
-                                  "GraniteShares 3x XRP ETF filing kod SEC-a"
+                                "AI-plaćanja rekord oboren, raste prema $1 otporu"
                               ],
                       "BNB":  [
 
                               ],
                       "SUI":  [
-                                  "Pumpfun otvorio SUI token trading 24. studenog"
+                                "Staking-ETF priljevi, ciljni otpor $0.754"
                               ],
                       "AVAX":  [
 
@@ -108,7 +109,7 @@
 
                                  ],
                       "SOL":  [
-                                  "Povrat iznad $70 uz rast sentimenta i momenta"
+                                "Solana AI Playground za blockchain developere"
                               ],
                       "ADA":  [
 
@@ -120,10 +121,10 @@
 
                                 ],
                       "ETH":  [
-                                  "Glamsterdam upgrade test potvrđen za 15. prosinca"
+                                "Glamsterdam upgrade test potvrđen za 15. prosinca"
                               ],
                       "LINK":  [
-                                   "Fidelity filed spot LINK ETF (FLNK) kod SEC-a"
+                                "Fidelity spot LINK ETF filing pozitivan katalizator"
                                ],
                       "PUMP":  [
 
@@ -132,18 +133,18 @@
 
                                 ],
                       "BTC":  [
-                                  "Oporavak iznad $60k, prvi pozitivni tjedan u 8 tjedana"
+                                "Drugi uzastopni tjedan oporavka, iznad $61k"
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
                            "ACT":  0,
-                           "MEME":  0,
+                           "MEME":  -1,
                            "ANIME":  0,
                            "XRP":  1,
                            "BNB":  0,
-                           "SUI":  1,
-                           "AVAX":  0,
+                           "SUI":  0,
+                           "AVAX":  -1,
                            "PENGU":  0,
                            "BOME":  0,
                            "DOGS":  0,
@@ -156,12 +157,12 @@
                            "ETH":  1,
                            "LINK":  2,
                            "PUMP":  0,
-                           "TRUMP":  0,
-                           "BTC":  -1
+                           "TRUMP":  -2,
+                           "BTC":  0
                        },
-    "aiSummary":  "DXY blago pao na 103.70 u Thanksgiving tjednu, ali Houthi napadi na saudijsku rafineriju i Hormuzski tjesnac guraju naftu (WTI $85) i aktiviraju ratnu premiju. Fear & Greed ostaje u ekstremnom strahu (12), no BTC se vratio iznad $60k i bilježi prvi pozitivni tjedan u 8 tjedana uz snažan S&P 500 (+3.9%). Fidelity spot LINK ETF filing pozitivan je katalizator za altcoins, ali ETF odljevi i geopolitički rizici preporučuju selektivan pristup.",
+    "aiSummary":  "DXY stabilan na 103.70 bez promjene, dok Houthi napadi na saudijsku rafineriju Ras Tanura i minska polja u Hormuzskom tjesnacu drže naftu (WTI $85.9) i ratnu premiju visokom. Fear & Greed ostaje u ekstremnom strahu (12) unatoč snažnom Thanksgiving reboundu S&P 500 (+4%) i BTC-u iznad $61k koji bilježi drugi uzastopni tjedan oporavka. TRUMP meme coin urušio se ispod $1 uz regulatorni pritisak, dok ETH Glamsterdam upgrade test 15. prosinca i Fidelity LINK ETF filing pružaju selektivne pozitivne katalizatore.",
     "warActive":  true,
     "btcDom":  57.5,
     "stableDom":  13.0,
-    "oil":  85
+    "oil":  85.9
 }
