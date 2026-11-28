@@ -15,10 +15,10 @@
       "stop": 58754.784,
       "conf": 33,
       "targetPct": 8.85,
-      "status": "AKTIVAN",
-      "closePrice": null,
-      "closePct": null,
-      "autoClose": false,
+      "status": "PROMAŠAJ",
+      "closePrice": 59250.58,
+      "closePct": -3.19,
+      "autoClose": true,
       "engineVer": "v5.402",
       "d1Hit": false,
       "d2Hit": false,
@@ -28,8 +28,9 @@
       ],
       "peakPrice": 61225.38,
       "peakPct": 0.04,
-      "maePrice": 60536,
-      "maePct": -1.09
+      "maePrice": 59250.58,
+      "maePct": -3.19,
+      "closeReason": "⏰ Vrijeme isteklo (24/7)"
     },
     {
       "id": "1795242723150",
@@ -10402,5 +10403,5 @@
       "fwdPct": null
     }
   ],
-  "updatedAt": "2026-11-26T10:50:54.451Z"
+  "updatedAt": "2026-11-28T10:38:20.622Z"
 }
