@@ -1,7 +1,7 @@
 {
-    "dxy":  104.15,
-    "changeSummary":  "Macro uvjeti stabilni vs jutarnjeg mjerenja — DXY 104.15 i F&G 19 nepromijenjeni, BTC vraća $60.6k uz S&P tjedni rebound +5.6% i BTC dominacijom koja raste na 57.8%.",
-    "lastUpdated":  "2026-11-30T18:00:00Z",
+    "dxy":  104.29,
+    "changeSummary":  "DXY blago porastao na 104.29 (sa 104.15), Fear & Greed ostaje u ekstremnom strahu (19), a Strategy-ev izlaz iz MSCI indeksa uvodi novi pritisak na BTC cijenu.",
+    "lastUpdated":  "2026-11-30T22:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -43,7 +43,7 @@
 
                              ],
                      "ADA":  [
-
+                                 "Hoskinson: kriptografski problem rješiv ali frustrirajuć"
                              ],
                      "PNUT":  [
 
@@ -52,10 +52,10 @@
 
                                ],
                      "ETH":  [
-                               "Rekordnih $5.78B ETF odljeva u studenom, 8 dana zaredom"
+                                 "Višemjesečni minimum kod $1,656, povećan rizik daljnjeg pada"
                              ],
                      "LINK":  [
-                               "CCIP podrška ukinuta za 11 lanaca 30.11."
+                                  "CCIP ugašen na 11 lanaca, gubitak cross-chain funkcije"
                               ],
                      "PUMP":  [
 
@@ -64,12 +64,14 @@
 
                                ],
                      "BTC":  [
-                              "MSTR i Metaplanet izbačeni iz MSCI indeksa"
+                                 "8 uzastopnih dana ETF odljeva, ukupno -$5.78B",
+                                 "Strategy izlazi iz MSCI indeksa, pritisak na cijenu",
+                                 "Najgori studeni od 2022., pad -23% MTD"
                              ]
                  },
     "sp500Ret5d":  5.6,
     "fearGreed":  19,
-    "macroPenalty":  1,
+    "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
 
@@ -84,7 +86,7 @@
 
                               ],
                       "BNB":  [
-                               "BNB Chain x Woori Bank - pilot stablecoin plaćanja"
+                                  "Binance planira tokenizirana IPO-a čim regulatori odobre"
                               ],
                       "SUI":  [
 
@@ -132,7 +134,7 @@
 
                                 ],
                       "BTC":  [
-                               "BTC vraća $60k, analitičar cilja $72k rally"
+                                  "Kitovi akumuliraju 121,117 BTC unatoč rekordnim ETF odljevima"
                               ]
                   },
     "regime":  "BEAR",
@@ -150,18 +152,18 @@
                            "NOT":  0,
                            "PEOPLE":  0,
                            "SOL":  0,
-                           "ADA":  0,
+                           "ADA":  -1,
                            "PNUT":  0,
                            "AIXBT":  0,
                            "ETH":  -1,
-                           "LINK":  -1,
+                           "LINK":  -2,
                            "PUMP":  0,
                            "TRUMP":  0,
-                           "BTC":  -1
+                           "BTC":  -2
                        },
-    "aiSummary":  "DXY drži razinu 104.15 dok tržišta iščekuju ključne podatke o zaposlenosti koji će odrediti smjer Fed politike u prosincu. Fear & Greed ostaje u ekstremnom strahu (19), BTC konsolidira iznad $60k unatoč rekordnim ETF odljevima od $5.78B u studenom i 8 uzastopnih dana neto odljeva. S&P 500 tjedno +5.6% pruža risk-on signal, ali geopolitičke napetosti oko US-Iran sukoba i Chainlinkovo ukidanje CCIP-a za 11 lanaca ostaju ključni faktori za nadolazeći tjedan.",
-    "warActive":  true,
-    "btcDom":  57.8,
-    "stableDom":  13.3,
+    "aiSummary":  "DXY raste na 104.29 uz povećane Fed rate hike spekulacije, dok Fear & Greed ostaje u ekstremnom strahu (19) i BTC konsolidira blizu $59,500 nakon najgoreg studenog od 2022. Kitovi akumuliraju 121,117 BTC unatoč rekordnim ETF odljevima od $5.78B u studenom i 8 uzastopnih dana neto odljeva, dok Chainlink danas gasi CCIP na 11 lanaca što oslabljuje cross-chain infrastrukturu. Ako S&P nastavi oporavak prošlotjednih +5.6%, risk-on sentiment mogao bi poduprijeti kratkoročni BTC bounce iznad $60k u prosincu.",
+    "warActive":  false,
+    "btcDom":  57.6,
+    "stableDom":  7.5,
     "oil":  83.0
 }
