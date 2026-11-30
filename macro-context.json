@@ -1,7 +1,7 @@
 {
     "dxy":  104.15,
-    "changeSummary":  "Fear & Greed oporavio s 11 na 19, DXY porastao na 104.15, nafta pala na $83.00, S&P 500 snažno +5.6% vođen Nvidia oporavkom dok BTC konsolidira oko $60k uz rekordnih $5.78B ETF odljeva u studenom.",
-    "lastUpdated":  "2026-11-30T12:00:00Z",
+    "changeSummary":  "Macro uvjeti stabilni vs jutarnjeg mjerenja — DXY 104.15 i F&G 19 nepromijenjeni, BTC vraća $60.6k uz S&P tjedni rebound +5.6% i BTC dominacijom koja raste na 57.8%.",
+    "lastUpdated":  "2026-11-30T18:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -13,7 +13,7 @@
 
                                ],
                      "XRP":  [
-                                 "Ripple unlock 1B tokena 1.12. - prodajni pritisak"
+
                              ],
                      "BNB":  [
 
@@ -40,7 +40,7 @@
 
                                 ],
                      "SOL":  [
-                                 "SOL -26.3% u studenom, nastavak bearish trenda"
+
                              ],
                      "ADA":  [
 
@@ -49,22 +49,22 @@
 
                               ],
                      "AIXBT":  [
-                                   "AI kripto breakthrough glasine demantovane"
+
                                ],
                      "ETH":  [
-                                 "ETH najlošiji mj. gubitak -27.1%, bez katalizatora"
+                               "Rekordnih $5.78B ETF odljeva u studenom, 8 dana zaredom"
                              ],
                      "LINK":  [
-
+                               "CCIP podrška ukinuta za 11 lanaca 30.11."
                               ],
                      "PUMP":  [
 
                               ],
                      "TRUMP":  [
-                                   "WLFI pao >50%, USD1 izgubio peg - visoki rizik"
+
                                ],
                      "BTC":  [
-                                 "BTC mining cost > tržišne cijene - bottom signal"
+                              "MSTR i Metaplanet izbačeni iz MSCI indeksa"
                              ]
                  },
     "sp500Ret5d":  5.6,
@@ -81,10 +81,10 @@
 
                                 ],
                       "XRP":  [
-                                  "$0.91 support drži - ključna razina za oporavak"
+
                               ],
                       "BNB":  [
-
+                               "BNB Chain x Woori Bank - pilot stablecoin plaćanja"
                               ],
                       "SUI":  [
 
@@ -132,7 +132,7 @@
 
                                 ],
                       "BTC":  [
-                                  "Saylor nagovješćuje BTC najavu - moguća nova kupnja"
+                               "BTC vraća $60k, analitičar cilja $72k rally"
                               ]
                   },
     "regime":  "BEAR",
@@ -140,8 +140,8 @@
                            "ACT":  0,
                            "MEME":  0,
                            "ANIME":  0,
-                           "XRP":  -1,
-                           "BNB":  0,
+                           "XRP":  0,
+                           "BNB":  1,
                            "SUI":  0,
                            "AVAX":  0,
                            "PENGU":  0,
@@ -149,19 +149,19 @@
                            "DOGS":  0,
                            "NOT":  0,
                            "PEOPLE":  0,
-                           "SOL":  -1,
+                           "SOL":  0,
                            "ADA":  0,
                            "PNUT":  0,
-                           "AIXBT":  -1,
+                           "AIXBT":  0,
                            "ETH":  -1,
-                           "LINK":  0,
+                           "LINK":  -1,
                            "PUMP":  0,
-                           "TRUMP":  -2,
-                           "BTC":  1
+                           "TRUMP":  0,
+                           "BTC":  -1
                        },
-    "aiSummary":  "DXY porastao na 104.15 uz iščekivanje podataka o zaposlenosti, WTI nafta drži razinu oko $83 dok Houthi napadi i dalje podržavaju ratnu premiju. Fear & Greed ostaje u ekstremnom strahu (19), BTC konsolidira oko $60k s dominacijom od 57.6% uz sva glavna kripta koja bilježe gubitke 20-27% u studenom i rekordnih $5.78B ETF odljeva. S&P 500 tjedno +5.6% vođen Nvidia oporavkom pruža risk-on signal, ali Saylorov nagovještaj BTC najave i XRP unlock 1B tokena 1.12. su ključni katalizatori za nadolazeći tjedan.",
+    "aiSummary":  "DXY drži razinu 104.15 dok tržišta iščekuju ključne podatke o zaposlenosti koji će odrediti smjer Fed politike u prosincu. Fear & Greed ostaje u ekstremnom strahu (19), BTC konsolidira iznad $60k unatoč rekordnim ETF odljevima od $5.78B u studenom i 8 uzastopnih dana neto odljeva. S&P 500 tjedno +5.6% pruža risk-on signal, ali geopolitičke napetosti oko US-Iran sukoba i Chainlinkovo ukidanje CCIP-a za 11 lanaca ostaju ključni faktori za nadolazeći tjedan.",
     "warActive":  true,
-    "btcDom":  57.6,
-    "stableDom":  8.2,
+    "btcDom":  57.8,
+    "stableDom":  13.3,
     "oil":  83.0
 }
