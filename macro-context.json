@@ -1,7 +1,7 @@
 {
-    "dxy":  103.80,
-    "changeSummary":  "Makro ostaje gotovo nepromijenjeno: Fear & Greed pao na 11 (s 12), DXY blago porastao na 103.80, nafta stabilna na $85.18, BTC dominancija porasla na 58.8% dok BTC konsolidira iznad $61k.",
-    "lastUpdated":  "2026-11-27T18:30:00Z",
+    "dxy":  104.15,
+    "changeSummary":  "Fear & Greed oporavio s 11 na 19, DXY porastao na 104.15, nafta pala na $83.00, S&P 500 snažno +5.6% vođen Nvidia oporavkom dok BTC konsolidira oko $60k uz rekordnih $5.78B ETF odljeva u studenom.",
+    "lastUpdated":  "2026-11-30T12:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -13,10 +13,10 @@
 
                                ],
                      "XRP":  [
-
+                                 "Ripple unlock 1B tokena 1.12. - prodajni pritisak"
                              ],
                      "BNB":  [
-                                 "Neke USDC rute povlačenja ostaju pauzirane"
+
                              ],
                      "SUI":  [
 
@@ -40,19 +40,19 @@
 
                                 ],
                      "SOL":  [
-
+                                 "SOL -26.3% u studenom, nastavak bearish trenda"
                              ],
                      "ADA":  [
-                                 "ADA ispod svih MA, oporavak nepotvrdjen, -27.5% 30d"
+
                              ],
                      "PNUT":  [
 
                               ],
                      "AIXBT":  [
-
+                                   "AI kripto breakthrough glasine demantovane"
                                ],
                      "ETH":  [
-
+                                 "ETH najlošiji mj. gubitak -27.1%, bez katalizatora"
                              ],
                      "LINK":  [
 
@@ -61,15 +61,14 @@
 
                               ],
                      "TRUMP":  [
-
+                                   "WLFI pao >50%, USD1 izgubio peg - visoki rizik"
                                ],
                      "BTC":  [
-                                 "Rekordni ETF odljevi, stablecoin supply -5.8% u 30d",
-                                 "Bitcoin Core wallet otkriva node koji prati adresu"
+                                 "BTC mining cost > tržišne cijene - bottom signal"
                              ]
                  },
-    "sp500Ret5d":  3.9,
-    "fearGreed":  11,
+    "sp500Ret5d":  5.6,
+    "fearGreed":  19,
     "macroPenalty":  1,
     "catalysts":  {
                       "ACT":  [
@@ -82,11 +81,10 @@
 
                                 ],
                       "XRP":  [
-                                  "XRP Ledger lending: 28/35 validatora glasuje za",
-                                  "XRP testira $1 po šesti put, vault aktivacija 9.12."
+                                  "$0.91 support drži - ključna razina za oporavak"
                               ],
                       "BNB":  [
-                                  "Binance uklonio zadnje post-hack suspenzije povlačenja"
+
                               ],
                       "SUI":  [
 
@@ -122,20 +120,19 @@
 
                                 ],
                       "ETH":  [
-                                  "Glamsterdam zadnji testnet zakazan za 15. prosinca"
+
                               ],
                       "LINK":  [
-                                   "Fidelity podnio S-1 za spot LINK ETF (FLNK/Nasdaq)",
-                                   "Grayscale kupio 407,300 LINK via Coinbase Prime"
+
                                ],
                       "PUMP":  [
 
                                ],
                       "TRUMP":  [
-                                    "US strateška BTC rezerva: prijedlog min. 20g držanja"
+
                                 ],
                       "BTC":  [
-                                  "BTC rebound iznad $61k, dno $57.2k ostaje u leđima"
+                                  "Saylor nagovješćuje BTC najavu - moguća nova kupnja"
                               ]
                   },
     "regime":  "BEAR",
@@ -143,8 +140,8 @@
                            "ACT":  0,
                            "MEME":  0,
                            "ANIME":  0,
-                           "XRP":  1,
-                           "BNB":  1,
+                           "XRP":  -1,
+                           "BNB":  0,
                            "SUI":  0,
                            "AVAX":  0,
                            "PENGU":  0,
@@ -152,19 +149,19 @@
                            "DOGS":  0,
                            "NOT":  0,
                            "PEOPLE":  0,
-                           "SOL":  0,
-                           "ADA":  -1,
+                           "SOL":  -1,
+                           "ADA":  0,
                            "PNUT":  0,
-                           "AIXBT":  0,
-                           "ETH":  1,
-                           "LINK":  2,
+                           "AIXBT":  -1,
+                           "ETH":  -1,
+                           "LINK":  0,
                            "PUMP":  0,
-                           "TRUMP":  0,
+                           "TRUMP":  -2,
                            "BTC":  1
                        },
-    "aiSummary":  "DXY stabilan na 103.80, Houthi napadi na saudijske rafinerije drže naftu (WTI $85.18) i ratnu premiju visokom. Fear & Greed ostaje u ekstremnom strahu (11), BTC konsolidira na $61.7k nakon dna $57.2k ranije ovog tjedna uz BTC dominanciju od 58.8%. S&P 500 tjedno +3.9% vođen Nvidia-inim oporavkom pruža rizik-on signal, dok Fidelity LINK ETF filing i XRP Ledger lending glasovanje nude selektivne pozitivne katalizatore za altcoine.",
+    "aiSummary":  "DXY porastao na 104.15 uz iščekivanje podataka o zaposlenosti, WTI nafta drži razinu oko $83 dok Houthi napadi i dalje podržavaju ratnu premiju. Fear & Greed ostaje u ekstremnom strahu (19), BTC konsolidira oko $60k s dominacijom od 57.6% uz sva glavna kripta koja bilježe gubitke 20-27% u studenom i rekordnih $5.78B ETF odljeva. S&P 500 tjedno +5.6% vođen Nvidia oporavkom pruža risk-on signal, ali Saylorov nagovještaj BTC najave i XRP unlock 1B tokena 1.12. su ključni katalizatori za nadolazeći tjedan.",
     "warActive":  true,
-    "btcDom":  58.8,
-    "stableDom":  11.42,
-    "oil":  85.18
+    "btcDom":  57.6,
+    "stableDom":  8.2,
+    "oil":  83.0
 }
