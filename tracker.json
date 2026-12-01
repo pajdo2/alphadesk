@@ -27,8 +27,8 @@
         "btcdom",
         "jurenje"
       ],
-      "peakPrice": 6.64,
-      "peakPct": 3.75,
+      "peakPrice": 6.645,
+      "peakPct": 3.83,
       "maePrice": 6.396,
       "maePct": -0.06,
       "partialHit": true,
@@ -50,10 +50,10 @@
       "stop": 0.22992,
       "conf": 55,
       "targetPct": 20,
-      "status": "AKTIVAN",
-      "closePrice": null,
-      "closePct": null,
-      "autoClose": false,
+      "status": "PROMAŠAJ",
+      "closePrice": 0.2419,
+      "closePct": 1,
+      "autoClose": true,
       "engineVer": "v5.411",
       "d1Hit": false,
       "d2Hit": false,
@@ -64,7 +64,8 @@
       "peakPrice": 0.2419,
       "peakPct": 1,
       "maePrice": 0.2391,
-      "maePct": -0.17
+      "maePct": -0.17,
+      "closeReason": "🔄 CHoCH Bearish — exit (struktura puknula)"
     },
     {
       "id": "1796045588009",
@@ -93,8 +94,8 @@
         "btcdom",
         "jurenje"
       ],
-      "peakPrice": 0.05254,
-      "peakPct": 7.42,
+      "peakPrice": 0.05259,
+      "peakPct": 7.52,
       "maePrice": 0.04887,
       "maePct": -0.08
     },
@@ -125,8 +126,8 @@
         "btcdom",
         "jurenje"
       ],
-      "peakPrice": 97.35,
-      "peakPct": 4.88,
+      "peakPrice": 97.42,
+      "peakPct": 4.96,
       "maePrice": 92.7,
       "maePct": -0.13
     },
@@ -10649,5 +10650,5 @@
       "fwdPct": null
     }
   ],
-  "updatedAt": "2026-12-01T07:52:36.016Z"
+  "updatedAt": "2026-12-01T07:52:40.946Z"
 }
