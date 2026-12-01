@@ -1,7 +1,7 @@
 {
     "dxy":  104.4,
-    "changeSummary":  "Binance hakiran u rekordnom napadu (FBI: North Korea) uz $1.57B likvidacija, dok Coinbase dobiva OCC licencu i BTC drži $60K uz nepromijenjeni BEAR sentiment.",
-    "lastUpdated":  "2026-12-01T23:00:00Z",
+    "changeSummary":  "macroPenalty ispravljen na 0 jer F&G bonus (-1) ne može spustiti penaltu ispod donje granice, svi ostali makro pokazatelji (DXY 104.40, F&G 12, BTC dom 58.7%) ostaju nepromijenjeni.",
+    "lastUpdated":  "2026-12-01T12:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -16,7 +16,7 @@
 
                              ],
                      "BNB":  [
-                                 "Binance hakiran - FBI: North Korea TraderTraitor"
+
                              ],
                      "SUI":  [
 
@@ -49,10 +49,10 @@
 
                               ],
                      "AIXBT":  [
-
+                                   "AI glasine o kriptografiji - stručnjaci odbacili prijetnju"
                                ],
                      "ETH":  [
-                                 "ETF odljevi nastavljaju se, ETH oko $1.7K"
+
                              ],
                      "LINK":  [
 
@@ -64,7 +64,8 @@
 
                                ],
                      "BTC":  [
-                                 "Rekordni ETF odljevi $5.78B u studenom"
+                                 "Rekordni ETF odljevi $5.8B u studenom",
+                                 "BTC pao 23% u studenom - najgori pad od lipnja 2022."
                              ]
                  },
     "sp500Ret5d":  5.6,
@@ -81,7 +82,7 @@
 
                                 ],
                       "XRP":  [
-                                  "Lending protokol lansira 11. prosinca"
+                                  "Zlatni križ signal, XRP Ledger lending protokol 11.12."
                               ],
                       "BNB":  [
 
@@ -105,7 +106,7 @@
 
                               ],
                       "PEOPLE":  [
-
+                                     "Južna Koreja odgodila kripto porez do 2029."
                                  ],
                       "SOL":  [
 
@@ -120,20 +121,19 @@
 
                                 ],
                       "ETH":  [
-
+                                  "ETH proboj iznad $1,700, bullish momentum raste"
                               ],
                       "LINK":  [
 
                                ],
                       "PUMP":  [
-                                   "Perpetuals dobili real-time order book"
+                                   "Pump.fun dodao order book za perp ugovore"
                                ],
                       "TRUMP":  [
-                                    "Trump Media uzeo $450M kredit osiguran BTC-om"
+
                                 ],
                       "BTC":  [
-                                  "Dno signali grade se ispod $61K",
-                                  "Coinbase dobio OCC nacionalnu bankovnu licencu"
+
                               ]
                   },
     "regime":  "BEAR",
@@ -142,27 +142,27 @@
                            "MEME":  0,
                            "ANIME":  0,
                            "XRP":  1,
-                           "BNB":  -2,
+                           "BNB":  0,
                            "SUI":  0,
                            "AVAX":  0,
                            "PENGU":  0,
                            "BOME":  0,
                            "DOGS":  0,
                            "NOT":  0,
-                           "PEOPLE":  0,
+                           "PEOPLE":  1,
                            "SOL":  0,
                            "ADA":  0,
                            "PNUT":  0,
                            "AIXBT":  0,
-                           "ETH":  -1,
+                           "ETH":  1,
                            "LINK":  0,
                            "PUMP":  1,
-                           "TRUMP":  1,
-                           "BTC":  1
+                           "TRUMP":  0,
+                           "BTC":  -1
                        },
-    "aiSummary":  "DXY se drži stabilno na 104.40 dok tržišta iščekuju Fed odluku o povišenju u prosincu uz 70% vjerojatnost dodatnog povišenja u siječnju, a RSI dolara signalizira moguću prenaprodanost. Fear & Greed ostaje u ekstremnom strahu (12), BTC konsolidira iznad $60,000 uz dominaciju od 58.7%, a Coinbase je dobio OCC nacionalnu bankovnu licencu kao prva kripto burza — historijski bullish signal za sektor. BEAR struktura ostaje dominantna nakon rekordnog pada od 24% u studenom, dok Binance hack (FBI: North Korea TraderTraitor) generira sistemski rizik i $1.57B likvidacija.",
+    "aiSummary":  "DXY ostaje stabilan na 104.40 uz rast Fed povišenja vjerojatnosti za prosinac i siječanj, dok Fear & Greed zadržava ekstremni strah (12) bez ikakve promjene. BTC konsolidira oko $61,000 s dominacijom od 58.7% nakon rekordnog pada od 23% u studenom, a AI-quantum prijetnja kriptografiji odbijena je kao teorijska od strane stručnjaka. BEAR struktura ostaje dominantna uz pozitivne katalizatore: XRP Ledger lansira lending protokol 11.12. a Pump.fun uvodi order book za perp ugovore.",
     "warActive":  false,
     "btcDom":  58.7,
-    "stableDom":  10.5,
+    "stableDom":  13.4,
     "oil":  83.0
 }
