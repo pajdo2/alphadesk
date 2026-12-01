@@ -1,6 +1,70 @@
 {
   "predictions": [
     {
+      "id": "1796111576223",
+      "timestamp": 1796111576223,
+      "sym": "LTC",
+      "type": "regular",
+      "direction": "LONG",
+      "date": "1. pro",
+      "entry": 43.38,
+      "target": 51.1884,
+      "d1Target": 46.1129,
+      "d2Target": 48.8459,
+      "d3Target": 51.1884,
+      "stop": 41.6448,
+      "conf": 61,
+      "targetPct": 18,
+      "status": "AKTIVAN",
+      "closePrice": null,
+      "closePct": null,
+      "autoClose": false,
+      "engineVer": "v5.413",
+      "d1Hit": false,
+      "d2Hit": false,
+      "d3Hit": false,
+      "ruleBreaks": [
+        "btcdom",
+        "jurenje"
+      ],
+      "peakPrice": 43.38,
+      "peakPct": 0,
+      "maePrice": 43.38,
+      "maePct": 0
+    },
+    {
+      "id": "1796111571348",
+      "timestamp": 1796111571348,
+      "sym": "LTC",
+      "type": "regular",
+      "direction": "LONG",
+      "date": "1. pro",
+      "entry": 43.38,
+      "target": 51.1884,
+      "d1Target": 46.1129,
+      "d2Target": 48.8459,
+      "d3Target": 51.1884,
+      "stop": 41.6448,
+      "conf": 59,
+      "targetPct": 18,
+      "status": "AKTIVAN",
+      "closePrice": null,
+      "closePct": null,
+      "autoClose": false,
+      "engineVer": "v5.413",
+      "d1Hit": false,
+      "d2Hit": false,
+      "d3Hit": false,
+      "ruleBreaks": [
+        "btcdom",
+        "jurenje"
+      ],
+      "peakPrice": 43.38,
+      "peakPct": 0,
+      "maePrice": 43.38,
+      "maePct": 0
+    },
+    {
       "id": "1796045613715",
       "timestamp": 1796045613715,
       "sym": "AVAX",
@@ -10650,5 +10714,5 @@
       "fwdPct": null
     }
   ],
-  "updatedAt": "2026-12-01T07:52:40.946Z"
+  "updatedAt": "2026-12-01T07:53:00.112Z"
 }
