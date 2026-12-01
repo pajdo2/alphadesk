@@ -1,19 +1,19 @@
 {
     "dxy":  104.4,
-    "changeSummary":  "Fear & Greed srušio se s 19 na 12 uz rekordne ETF odljeve od $6.2B u studenom, BTC drži $60,300 dok DXY blago raste na 104.40 uz pojačane Fed rate hike špekulacije.",
+    "changeSummary":  "Fear & Greed blago raste s 11 na 12, BTC dominacija jača na 58.6%, a macroPenalty ispravljen na 0 uz nepromijenjeni BEAR režim.",
     "lastUpdated":  "2026-12-01T22:00:00Z",
     "warnings":  {
                      "ACT":  [
 
                              ],
                      "MEME":  [
-
+                                 "Medvjeđe tržište - memecoini pod pojačanim pritiskom"
                               ],
                      "ANIME":  [
 
                                ],
                      "XRP":  [
-                               "1B XRP unlock povećava supply pritisak"
+                                 "Escrow unlock 1B XRP - mogući prodajni pritisak"
                              ],
                      "BNB":  [
 
@@ -40,7 +40,7 @@
 
                                 ],
                      "SOL":  [
-
+                                 "Rekordni ETF odljevi u studenom"
                              ],
                      "ADA":  [
 
@@ -52,7 +52,7 @@
 
                                ],
                      "ETH":  [
-
+                                 "Rekordni ETF odljevi u studenom - $5.78B ukupno"
                              ],
                      "LINK":  [
 
@@ -61,11 +61,10 @@
 
                               ],
                      "TRUMP":  [
-
+                                   "Medvjeđi sentiment - politički tokeni pod pritiskom"
                                ],
                      "BTC":  [
-                               "Rekordni ETF odljevi $6.2B u studenom",
-                               "Dollar na 20-mj. vrhu pritišće BTC"
+                                 "Pad 23% u studenom - najgori mjesec od mid-2022"
                              ]
                  },
     "sp500Ret5d":  5.6,
@@ -82,8 +81,8 @@
 
                                 ],
                       "XRP":  [
-                                "1B XRP escrow unlock 1. prosinca",
-                                "XRP Ledger lending protokol lansira 11. prosinca"
+                                  "Lending protokol na XRPL lansira 11. prosinca",
+                                  "Escrow unlock 1B XRP - 1. prosinca 7PM ET"
                               ],
                       "BNB":  [
 
@@ -128,22 +127,21 @@
 
                                ],
                       "PUMP":  [
-                                "Real-time order book dodan na perp ugovore"
+                                   "Dodan real-time order book na perp ugovorima"
                                ],
                       "TRUMP":  [
 
                                 ],
                       "BTC":  [
-                                "Kitovi akumuliraju unatoč rekordnim ETF odljevima",
-                                "AI rally podupire risk-on sentiment"
+                                  "Short squeeze potencijal iznad $60K, AI rally podrška"
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
                            "ACT":  0,
-                           "MEME":  0,
+                           "MEME":  -1,
                            "ANIME":  0,
-                           "XRP":  1,
+                           "XRP":  2,
                            "BNB":  0,
                            "SUI":  0,
                            "AVAX":  0,
@@ -152,17 +150,17 @@
                            "DOGS":  0,
                            "NOT":  0,
                            "PEOPLE":  0,
-                           "SOL":  0,
+                           "SOL":  -1,
                            "ADA":  0,
                            "PNUT":  0,
                            "AIXBT":  0,
-                           "ETH":  0,
+                           "ETH":  -1,
                            "LINK":  0,
                            "PUMP":  1,
-                           "TRUMP":  0,
-                           "BTC":  -1
+                           "TRUMP":  -1,
+                           "BTC":  0
                        },
-    "aiSummary":  "DXY ostaje visok na 104.40 uz pojačana tržišna očekivanja Fed povišenja u prosincu, dok Fear & Greed tone na ekstremni strah (12) kao najniža razina ovog ciklusa. BTC konsolidira iznad $60,300 potpomognut AI-driven dioničkim rallyjem (+5.6% S&P prošli tjedan), no rekordni ETF odljevi $6.2B u studenom i dominacija na 58.6% potvrđuju BEAR režim bez altcoin rotacije. XRP lansira lending protokol 11. prosinca, a PUMP dodaje order book na perp ugovore — kratkoročni katalizatori u inače medvjeđem okolišu.",
+    "aiSummary":  "DXY se stabilizira na 104.40 uz potpuno ugrađena tržišna očekivanja Fed povišenja u prosincu i 70% šanse za još jedno u siječnju, dok RSI dolara signalizira moguću prenaprodanost. Fear & Greed indeks drži ekstremni strah na 12, a BTC konsolidira iznad $60,000 nakon rekordnog pada od 23% u studenom i rekordnih ETF odljeva od $5.78B — BEAR struktura ostaje dominantna. XRP lending protokol lansira 11. prosinca uz escrow unlock 1B XRP danas, dok BTC dominacija raste na 58.6% bez naznaka altcoin rotacije.",
     "warActive":  false,
     "btcDom":  58.6,
     "stableDom":  8.5,
