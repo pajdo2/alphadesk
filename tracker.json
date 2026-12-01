@@ -1,6 +1,38 @@
 {
   "predictions": [
     {
+      "id": "1796111587988",
+      "timestamp": 1796111587988,
+      "sym": "UNI",
+      "type": "regular",
+      "direction": "LONG",
+      "date": "1. pro",
+      "entry": 4.942,
+      "target": 6.4246,
+      "d1Target": 5.4609,
+      "d2Target": 5.9798,
+      "d3Target": 6.4246,
+      "stop": 4.7443,
+      "conf": 57,
+      "targetPct": 30,
+      "status": "AKTIVAN",
+      "closePrice": null,
+      "closePct": null,
+      "autoClose": false,
+      "engineVer": "v5.413",
+      "d1Hit": false,
+      "d2Hit": false,
+      "d3Hit": false,
+      "ruleBreaks": [
+        "btcdom",
+        "jurenje"
+      ],
+      "peakPrice": 4.942,
+      "peakPct": 0,
+      "maePrice": 4.942,
+      "maePct": 0
+    },
+    {
       "id": "1796111581414",
       "timestamp": 1796111581414,
       "sym": "HBAR",
@@ -10746,5 +10778,5 @@
       "fwdPct": null
     }
   ],
-  "updatedAt": "2026-12-01T07:53:05.262Z"
+  "updatedAt": "2026-12-01T07:53:11.934Z"
 }
