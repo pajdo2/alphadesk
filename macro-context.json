@@ -1,22 +1,22 @@
 {
     "dxy":  104.4,
-    "changeSummary":  "Fear & Greed blago raste s 11 na 12, BTC dominacija jača na 58.6%, a macroPenalty ispravljen na 0 uz nepromijenjeni BEAR režim.",
-    "lastUpdated":  "2026-12-01T22:00:00Z",
+    "changeSummary":  "Binance hakiran u rekordnom napadu (FBI: North Korea) uz $1.57B likvidacija, dok Coinbase dobiva OCC licencu i BTC drži $60K uz nepromijenjeni BEAR sentiment.",
+    "lastUpdated":  "2026-12-01T23:00:00Z",
     "warnings":  {
                      "ACT":  [
 
                              ],
                      "MEME":  [
-                                 "Medvjeđe tržište - memecoini pod pojačanim pritiskom"
+
                               ],
                      "ANIME":  [
 
                                ],
                      "XRP":  [
-                                 "Escrow unlock 1B XRP - mogući prodajni pritisak"
+
                              ],
                      "BNB":  [
-
+                                 "Binance hakiran - FBI: North Korea TraderTraitor"
                              ],
                      "SUI":  [
 
@@ -40,7 +40,7 @@
 
                                 ],
                      "SOL":  [
-                                 "Rekordni ETF odljevi u studenom"
+
                              ],
                      "ADA":  [
 
@@ -52,7 +52,7 @@
 
                                ],
                      "ETH":  [
-                                 "Rekordni ETF odljevi u studenom - $5.78B ukupno"
+                                 "ETF odljevi nastavljaju se, ETH oko $1.7K"
                              ],
                      "LINK":  [
 
@@ -61,10 +61,10 @@
 
                               ],
                      "TRUMP":  [
-                                   "Medvjeđi sentiment - politički tokeni pod pritiskom"
+
                                ],
                      "BTC":  [
-                                 "Pad 23% u studenom - najgori mjesec od mid-2022"
+                                 "Rekordni ETF odljevi $5.78B u studenom"
                              ]
                  },
     "sp500Ret5d":  5.6,
@@ -81,8 +81,7 @@
 
                                 ],
                       "XRP":  [
-                                  "Lending protokol na XRPL lansira 11. prosinca",
-                                  "Escrow unlock 1B XRP - 1. prosinca 7PM ET"
+                                  "Lending protokol lansira 11. prosinca"
                               ],
                       "BNB":  [
 
@@ -127,22 +126,23 @@
 
                                ],
                       "PUMP":  [
-                                   "Dodan real-time order book na perp ugovorima"
+                                   "Perpetuals dobili real-time order book"
                                ],
                       "TRUMP":  [
-
+                                    "Trump Media uzeo $450M kredit osiguran BTC-om"
                                 ],
                       "BTC":  [
-                                  "Short squeeze potencijal iznad $60K, AI rally podrška"
+                                  "Dno signali grade se ispod $61K",
+                                  "Coinbase dobio OCC nacionalnu bankovnu licencu"
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
                            "ACT":  0,
-                           "MEME":  -1,
+                           "MEME":  0,
                            "ANIME":  0,
-                           "XRP":  2,
-                           "BNB":  0,
+                           "XRP":  1,
+                           "BNB":  -2,
                            "SUI":  0,
                            "AVAX":  0,
                            "PENGU":  0,
@@ -150,19 +150,19 @@
                            "DOGS":  0,
                            "NOT":  0,
                            "PEOPLE":  0,
-                           "SOL":  -1,
+                           "SOL":  0,
                            "ADA":  0,
                            "PNUT":  0,
                            "AIXBT":  0,
                            "ETH":  -1,
                            "LINK":  0,
                            "PUMP":  1,
-                           "TRUMP":  -1,
-                           "BTC":  0
+                           "TRUMP":  1,
+                           "BTC":  1
                        },
-    "aiSummary":  "DXY se stabilizira na 104.40 uz potpuno ugrađena tržišna očekivanja Fed povišenja u prosincu i 70% šanse za još jedno u siječnju, dok RSI dolara signalizira moguću prenaprodanost. Fear & Greed indeks drži ekstremni strah na 12, a BTC konsolidira iznad $60,000 nakon rekordnog pada od 23% u studenom i rekordnih ETF odljeva od $5.78B — BEAR struktura ostaje dominantna. XRP lending protokol lansira 11. prosinca uz escrow unlock 1B XRP danas, dok BTC dominacija raste na 58.6% bez naznaka altcoin rotacije.",
+    "aiSummary":  "DXY se drži stabilno na 104.40 dok tržišta iščekuju Fed odluku o povišenju u prosincu uz 70% vjerojatnost dodatnog povišenja u siječnju, a RSI dolara signalizira moguću prenaprodanost. Fear & Greed ostaje u ekstremnom strahu (12), BTC konsolidira iznad $60,000 uz dominaciju od 58.7%, a Coinbase je dobio OCC nacionalnu bankovnu licencu kao prva kripto burza — historijski bullish signal za sektor. BEAR struktura ostaje dominantna nakon rekordnog pada od 24% u studenom, dok Binance hack (FBI: North Korea TraderTraitor) generira sistemski rizik i $1.57B likvidacija.",
     "warActive":  false,
-    "btcDom":  58.6,
-    "stableDom":  8.5,
+    "btcDom":  58.7,
+    "stableDom":  10.5,
     "oil":  83.0
 }
