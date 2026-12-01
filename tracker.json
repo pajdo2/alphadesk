@@ -12,7 +12,7 @@
       "d1Target": 6.6027,
       "d2Target": 6.8055,
       "d3Target": 6.9793,
-      "stop": 6.144,
+      "stop": 6.4,
       "conf": 56,
       "targetPct": 9.05,
       "status": "AKTIVAN",
@@ -20,17 +20,20 @@
       "closePct": null,
       "autoClose": false,
       "engineVer": "v5.411",
-      "d1Hit": false,
+      "d1Hit": true,
       "d2Hit": false,
       "d3Hit": false,
       "ruleBreaks": [
         "btcdom",
         "jurenje"
       ],
-      "peakPrice": 6.4,
-      "peakPct": 0,
+      "peakPrice": 6.64,
+      "peakPct": 3.75,
       "maePrice": 6.396,
-      "maePct": -0.06
+      "maePct": -0.06,
+      "partialHit": true,
+      "partialPrice": 6.64,
+      "partialPct": 3.75
     },
     {
       "id": "1796045598540",
@@ -58,8 +61,8 @@
       "ruleBreaks": [
         "btcdom"
       ],
-      "peakPrice": 0.2395,
-      "peakPct": 0,
+      "peakPrice": 0.2419,
+      "peakPct": 1,
       "maePrice": 0.2391,
       "maePct": -0.17
     },
@@ -90,8 +93,8 @@
         "btcdom",
         "jurenje"
       ],
-      "peakPrice": 0.04891,
-      "peakPct": 0,
+      "peakPrice": 0.05254,
+      "peakPct": 7.42,
       "maePrice": 0.04887,
       "maePct": -0.08
     },
@@ -122,8 +125,8 @@
         "btcdom",
         "jurenje"
       ],
-      "peakPrice": 92.82,
-      "peakPct": 0,
+      "peakPrice": 97.35,
+      "peakPct": 4.88,
       "maePrice": 92.7,
       "maePct": -0.13
     },
@@ -154,8 +157,8 @@
         "btcdom",
         "jurenje"
       ],
-      "peakPrice": 0.641,
-      "peakPct": 0,
+      "peakPrice": 0.672207,
+      "peakPct": 4.87,
       "maePrice": 0.64,
       "maePct": -0.16
     },
@@ -186,8 +189,8 @@
         "btcdom",
         "jurenje"
       ],
-      "peakPrice": 0.641,
-      "peakPct": 0,
+      "peakPrice": 0.672207,
+      "peakPct": 4.87,
       "maePrice": 0.64,
       "maePct": -0.16
     },
@@ -8019,8 +8022,8 @@
     "_global": {
       "rsiOversold": 0.5,
       "rsiOverbought": 1,
-      "trendUp": 0.364,
-      "trendDown": 0.425,
+      "trendUp": 0.365,
+      "trendDown": 0.426,
       "bbBelow": 1,
       "divBullish": 0.3,
       "divBearish": 0.571,
@@ -8028,13 +8031,13 @@
       "macdBearCross": 1,
       "lsRatioBull": 1,
       "lsRatioExtreme": 1,
-      "basisBack": 0.539,
+      "basisBack": 0.541,
       "takerSell": 1,
       "btcDomHigh": 1,
       "btcDomLow": 1,
-      "volSpike": 0.335,
+      "volSpike": 0.336,
       "mtfAllUp": 0.4,
-      "fgExtremeFear": 0.459,
+      "fgExtremeFear": 0.461,
       "fgFear": 0.3
     },
     "BULL": {
@@ -8064,7 +8067,7 @@
       "trendUp": 1,
       "trendDown": 1,
       "bbBelow": 1,
-      "divBullish": 1.184,
+      "divBullish": 1.214,
       "divBearish": 1,
       "macdBullCross": 1,
       "macdBearCross": 1,
@@ -10631,7 +10634,20 @@
       "correct": null,
       "fwdPrice": null,
       "fwdPct": null
+    },
+    {
+      "ts": 1796111546547,
+      "price": 68456,
+      "dir": "DOWN",
+      "th": 2.4,
+      "conf": 34,
+      "score": -1.65,
+      "verdict": "🔴 Preskoči",
+      "graded": false,
+      "correct": null,
+      "fwdPrice": null,
+      "fwdPct": null
     }
   ],
-  "updatedAt": "2026-11-30T16:46:10.334Z"
+  "updatedAt": "2026-12-01T07:52:36.016Z"
 }
