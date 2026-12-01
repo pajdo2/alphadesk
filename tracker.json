@@ -29,8 +29,8 @@
       ],
       "peakPrice": 4.942,
       "peakPct": 0,
-      "maePrice": 4.942,
-      "maePct": 0
+      "maePrice": 4.94,
+      "maePct": -0.04
     },
     {
       "id": "1796111587988",
@@ -61,8 +61,8 @@
       ],
       "peakPrice": 4.942,
       "peakPct": 0,
-      "maePrice": 4.942,
-      "maePct": 0
+      "maePrice": 4.94,
+      "maePct": -0.04
     },
     {
       "id": "1796111581414",
@@ -93,8 +93,8 @@
       ],
       "peakPrice": 0.05269,
       "peakPct": 0,
-      "maePrice": 0.05269,
-      "maePct": 0
+      "maePrice": 0.05262,
+      "maePct": -0.13
     },
     {
       "id": "1796111576223",
@@ -125,8 +125,8 @@
       ],
       "peakPrice": 43.38,
       "peakPct": 0,
-      "maePrice": 43.38,
-      "maePct": 0
+      "maePrice": 43.36,
+      "maePct": -0.05
     },
     {
       "id": "1796111571348",
@@ -157,8 +157,8 @@
       ],
       "peakPrice": 43.38,
       "peakPct": 0,
-      "maePrice": 43.38,
-      "maePct": 0
+      "maePrice": 43.36,
+      "maePct": -0.05
     },
     {
       "id": "1796045613715",
@@ -10810,5 +10810,5 @@
       "fwdPct": null
     }
   ],
-  "updatedAt": "2026-12-01T07:53:18.210Z"
+  "updatedAt": "2026-12-01T07:53:45.579Z"
 }
