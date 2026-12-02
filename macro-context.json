@@ -1,7 +1,7 @@
 {
-    "dxy":  104.4,
-    "changeSummary":  "macroPenalty ispravljen na 0 jer F&G bonus (-1) ne može spustiti penaltu ispod donje granice, svi ostali makro pokazatelji (DXY 104.40, F&G 12, BTC dom 58.7%) ostaju nepromijenjeni.",
-    "lastUpdated":  "2026-12-01T12:00:00Z",
+    "dxy":  104.75,
+    "changeSummary":  "Najveća promjena je skok nafte s 83 na 95 USD zbog napada u Hormuškom tjesnacu koji je aktivirao warActive i podigao macroPenalty s 0 na 1, dok DXY blago raste na 104.75 a Fear & Greed ostaje nepromijenjen na 12.",
+    "lastUpdated":  "2026-12-02T12:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -43,13 +43,13 @@
 
                              ],
                      "ADA":  [
-
+                                 "Blockfrost gasi uslugu, EMURGO DRep odregistriran"
                              ],
                      "PNUT":  [
 
                               ],
                      "AIXBT":  [
-                                   "AI glasine o kriptografiji - stručnjaci odbacili prijetnju"
+
                                ],
                      "ETH":  [
 
@@ -64,13 +64,12 @@
 
                                ],
                      "BTC":  [
-                                 "Rekordni ETF odljevi $5.8B u studenom",
-                                 "BTC pao 23% u studenom - najgori pad od lipnja 2022."
+
                              ]
                  },
-    "sp500Ret5d":  5.6,
+    "sp500Ret5d":  2.5,
     "fearGreed":  12,
-    "macroPenalty":  0,
+    "macroPenalty":  1,
     "catalysts":  {
                       "ACT":  [
 
@@ -82,7 +81,7 @@
 
                                 ],
                       "XRP":  [
-                                  "Zlatni križ signal, XRP Ledger lending protokol 11.12."
+
                               ],
                       "BNB":  [
 
@@ -106,7 +105,7 @@
 
                               ],
                       "PEOPLE":  [
-                                     "Južna Koreja odgodila kripto porez do 2029."
+
                                  ],
                       "SOL":  [
 
@@ -121,19 +120,19 @@
 
                                 ],
                       "ETH":  [
-                                  "ETH proboj iznad $1,700, bullish momentum raste"
+
                               ],
                       "LINK":  [
 
                                ],
                       "PUMP":  [
-                                   "Pump.fun dodao order book za perp ugovore"
+
                                ],
                       "TRUMP":  [
 
                                 ],
                       "BTC":  [
-
+                                  "Shariah spot BTC ETF lansiran na Bursa Malaysia"
                               ]
                   },
     "regime":  "BEAR",
@@ -141,7 +140,7 @@
                            "ACT":  0,
                            "MEME":  0,
                            "ANIME":  0,
-                           "XRP":  1,
+                           "XRP":  0,
                            "BNB":  0,
                            "SUI":  0,
                            "AVAX":  0,
@@ -149,20 +148,20 @@
                            "BOME":  0,
                            "DOGS":  0,
                            "NOT":  0,
-                           "PEOPLE":  1,
+                           "PEOPLE":  0,
                            "SOL":  0,
-                           "ADA":  0,
+                           "ADA":  -2,
                            "PNUT":  0,
                            "AIXBT":  0,
-                           "ETH":  1,
+                           "ETH":  0,
                            "LINK":  0,
-                           "PUMP":  1,
+                           "PUMP":  0,
                            "TRUMP":  0,
-                           "BTC":  -1
+                           "BTC":  1
                        },
-    "aiSummary":  "DXY ostaje stabilan na 104.40 uz rast Fed povišenja vjerojatnosti za prosinac i siječanj, dok Fear & Greed zadržava ekstremni strah (12) bez ikakve promjene. BTC konsolidira oko $61,000 s dominacijom od 58.7% nakon rekordnog pada od 23% u studenom, a AI-quantum prijetnja kriptografiji odbijena je kao teorijska od strane stručnjaka. BEAR struktura ostaje dominantna uz pozitivne katalizatore: XRP Ledger lansira lending protokol 11.12. a Pump.fun uvodi order book za perp ugovore.",
-    "warActive":  false,
-    "btcDom":  58.7,
-    "stableDom":  13.4,
-    "oil":  83.0
+    "aiSummary":  "DXY raste na 104.75 uz 88.4% vjerojatnost Fed povišenja u prosincu, dok Fear & Greed ostaje nepromijenjen na razini 12 (ekstremni strah) bez ikakve promjene. Napadi u Hormuškom tjesnacu podigli su naftu Brent na 95 USD aktivirajući warActive signal i podižući macroPenalty na 1; BEAR struktura dominira uz BTC koji konsolidira oko 60.000 USD s dominacijom 58.5%. S&P 500 oporavlja se ~2.5% tjedno no kriptotržište ignorira risk-on signale uslijed duboke pesimističnosti.",
+    "warActive":  true,
+    "btcDom":  58.5,
+    "stableDom":  7.5,
+    "oil":  95.0
 }
