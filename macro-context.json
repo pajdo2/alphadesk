@@ -1,7 +1,7 @@
 {
-    "dxy":  104.75,
-    "changeSummary":  "Najveća promjena je skok nafte s 83 na 95 USD zbog napada u Hormuškom tjesnacu koji je aktivirao warActive i podigao macroPenalty s 0 na 1, dok DXY blago raste na 104.75 a Fear & Greed ostaje nepromijenjen na 12.",
-    "lastUpdated":  "2026-12-02T12:00:00Z",
+    "dxy":  104.7,
+    "changeSummary":  "DXY se blago spustio s 104.75 na 104.70, Fear & Greed ostao nepromijenjeno na 12, BTC dominacija pala na 57.6% uz deveti uzastopni dan ETF odljeva.",
+    "lastUpdated":  "2026-12-02T14:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -43,7 +43,7 @@
 
                              ],
                      "ADA":  [
-                                 "Blockfrost gasi uslugu, EMURGO DRep odregistriran"
+                                 "Blockfrost gasi usluge, EMURGO napusta DRep ulogu"
                              ],
                      "PNUT":  [
 
@@ -64,7 +64,7 @@
 
                                ],
                      "BTC":  [
-
+                                 "9. uzastopni dan ETF odljeva, whales smanjuju pozicije"
                              ]
                  },
     "sp500Ret5d":  2.5,
@@ -120,19 +120,19 @@
 
                                 ],
                       "ETH":  [
-
+                                  "ETH pokusava oporavak, +4% dnevno u reboundu"
                               ],
                       "LINK":  [
 
                                ],
                       "PUMP":  [
-
+                                   "Coinbase priprema vlastito prediktivno trziste"
                                ],
                       "TRUMP":  [
 
                                 ],
                       "BTC":  [
-                                  "Shariah spot BTC ETF lansiran na Bursa Malaysia"
+                                  "BTC testira $60K podrsku, dno signali pocinju se graditi"
                               ]
                   },
     "regime":  "BEAR",
@@ -155,13 +155,13 @@
                            "AIXBT":  0,
                            "ETH":  0,
                            "LINK":  0,
-                           "PUMP":  0,
+                           "PUMP":  1,
                            "TRUMP":  0,
-                           "BTC":  1
+                           "BTC":  -1
                        },
-    "aiSummary":  "DXY raste na 104.75 uz 88.4% vjerojatnost Fed povišenja u prosincu, dok Fear & Greed ostaje nepromijenjen na razini 12 (ekstremni strah) bez ikakve promjene. Napadi u Hormuškom tjesnacu podigli su naftu Brent na 95 USD aktivirajući warActive signal i podižući macroPenalty na 1; BEAR struktura dominira uz BTC koji konsolidira oko 60.000 USD s dominacijom 58.5%. S&P 500 oporavlja se ~2.5% tjedno no kriptotržište ignorira risk-on signale uslijed duboke pesimističnosti.",
+    "aiSummary":  "DXY stabiliziran na 104.7 uz hawkish Fed ocekivanja pred FOMC 8-9. prosinca, dok Fear & Greed ostaje na razini 12 (ekstremni strah) bez promjene. BTC oscilira oko $60.000 uz deveti uzastopni dan ETF odljeva i smanjenjem whale pozicija, a ADA pada 2.5% na vijestima o gasenju Blockfrosta i EMURGO povlacenja iz DRep uloge. Kratkorocno okruzenje ostaje snazno bearish bez naznaka oporavka do zaokreta kapitala.",
     "warActive":  true,
-    "btcDom":  58.5,
-    "stableDom":  7.5,
+    "btcDom":  57.6,
+    "stableDom":  8.2,
     "oil":  95.0
 }
