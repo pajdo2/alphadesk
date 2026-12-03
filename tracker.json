@@ -1,6 +1,68 @@
 {
   "predictions": [
     {
+      "id": "1796283247057",
+      "timestamp": 1796283247057,
+      "sym": "XLM",
+      "type": "regular",
+      "direction": "LONG",
+      "date": "3. pro",
+      "entry": 0.1163,
+      "target": 0.141886,
+      "d1Target": 0.125255,
+      "d2Target": 0.13421,
+      "d3Target": 0.141886,
+      "stop": 0.111648,
+      "conf": 60,
+      "targetPct": 22,
+      "status": "AKTIVAN",
+      "closePrice": null,
+      "closePct": null,
+      "autoClose": false,
+      "engineVer": "v5.417",
+      "d1Hit": false,
+      "d2Hit": false,
+      "d3Hit": false,
+      "ruleBreaks": [
+        "btcdom"
+      ],
+      "peakPrice": 0.1163,
+      "peakPct": 0,
+      "maePrice": 0.1163,
+      "maePct": 0
+    },
+    {
+      "id": "1796283244096",
+      "timestamp": 1796283244096,
+      "sym": "XLM",
+      "type": "regular",
+      "direction": "LONG",
+      "date": "3. pro",
+      "entry": 0.1163,
+      "target": 0.141886,
+      "d1Target": 0.125255,
+      "d2Target": 0.13421,
+      "d3Target": 0.141886,
+      "stop": 0.111648,
+      "conf": 60,
+      "targetPct": 22,
+      "status": "AKTIVAN",
+      "closePrice": null,
+      "closePct": null,
+      "autoClose": false,
+      "engineVer": "v5.417",
+      "d1Hit": false,
+      "d2Hit": false,
+      "d3Hit": false,
+      "ruleBreaks": [
+        "btcdom"
+      ],
+      "peakPrice": 0.1163,
+      "peakPct": 0,
+      "maePrice": 0.1163,
+      "maePct": 0
+    },
+    {
       "id": "1796283238056",
       "timestamp": 1796283238056,
       "sym": "WLD",
@@ -10914,5 +10976,5 @@
       "fwdPct": null
     }
   ],
-  "updatedAt": "2026-12-03T07:34:01.884Z"
+  "updatedAt": "2026-12-03T07:34:10.911Z"
 }
