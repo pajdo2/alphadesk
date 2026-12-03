@@ -1,7 +1,7 @@
 {
-    "dxy":  105.0,
-    "changeSummary":  "DXY je porastao s 104.84 na 105.0 (blizu 52-tjednog vrha) dok Fear & Greed ostaje na 13, BTC je pao dodatnih 5.8% na ~$56.344 zbog NSA kvantnih upozorenja i $290M likvidacija, macroPenalty raste na 1 zbog aktivnih Hormuz napada uz listing katalizatore za AVAX, LINK i SUI.",
-    "lastUpdated":  "2026-12-03T12:00:00Z",
+    "dxy":  105.1,
+    "changeSummary":  "BTC je pao dodatnih ~5% na ispod $53K zbog kvantnih kriptografskih upozorenja OpenAI/Google/Microsoft, DXY blago ojačao na 105.1 dok Fear & Greed ostaje na 13 u ekstremnom strahu.",
+    "lastUpdated":  "2026-12-03T18:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -13,7 +13,7 @@
 
                                ],
                      "XRP":  [
-                                 "Escrow unlock 1B XRP - potencijalni prodajni pritisak"
+                                 "XRPL lending glasanje poništeno zbog grešaka"
                              ],
                      "BNB":  [
 
@@ -40,19 +40,19 @@
 
                                 ],
                      "SOL":  [
-                                 "ETF odljev $64.82M u studenom - slab momentum"
+                                 "Down 22% MTD, pod SMA200"
                              ],
                      "ADA":  [
-
+                                 "Ispod 50d i 200d EMA, slaba struktura"
                              ],
                      "PNUT":  [
-
+                                  "Delisting PNUT/USDT na CoinTR platformi"
                               ],
                      "AIXBT":  [
-                                   "Kvantni FUD utječe na AI kripto sentiment"
+
                                ],
                      "ETH":  [
-                                 "ETH Foundation udvostručila security tim - kvantna prijetnja"
+                                 "Pad ~9% zbog kvantnih kriptografskih strahova"
                              ],
                      "LINK":  [
 
@@ -61,10 +61,10 @@
 
                               ],
                      "TRUMP":  [
-
+                                   "99% ispod ATH od sijecnja 2025. ($73.43)"
                                ],
                      "BTC":  [
-                                 "NSA kvantno upozorenje - whale prodaje, $290M likvidacija"
+                                 "Kvantna kriptografska upozorenja; $1B+ likvidacija"
                              ]
                  },
     "sp500Ret5d":  2.3,
@@ -81,16 +81,16 @@
 
                                 ],
                       "XRP":  [
-                                  "XRPL native lending amandmani aktivni ~11.12."
+                                  "Wrapped XRP dostupan na Solana via LayerZero"
                               ],
                       "BNB":  [
-                                  "Hashdex NCIQ ETF dodao BNB u prosincu"
+
                               ],
                       "SUI":  [
-                                  "Hashdex NCIQ ETF dodao SUI u prosincu"
+
                               ],
                       "AVAX":  [
-                                   "NCIQ ETF + Charles Schwab + AXA Financial dodali AVAX"
+
                                ],
                       "PENGU":  [
 
@@ -108,7 +108,7 @@
 
                                  ],
                       "SOL":  [
-                                  "Solana Mainnet 1.0 - kraj 6 godina beta, blokovi 2x brzi"
+                                  "Post-kvantna sigurnosna inicijativa, mainnet Q1 2027"
                               ],
                       "ADA":  [
 
@@ -120,48 +120,48 @@
 
                                 ],
                       "ETH":  [
-                                  "ETH Foundation fokus na post-quantum sigurnost"
+
                               ],
                       "LINK":  [
-                                   "Charles Schwab + AXA dodali LINK za direktno trgovanje"
+
                                ],
                       "PUMP":  [
 
                                ],
                       "TRUMP":  [
-
+                                    "Rebound +31%, crypto dinner event predsjednika"
                                 ],
                       "BTC":  [
-
+                                  "ETF priljevi $190M usprkos padu"
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
-                           "ACT":  0,
-                           "MEME":  0,
-                           "ANIME":  0,
+                           "ACT":  -1,
+                           "MEME":  -1,
+                           "ANIME":  -1,
                            "XRP":  -1,
-                           "BNB":  2,
-                           "SUI":  2,
-                           "AVAX":  2,
-                           "PENGU":  0,
-                           "BOME":  0,
-                           "DOGS":  0,
-                           "NOT":  0,
-                           "PEOPLE":  0,
-                           "SOL":  1,
-                           "ADA":  0,
-                           "PNUT":  0,
+                           "BNB":  -1,
+                           "SUI":  -1,
+                           "AVAX":  -1,
+                           "PENGU":  -1,
+                           "BOME":  -1,
+                           "DOGS":  -1,
+                           "NOT":  -1,
+                           "PEOPLE":  -1,
+                           "SOL":  0,
+                           "ADA":  -1,
+                           "PNUT":  -2,
                            "AIXBT":  -1,
-                           "ETH":  -1,
-                           "LINK":  2,
-                           "PUMP":  0,
-                           "TRUMP":  0,
-                           "BTC":  -1
+                           "ETH":  -2,
+                           "LINK":  -1,
+                           "PUMP":  -1,
+                           "TRUMP":  1,
+                           "BTC":  -2
                        },
-    "aiSummary":  "DXY je ojačao na 105.0, blizu 52-tjednog maksimuma, što pojačava dolarsku snagu i pritisak na kripto tržište uz aktivne Hormuz napade koji drže naftu na $86. Fear & Greed ostaje u ekstremnom strahu (13) dok je BTC pao 5.8% na ~$56.344 zbog NSA kvantnih sigurnosnih upozorenja i $290M likvidacija whale pozicija. Kratkoročno se očekuje nastavak bearish pritiska uz selektivne katalizatore za AVAX, LINK, SUI i SOL koji imaju listing i update vijesti.",
+    "aiSummary":  "DXY je ojacao na 105.1, blizu 21-mjesecnog maksimuma, uz hawkish Fed ocekivanja i Hormuz napetosti koje drze naftu na $87. Fear & Greed ostaje u ekstremnoj zoni straha (13) dok je BTC pao ispod $53.000 zbog kvantnih kriptografskih upozorenja OpenAI, Google i Microsoft te likvidacija iznad $1 mlrd. Kratkorocno se ocekuje nastavak bearish pritiska uz rijetke katalizatore u TRUMP (rebound +31%) i SOL (post-kvantna inicijativa za Q1 2027).",
     "warActive":  true,
     "btcDom":  58.46,
-    "stableDom":  13.7,
-    "oil":  86.0
+    "stableDom":  14.0,
+    "oil":  87.0
 }
