@@ -1,7 +1,7 @@
 {
-    "dxy":  104.5,
-    "changeSummary":  "Fear & Greed ostaje nepromijenjen na 12 uz deseti uzastopni BTC ETF odljev od $314M, DXY blago pao na 104.5, a jedini pozitivan signal je napredak Zakona o strateškim BTC rezervama u Kongresu.",
-    "lastUpdated":  "2026-12-02T18:00:00Z",
+    "dxy":  104.84,
+    "changeSummary":  "Bitcoin je pao 5.8% na $56.344 uz $290M likvidacija i whale prodaju, DXY blago raste na 104.84, Fear & Greed nepromijenjeno u ekstremnom strahu (13), jedini bullish signali su Telegram/TON integracija za NOT i SOL dominacija aktivnih adresa.",
+    "lastUpdated":  "2026-12-03T12:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -52,7 +52,7 @@
 
                                ],
                      "ETH":  [
-                                 "ETH ETF-ovi izgubili $287M u tjednom odljevu"
+                                 "Široka tržišna slabost, $290M likvidacija u 24h"
                              ],
                      "LINK":  [
 
@@ -64,12 +64,12 @@
 
                                ],
                      "BTC":  [
-                                 "Deseti uzastopni dan odljeva iz BTC spot ETF-ova"
+                                 "Whale prodaja + $124M likvidacija, BTC -5.8%"
                              ]
                  },
     "sp500Ret5d":  2.3,
-    "fearGreed":  12,
-    "macroPenalty":  1,
+    "fearGreed":  13,
+    "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
 
@@ -84,7 +84,7 @@
 
                               ],
                       "BNB":  [
-
+                                  "Binance lista Monad, bullish za BNB ekosustav"
                               ],
                       "SUI":  [
 
@@ -102,13 +102,13 @@
 
                                ],
                       "NOT":  [
-
+                                  "Telegram AI + TON integracija — bullish za NOT"
                               ],
                       "PEOPLE":  [
 
                                  ],
                       "SOL":  [
-
+                                  "SOL vodi po dnevnim aktivnim adresama"
                               ],
                       "ADA":  [
 
@@ -132,7 +132,7 @@
 
                                 ],
                       "BTC":  [
-                                  "US Strategic Bitcoin Reserve bill napreduje u Kongresu"
+
                               ]
                   },
     "regime":  "BEAR",
@@ -141,15 +141,15 @@
                            "MEME":  0,
                            "ANIME":  0,
                            "XRP":  0,
-                           "BNB":  0,
+                           "BNB":  1,
                            "SUI":  0,
                            "AVAX":  0,
                            "PENGU":  0,
                            "BOME":  0,
                            "DOGS":  0,
-                           "NOT":  0,
+                           "NOT":  1,
                            "PEOPLE":  0,
-                           "SOL":  0,
+                           "SOL":  1,
                            "ADA":  0,
                            "PNUT":  0,
                            "AIXBT":  0,
@@ -157,11 +157,11 @@
                            "LINK":  0,
                            "PUMP":  0,
                            "TRUMP":  0,
-                           "BTC":  1
+                           "BTC":  -1
                        },
-    "aiSummary":  "DXY se stabilizirao na 104.5 nakon kratkog dna od 101.1 jučer, dok Fear & Greed ostaje nepromijenjen na 12 (ekstremni strah) uz deseti uzastopni dan odljeva iz BTC spot ETF-ova ($314M dnevno). Bitcoin oscilira oko $60.000 uz kripto tržišnu kapitalizaciju na 52-tjednom minimumu od $2.19 bilijuna, jedini bullish katalizator je napredak Zakona o strateškim Bitcoin rezervama u Kongresu. S&P 500 bilježi tjedni rast od 2.3% pružajući blago risk-on signal, no bearish režim ostaje na snazi uz persistentni ekstremni strah i nastavljene ETF odljeve.",
-    "warActive":  true,
-    "btcDom":  58.9,
-    "stableDom":  10.5,
+    "aiSummary":  "DXY je blago ojačao na 104.84 (s 104.5 jučer), dok Fear & Greed ostaje u ekstremnom strahu na 13, a Bitcoin je danas pao 5.8% na $56.344 zbog masovnih whale prodaja i $290M likvidacija uz produbljivanje bearish sentimenta. Bearish režim se nastavlja uz BTC dominaciju od 58.5%, a Fed pumpa $101 mlrd u banke kao potencijalni dugoročni bullish katalizator koji kratkoročno nije dovoljan za zaustavljanje pada. S&P 500 bilježi tjedni rast od 2.3% pružajući blagi risk-on signal, ali Telegram/TON integracija i SOL dominacija aktivnih adresa ostaju jedini bullish katalizatori u tržištu ekstremnog straha.",
+    "warActive":  false,
+    "btcDom":  58.5,
+    "stableDom":  6.5,
     "oil":  96.0
 }
