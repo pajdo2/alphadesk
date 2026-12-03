@@ -26,8 +26,8 @@
       "ruleBreaks": [
         "btcdom"
       ],
-      "peakPrice": 0.1163,
-      "peakPct": 0,
+      "peakPrice": 0.1167,
+      "peakPct": 0.34,
       "maePrice": 0.1163,
       "maePct": 0
     },
@@ -57,8 +57,8 @@
       "ruleBreaks": [
         "btcdom"
       ],
-      "peakPrice": 0.1163,
-      "peakPct": 0,
+      "peakPrice": 0.1167,
+      "peakPct": 0.34,
       "maePrice": 0.1163,
       "maePct": 0
     },
@@ -88,8 +88,8 @@
       "ruleBreaks": [
         "btcdom"
       ],
-      "peakPrice": 0.2298,
-      "peakPct": 0,
+      "peakPrice": 0.2305,
+      "peakPct": 0.3,
       "maePrice": 0.2298,
       "maePct": 0
     },
@@ -119,8 +119,8 @@
       "ruleBreaks": [
         "btcdom"
       ],
-      "peakPrice": 0.1163,
-      "peakPct": 0,
+      "peakPrice": 0.1167,
+      "peakPct": 0.34,
       "maePrice": 0.1163,
       "maePct": 0
     },
@@ -10976,5 +10976,5 @@
       "fwdPct": null
     }
   ],
-  "updatedAt": "2026-12-03T07:34:10.911Z"
+  "updatedAt": "2026-12-03T07:34:23.485Z"
 }
