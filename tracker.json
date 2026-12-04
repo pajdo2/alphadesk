@@ -10970,11 +10970,37 @@
       "conf": 34,
       "score": -1.65,
       "verdict": "🔴 Preskoči",
+      "graded": true,
+      "correct": false,
+      "fwdPrice": 68456,
+      "fwdPct": 0
+    },
+    {
+      "ts": 1796289519612,
+      "price": 68456,
+      "dir": "UP",
+      "th": 2.4,
+      "conf": 42,
+      "score": 1.65,
+      "verdict": "🔵 Spekulativno",
+      "graded": false,
+      "correct": null,
+      "fwdPrice": null,
+      "fwdPct": null
+    },
+    {
+      "ts": 1796372191144,
+      "price": 68456,
+      "dir": "DOWN",
+      "th": 2.4,
+      "conf": 33,
+      "score": -1.85,
+      "verdict": "🔴 Preskoči",
       "graded": false,
       "correct": null,
       "fwdPrice": null,
       "fwdPct": null
     }
   ],
-  "updatedAt": "2026-12-03T07:34:23.485Z"
+  "updatedAt": "2026-12-04T08:16:34.145Z"
 }
