@@ -1,75 +1,75 @@
 {
-    "dxy":  105.1,
-    "changeSummary":  "BTC nastavlja pad prema $52K uz nepromijenjenu razinu straha (FG=13), dok kvantna kriptografska upozorenja OpenAI/Google/Microsoft i likvidacije od $2.2 mlrd drže kripto tržište u BEAR režimu.",
-    "lastUpdated":  "2026-12-03T12:00:00Z",
+    "dxy":  105.16,
+    "changeSummary":  "Fear & Greed srušio se s 13 na 6, BTC pao na ~51K uz NSA kvantna upozorenja koja su pokrenula nova 1.79 mlrd USD likvidacija, DXY blago porastao na 105.16 dok nafta pada na 93 USD.",
+    "lastUpdated":  "2026-12-04T12:00:00Z",
     "warnings":  {
                      "ACT":  [
-                             "Ekstremni strah - meme tokeni najosjetljiviji"
+
                              ],
                      "MEME":  [
-                              "Ekstremni strah - meme tokeni najranjiviji"
+                               "F&G=6, 22. dan ekstremnog straha, visoki rizik"
                               ],
                      "ANIME":  [
-                               "Ekstremni strah - meme tokeni najranjiviji"
-                               ],
-                     "XRP":  [
-                             "Regulatorni pritisak uz globalni kripto pad"
-                             ],
-                     "BNB":  [
-                             "Široki tržišni pad pogađa sve altcoine"
-                             ],
-                     "SUI":  [
-                             "Ekstremni strah pritišće nove L1 projekte"
-                             ],
-                     "AVAX":  [
-                              "Broad selloff u BEAR režimu"
-                              ],
-                     "PENGU":  [
-                               "NFT/meme - visoka osjetljivost u strahu"
-                               ],
-                     "BOME":  [
-                              "Meme token - ekstremna volatilnost u FG=13"
-                              ],
-                     "DOGS":  [
-                              "Meme token - ekstremni strah"
-                              ],
-                     "NOT":  [
-                             "Meme token - ekstremni strah"
-                             ],
-                     "PEOPLE":  [
-                                "Meme token - ekstremni strah"
-                                ],
-                     "SOL":  [
-                             "Kvantne prijetnje ECC kriptografiji"
-                             ],
-                     "ADA":  [
-                             "Broad selloff u BEAR režimu"
-                             ],
-                     "PNUT":  [
-                              "Meme token - ekstremni strah"
-                              ],
-                     "AIXBT":  [
-                               "AI-kvantni narativ negativno utjece na AI kripto"
-                               ],
-                     "ETH":  [
-                             "ECC ranjivost u kvantnom scenariju - FUD"
-                             ],
-                     "LINK":  [
-                              "Broad selloff - oracle tokeni pod pritiskom"
-                              ],
-                     "PUMP":  [
-                              "Meme/speculative token - visoki rizik"
-                              ],
-                     "TRUMP":  [
 
                                ],
+                     "XRP":  [
+
+                             ],
+                     "BNB":  [
+
+                             ],
+                     "SUI":  [
+
+                             ],
+                     "AVAX":  [
+
+                              ],
+                     "PENGU":  [
+
+                               ],
+                     "BOME":  [
+
+                              ],
+                     "DOGS":  [
+
+                              ],
+                     "NOT":  [
+
+                             ],
+                     "PEOPLE":  [
+
+                                ],
+                     "SOL":  [
+                              "12% pad na quantum FUD, podrška ~56 USD"
+                             ],
+                     "ADA":  [
+
+                             ],
+                     "PNUT":  [
+
+                              ],
+                     "AIXBT":  [
+                               "AI/quantum FUD utječe na AI tokene negativno"
+                               ],
+                     "ETH":  [
+                              "Pad 10%+ u 24h, kripto kap ispod 2T USD"
+                             ],
+                     "LINK":  [
+
+                              ],
+                     "PUMP":  [
+                               "Izbjegavati u BEAR moodu, visoka volatilnost"
+                              ],
+                     "TRUMP":  [
+                               "Meme tokeni najranjiviji u ekstremnom strahu"
+                               ],
                      "BTC":  [
-                             "Kvantna kriptografija prijeti BTC sigurnosti",
-                             "Likvidacije >$2.2 mlrd u 24h"
+                              "NSA kvantna upozorenja, 1.79B USD likvidirano",
+                              "Metaplanet dozvolio prodaju 15% BTC holdinga"
                              ]
                  },
-    "sp500Ret5d":  1.4,
-    "fearGreed":  13,
+    "sp500Ret5d":  3.1,
+    "fearGreed":  6,
     "macroPenalty":  1,
     "catalysts":  {
                       "ACT":  [
@@ -109,7 +109,7 @@
 
                                  ],
                       "SOL":  [
-                              "Post-kvantna inicijativa Q1 2027 u razvoju"
+                               "Post-quantum plan za Q1 2027 objavljen"
                               ],
                       "ADA":  [
 
@@ -121,7 +121,7 @@
 
                                 ],
                       "ETH":  [
-                              "Zajednica razmatra post-kvantnu migraciju"
+                               "Relativno otporan vs BTC padom, drži 1500 USD"
                               ],
                       "LINK":  [
 
@@ -130,39 +130,39 @@
 
                                ],
                       "TRUMP":  [
-                                "Rebound +31% od minimuma - politicki katalizator"
+
                                 ],
                       "BTC":  [
-                              "Musk: 'BTC je siguran zasad' - sentiment podrska"
+                               "JPMorgan: short covering počeo, bullish signal"
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
-                           "ACT":  -2,
+                           "ACT":  -1,
                            "MEME":  -2,
-                           "ANIME":  -2,
-                           "XRP":  -2,
+                           "ANIME":  -1,
+                           "XRP":  -1,
                            "BNB":  -1,
                            "SUI":  -1,
                            "AVAX":  -1,
-                           "PENGU":  -2,
-                           "BOME":  -2,
-                           "DOGS":  -2,
-                           "NOT":  -2,
-                           "PEOPLE":  -2,
+                           "PENGU":  -1,
+                           "BOME":  -1,
+                           "DOGS":  -1,
+                           "NOT":  -1,
+                           "PEOPLE":  -1,
                            "SOL":  -1,
                            "ADA":  -1,
-                           "PNUT":  -2,
+                           "PNUT":  -1,
                            "AIXBT":  -2,
-                           "ETH":  -2,
+                           "ETH":  -1,
                            "LINK":  -1,
                            "PUMP":  -2,
-                           "TRUMP":  1,
+                           "TRUMP":  -2,
                            "BTC":  -2
                        },
-    "aiSummary":  "DXY je stabilan na 105.1 uz hawkish Fed ocekivanja i Hormuz napetosti koje drze naftu na $86, dok Fear & Greed ostaje u ekstremnoj zoni straha (13) jer su OpenAI, Google i Microsoft pokrenuli alarm oko post-kvantne kriptografije izazivajuci likvidacije od $2.2 mlrd i BTC pad na ~$52K. Kratkorocno se ocekuje nastavak bearish pritiska uz rijetke katalizatore poput Muskove izjave da je BTC siguran zasad i SOL post-kvantne inicijative za Q1 2027.",
+    "aiSummary":  "DXY je dostigao 21-mjesečni maksimum od 105.16 uz hawkish Fed očekivanja, dok je NSA kvantna kriptografija upozorenje pokrenulo masovne likvidacije od 1.79 mlrd USD i BTC pad na ~51K USD, najniže od kolovoza 2024. Fear & Greed indeks srušio se na 6 (ekstremni strah), 22. uzastopni dan u toj zoni, a kripto tržišni kapital pao ispod 2 bilijuna USD uz Brent naftu na 93 USD. Kratkoročno se očekuje nastavak bearish pritiska, ali JPMorgan signalizira potencijalni short-covering što bi moglo donijeti kratkotrajan odbitak.",
     "warActive":  true,
-    "btcDom":  57.6,
-    "stableDom":  13.5,
-    "oil":  86.0
+    "btcDom":  58.0,
+    "stableDom":  14.0,
+    "oil":  92.94
 }
