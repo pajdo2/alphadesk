@@ -15,10 +15,10 @@
       "stop": 0.111648,
       "conf": 60,
       "targetPct": 22,
-      "status": "AKTIVAN",
-      "closePrice": null,
-      "closePct": null,
-      "autoClose": false,
+      "status": "PROMAŠAJ",
+      "closePrice": 0.11,
+      "closePct": -5.42,
+      "autoClose": true,
       "engineVer": "v5.417",
       "d1Hit": false,
       "d2Hit": false,
@@ -28,8 +28,9 @@
       ],
       "peakPrice": 0.1167,
       "peakPct": 0.34,
-      "maePrice": 0.1123,
-      "maePct": -3.44
+      "maePrice": 0.11,
+      "maePct": -5.42,
+      "closeReason": "🛑 Stop-loss (24/7)"
     },
     {
       "id": "1796283244096",
@@ -46,10 +47,10 @@
       "stop": 0.111648,
       "conf": 60,
       "targetPct": 22,
-      "status": "AKTIVAN",
-      "closePrice": null,
-      "closePct": null,
-      "autoClose": false,
+      "status": "PROMAŠAJ",
+      "closePrice": 0.11,
+      "closePct": -5.42,
+      "autoClose": true,
       "engineVer": "v5.417",
       "d1Hit": false,
       "d2Hit": false,
@@ -59,8 +60,9 @@
       ],
       "peakPrice": 0.1167,
       "peakPct": 0.34,
-      "maePrice": 0.1123,
-      "maePct": -3.44
+      "maePrice": 0.11,
+      "maePct": -5.42,
+      "closeReason": "🛑 Stop-loss (24/7)"
     },
     {
       "id": "1796283238056",
@@ -77,10 +79,10 @@
       "stop": 0.220608,
       "conf": 57,
       "targetPct": 30,
-      "status": "AKTIVAN",
-      "closePrice": null,
-      "closePct": null,
-      "autoClose": false,
+      "status": "PROMAŠAJ",
+      "closePrice": 0.2171,
+      "closePct": -5.53,
+      "autoClose": true,
       "engineVer": "v5.417",
       "d1Hit": false,
       "d2Hit": false,
@@ -90,8 +92,9 @@
       ],
       "peakPrice": 0.2305,
       "peakPct": 0.3,
-      "maePrice": 0.2261,
-      "maePct": -1.61
+      "maePrice": 0.2171,
+      "maePct": -5.53,
+      "closeReason": "🛑 Stop-loss (24/7)"
     },
     {
       "id": "1796283232731",
@@ -108,10 +111,10 @@
       "stop": 0.111648,
       "conf": 59,
       "targetPct": 22,
-      "status": "AKTIVAN",
-      "closePrice": null,
-      "closePct": null,
-      "autoClose": false,
+      "status": "PROMAŠAJ",
+      "closePrice": 0.11,
+      "closePct": -5.42,
+      "autoClose": true,
       "engineVer": "v5.417",
       "d1Hit": false,
       "d2Hit": false,
@@ -121,8 +124,9 @@
       ],
       "peakPrice": 0.1167,
       "peakPct": 0.34,
-      "maePrice": 0.1123,
-      "maePct": -3.44
+      "maePrice": 0.11,
+      "maePct": -5.42,
+      "closeReason": "🛑 Stop-loss (24/7)"
     },
     {
       "id": "1796111594229",
@@ -11002,5 +11006,5 @@
       "fwdPct": null
     }
   ],
-  "updatedAt": "2026-12-04T08:17:03.906Z"
+  "updatedAt": "2026-12-04T18:01:35.590Z"
 }
