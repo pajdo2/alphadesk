@@ -90,8 +90,8 @@
       ],
       "peakPrice": 0.2305,
       "peakPct": 0.3,
-      "maePrice": 0.2263,
-      "maePct": -1.52
+      "maePrice": 0.2262,
+      "maePct": -1.57
     },
     {
       "id": "1796283232731",
@@ -11002,5 +11002,5 @@
       "fwdPct": null
     }
   ],
-  "updatedAt": "2026-12-04T08:16:41.208Z"
+  "updatedAt": "2026-12-04T08:16:53.884Z"
 }
