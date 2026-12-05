@@ -11043,7 +11043,20 @@
       "correct": null,
       "fwdPrice": null,
       "fwdPct": null
+    },
+    {
+      "ts": 1796503075262,
+      "price": 68456,
+      "dir": "UP",
+      "th": 2.4,
+      "conf": 45,
+      "score": 2.75,
+      "verdict": "🔵 Spekulativno",
+      "graded": false,
+      "correct": null,
+      "fwdPrice": null,
+      "fwdPct": null
     }
   ],
-  "updatedAt": "2026-12-05T15:55:16.760Z"
+  "updatedAt": "2026-12-05T20:37:58.265Z"
 }
