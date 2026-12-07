@@ -1,13 +1,13 @@
 {
-    "dxy":  104.98,
-    "changeSummary":  "Fear & Greed oporavio se s rekordnih minimuma (4-7) na 34, BTC ostaje na ~$48K uz smirene kvantne strahove, ali ZK proof upozorenje ETH Foundationa uvodi novi rizik za DeFi sektor.",
-    "lastUpdated":  "2026-12-07T12:00:00Z",
+    "dxy":  104.67,
+    "changeSummary":  "BTC konsolidira oporavak na $48K, DXY blago pao na 104.67, macroPenalty porastao na 2 zbog aktivnih marinskih napetosti u Hormuškom tjesnacu.",
+    "lastUpdated":  "2026-12-07T18:00:00Z",
     "warnings":  {
                      "ACT":  [
 
                              ],
                      "MEME":  [
-
+                               "Visoka volatilnost, FG još uvijek u strahu (34)"
                               ],
                      "ANIME":  [
 
@@ -16,7 +16,7 @@
 
                              ],
                      "BNB":  [
-
+                               "BNB klizi dok BTC i ETH predvode tržišni oporavak"
                              ],
                      "SUI":  [
 
@@ -52,7 +52,7 @@
 
                                ],
                      "ETH":  [
-                                 "ETH Foundation: BN254 krivulja ranjiva, ZK dokazi upitni"
+                               "ETH Foundation upozorila na ranjivost BN254 ZK krivulje"
                              ],
                      "LINK":  [
 
@@ -64,24 +64,25 @@
 
                                ],
                      "BTC":  [
-                                 "Oporavak krhak, BTC ispod SMA200, kvantni rizik ostaje"
+                               "NSA kvantno-kriptografski rizici i dalje prisutni",
+                               "Fed odluka 8-9.12. donosi povišenu volatilnost"
                              ]
                  },
     "sp500Ret5d":  -0.01,
     "fearGreed":  34,
-    "macroPenalty":  0,
+    "macroPenalty":  2,
     "catalysts":  {
                       "ACT":  [
 
                               ],
                       "MEME":  [
-                                   "Dogecoin +8.8%, meme sektor predvodi tržišni oporavak"
+
                                ],
                       "ANIME":  [
 
                                 ],
                       "XRP":  [
-
+                                "Ripple kvantna sigurnost XRP-a proglašena prioritetom"
                               ],
                       "BNB":  [
 
@@ -108,7 +109,7 @@
 
                                  ],
                       "SOL":  [
-                                  "SOL +4.4% na $61.71, snažan oporavak"
+                                "SOL +4.4% na $61.71, prati širi tržišni oporavak"
                               ],
                       "ADA":  [
 
@@ -117,10 +118,10 @@
 
                                ],
                       "AIXBT":  [
-
+                                  "AI all-clear signal pozitivan za AI kripto sektor"
                                 ],
                       "ETH":  [
-                                  "ETH oporavak na $1.5K uz globalni crypto rally"
+                                "ETH +6.9% oporavak prema $1.5K unatoč ZK riziku"
                               ],
                       "LINK":  [
 
@@ -132,17 +133,17 @@
 
                                 ],
                       "BTC":  [
-                                  "Kvantni strahovi smireni, BTC reklamira $48K",
-                                  "Fed sastanak 8-9.12. - mogući katalizator"
+                                "Oporavak na $48K nakon AI all-clear signala",
+                                "Tržišna kap porasla 5% na $1.82T u 24h"
                               ]
                   },
     "regime":  "VOLATILE",
     "sentimentScore":  {
                            "ACT":  0,
-                           "MEME":  1,
+                           "MEME":  0,
                            "ANIME":  0,
-                           "XRP":  0,
-                           "BNB":  0,
+                           "XRP":  1,
+                           "BNB":  -1,
                            "SUI":  0,
                            "AVAX":  0,
                            "PENGU":  0,
@@ -150,19 +151,19 @@
                            "DOGS":  0,
                            "NOT":  0,
                            "PEOPLE":  0,
-                           "SOL":  1,
+                           "SOL":  0,
                            "ADA":  0,
                            "PNUT":  0,
-                           "AIXBT":  0,
+                           "AIXBT":  1,
                            "ETH":  -1,
                            "LINK":  0,
                            "PUMP":  0,
                            "TRUMP":  0,
-                           "BTC":  1
+                           "BTC":  0
                        },
-    "aiSummary":  "DXY stabiliziran oko 104.98 uz iščekivanje Fed sastanka 8-9.12., dok BTC bilježi snažan oporavak na $48K nakon dramatičnog pada na $41K uzrokovanog kvantno-kriptografskim strahovima. Fear & Greed indeks oporavio se s rekordnih minimuma (4-7) na 34 (strah), tržišna kap porasla 5% na $1.82T, no oporavak ostaje krhak bez proboja SMA200. ETH Foundation upozorila na ranjivost BN254 ZK krivulje što pogađa DeFi ekosustav, a Fed tjedan donosi povećanu volatilnost za cijelo tržište.",
-    "warActive":  false,
-    "btcDom":  52.8,
-    "stableDom":  6.5,
-    "oil":  92.5
+    "aiSummary":  "DXY se smanjio na 104.67 u iščekivanju Fed odluke 8-9.12. uz 94.6% vjerojatnost povišice kamatnih stopa koja bi mogla kratkoročno ojačati dolar. BTC je oporavio na $48K nakon dramatičnog pada na $41K uzrokovanog NSA kvantno-kriptografskim upozorenjima, dok Fear & Greed stabiliziran na 34 signalizira krhak ali kontinuiran oporavak tržišta. Naftni šokovi (Brent $93) uz eskalaciju napetosti u Hormuškom tjesnacu povećavaju makro rizike, ali AI all-clear signal i oporavak tržišne kapitalizacije na $1.82T pružaju kratkoročni pozitivni impuls.",
+    "warActive":  true,
+    "btcDom":  54.1,
+    "stableDom":  15.2,
+    "oil":  93.08
 }
