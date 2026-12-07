@@ -1,13 +1,13 @@
 {
-    "dxy":  105.1,
-    "changeSummary":  "BTC se oporavio s 43K na 48K USD (+9% dan) nakon što su Anthropic i OpenAI smirili kvantnu paniku, F&G porastao s 6 na 15, ali bearish režim i DXY ~105 ostaju nepromijenjeni.",
-    "lastUpdated":  "2026-12-07T12:00:00Z",
+    "dxy":  104.95,
+    "changeSummary":  "Fear & Greed oporavio se s 15 na 24, BTC poskočio ~9% na $48K uz smirenje kvantnih strahova, dok DXY blago pao na 104.95 pred Fed tjednom.",
+    "lastUpdated":  "2026-12-07T16:00:00Z",
     "warnings":  {
                      "ACT":  [
-
+                             "Meme bull trap rizik, bear trend strukturalno ostaje"
                              ],
                      "MEME":  [
-
+                              "Bull trap rizik — bearish struktura nije promijenjena"
                               ],
                      "ANIME":  [
 
@@ -16,7 +16,7 @@
 
                              ],
                      "BNB":  [
-                                 "Binance premjestio 248K BTC zbog AI kvantnih upozorenja"
+
                              ],
                      "SUI":  [
 
@@ -25,7 +25,7 @@
 
                               ],
                      "PENGU":  [
-
+                               "Niska likvidnost, volatilnost pojačana u bear modu"
                                ],
                      "BOME":  [
 
@@ -40,7 +40,7 @@
 
                                 ],
                      "SOL":  [
-
+                             "BTC ispod SMA200 guši alt oporavke"
                              ],
                      "ADA":  [
 
@@ -52,30 +52,31 @@
 
                                ],
                      "ETH":  [
-                                 "Volatilnost visoka, recovery nesiguran"
+                             "ETH ispod $1500, strukturalni bearish ostaje"
                              ],
                      "LINK":  [
 
                               ],
                      "PUMP":  [
-
+                              "Meme pumpa može biti kratkotrajna bull trap"
                               ],
                      "TRUMP":  [
-
+                               "Politički token — visoka volatilnost"
                                ],
                      "BTC":  [
-                                 "Kvantna kriptografija panike i dalje tinjaju"
+                             "Strukturalni bear, BTC ispod SMA200",
+                             "FOMC i CPI ovaj tjedan — rizik od preokreta"
                              ]
                  },
     "sp500Ret5d":  -0.1,
-    "fearGreed":  15,
+    "fearGreed":  24,
     "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
-
+                              "Meme sektor +7.24%, ACT prati recovery"
                               ],
                       "MEME":  [
-                                   "Meme sektor +7.24%, Pepe +16.59% dan"
+                               "Meme sektor +7.24%, Pepe +16.59%"
                                ],
                       "ANIME":  [
 
@@ -93,10 +94,10 @@
 
                                ],
                       "PENGU":  [
-
+                                "Meme oporavak vuče sve meme tokene gore"
                                 ],
                       "BOME":  [
-
+                               "Meme sector recovery, BOME prati trend"
                                ],
                       "DOGS":  [
 
@@ -108,60 +109,62 @@
 
                                  ],
                       "SOL":  [
-
+                              "Tržišni oporavak diže sve L1 tokene"
                               ],
                       "ADA":  [
-                                  "Post-kvantni plan pokrenuo ADA +5.7%"
+
                               ],
                       "PNUT":  [
-
+                               "Meme sektor surging, PNUT u korelaciji"
                                ],
                       "AIXBT":  [
-                                    "AI labovi smirili paniku, AI sektor oporavak"
+                                "AI narativi jaki, kvantni strahovi jenjavaju"
                                 ],
                       "ETH":  [
-                                  "ETH +6.6% uz BTC rebound danas"
+                              "Kvantni strahovi smirivani, ETH +7%",
+                              "ETH Foundation potvrdila: nema trenutne prijetnje"
                               ],
                       "LINK":  [
 
                                ],
                       "PUMP":  [
-
+                               "Meme pump momentum, +7% sektor"
                                ],
                       "TRUMP":  [
 
                                 ],
                       "BTC":  [
-                                  "AI potvrda smanjila kvantni strah, BTC +9%"
+                              "Bounce od $43.6K, kvantni strah jenjavat",
+                              "BTC rekuperira na $48K uz +9% rast"
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
-                           "ACT":  0,
+                           "ACT":  1,
                            "MEME":  2,
                            "ANIME":  0,
                            "XRP":  0,
                            "BNB":  0,
                            "SUI":  0,
                            "AVAX":  0,
-                           "PENGU":  0,
-                           "BOME":  0,
+                           "PENGU":  1,
+                           "BOME":  1,
                            "DOGS":  0,
                            "NOT":  0,
                            "PEOPLE":  0,
-                           "SOL":  0,
-                           "ADA":  1,
-                           "PNUT":  0,
+                           "SOL":  1,
+                           "ADA":  0,
+                           "PNUT":  1,
                            "AIXBT":  1,
                            "ETH":  1,
                            "LINK":  0,
-                           "PUMP":  0,
+                           "PUMP":  1,
                            "TRUMP":  0,
                            "BTC":  1
                        },
-    "aiSummary":  "DXY stabiliziran oko 105 uz šesti uzastopni tjedan rasta dolara, dok BTC skače ~9% na 48K USD nakon što su Anthropic i OpenAI zajedničkim priopćenjem smirili kvantnu kriptografijsku paniku koja je BTC gurnula ispod 41K USD. Fear & Greed indeks porastao je s rekordnih minimuma 4-6 na 15, ostajući u ekstremnom strahu, dok meme sektor bilježi +7.24% uz Pepe +16.59% i ADA +5.7% na post-kvantnom planu. Kratkoročno se očekuje povećana volatilnost uz kratke bear rally odskoke, no strukturalni bearish trend ostaje dok BTC ne proba SMA200.",
+    "aiSummary":  "DXY blago pao na 104.95 u iščekivanju FOMC sastanka i CPI podataka ovaj tjedan, dok BTC skače ~9% na $48K uz smirenje kvantno-kriptografskih strahova potvrđenih od Anthropic, OpenAI i ETH Foundation. Fear & Greed oporavio se s rekordnih minimuma na 24 (strah), meme sektor bilježi izvanredan +7.24% uz Pepe +16.59%, no strukturalni bearish trend ostaje dok BTC ne proba SMA200. Kratkoročno se očekuje povećana volatilnost uz mogući bull trap pred Fed tjednom.",
     "warActive":  false,
     "btcDom":  52.8,
-    "stableDom":  8.0,
-    "oil":  92.0
+    "stableDom":  10.5,
+    "oil":  92.76
 }
