@@ -1,13 +1,13 @@
 {
-    "dxy":  105.16,
-    "changeSummary":  "Fear & Greed srušio se s 13 na 6, BTC pao na ~51K uz NSA kvantna upozorenja koja su pokrenula nova 1.79 mlrd USD likvidacija, DXY blago porastao na 105.16 dok nafta pada na 93 USD.",
-    "lastUpdated":  "2026-12-04T12:00:00Z",
+    "dxy":  105.1,
+    "changeSummary":  "BTC se oporavio s 43K na 48K USD (+9% dan) nakon što su Anthropic i OpenAI smirili kvantnu paniku, F&G porastao s 6 na 15, ali bearish režim i DXY ~105 ostaju nepromijenjeni.",
+    "lastUpdated":  "2026-12-07T12:00:00Z",
     "warnings":  {
                      "ACT":  [
 
                              ],
                      "MEME":  [
-                               "F&G=6, 22. dan ekstremnog straha, visoki rizik"
+
                               ],
                      "ANIME":  [
 
@@ -16,7 +16,7 @@
 
                              ],
                      "BNB":  [
-
+                                 "Binance premjestio 248K BTC zbog AI kvantnih upozorenja"
                              ],
                      "SUI":  [
 
@@ -40,7 +40,7 @@
 
                                 ],
                      "SOL":  [
-                              "12% pad na quantum FUD, podrška ~56 USD"
+
                              ],
                      "ADA":  [
 
@@ -49,34 +49,33 @@
 
                               ],
                      "AIXBT":  [
-                               "AI/quantum FUD utječe na AI tokene negativno"
+
                                ],
                      "ETH":  [
-                              "Pad 10%+ u 24h, kripto kap ispod 2T USD"
+                                 "Volatilnost visoka, recovery nesiguran"
                              ],
                      "LINK":  [
 
                               ],
                      "PUMP":  [
-                               "Izbjegavati u BEAR moodu, visoka volatilnost"
+
                               ],
                      "TRUMP":  [
-                               "Meme tokeni najranjiviji u ekstremnom strahu"
+
                                ],
                      "BTC":  [
-                              "NSA kvantna upozorenja, 1.79B USD likvidirano",
-                              "Metaplanet dozvolio prodaju 15% BTC holdinga"
+                                 "Kvantna kriptografija panike i dalje tinjaju"
                              ]
                  },
-    "sp500Ret5d":  3.1,
-    "fearGreed":  6,
-    "macroPenalty":  1,
+    "sp500Ret5d":  -0.1,
+    "fearGreed":  15,
+    "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
 
                               ],
                       "MEME":  [
-
+                                   "Meme sektor +7.24%, Pepe +16.59% dan"
                                ],
                       "ANIME":  [
 
@@ -109,19 +108,19 @@
 
                                  ],
                       "SOL":  [
-                               "Post-quantum plan za Q1 2027 objavljen"
+
                               ],
                       "ADA":  [
-
+                                  "Post-kvantni plan pokrenuo ADA +5.7%"
                               ],
                       "PNUT":  [
 
                                ],
                       "AIXBT":  [
-
+                                    "AI labovi smirili paniku, AI sektor oporavak"
                                 ],
                       "ETH":  [
-                               "Relativno otporan vs BTC padom, drži 1500 USD"
+                                  "ETH +6.6% uz BTC rebound danas"
                               ],
                       "LINK":  [
 
@@ -133,36 +132,36 @@
 
                                 ],
                       "BTC":  [
-                               "JPMorgan: short covering počeo, bullish signal"
+                                  "AI potvrda smanjila kvantni strah, BTC +9%"
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
-                           "ACT":  -1,
-                           "MEME":  -2,
-                           "ANIME":  -1,
-                           "XRP":  -1,
-                           "BNB":  -1,
-                           "SUI":  -1,
-                           "AVAX":  -1,
-                           "PENGU":  -1,
-                           "BOME":  -1,
-                           "DOGS":  -1,
-                           "NOT":  -1,
-                           "PEOPLE":  -1,
-                           "SOL":  -1,
-                           "ADA":  -1,
-                           "PNUT":  -1,
-                           "AIXBT":  -2,
-                           "ETH":  -1,
-                           "LINK":  -1,
-                           "PUMP":  -2,
-                           "TRUMP":  -2,
-                           "BTC":  -2
+                           "ACT":  0,
+                           "MEME":  2,
+                           "ANIME":  0,
+                           "XRP":  0,
+                           "BNB":  0,
+                           "SUI":  0,
+                           "AVAX":  0,
+                           "PENGU":  0,
+                           "BOME":  0,
+                           "DOGS":  0,
+                           "NOT":  0,
+                           "PEOPLE":  0,
+                           "SOL":  0,
+                           "ADA":  1,
+                           "PNUT":  0,
+                           "AIXBT":  1,
+                           "ETH":  1,
+                           "LINK":  0,
+                           "PUMP":  0,
+                           "TRUMP":  0,
+                           "BTC":  1
                        },
-    "aiSummary":  "DXY je dostigao 21-mjesečni maksimum od 105.16 uz hawkish Fed očekivanja, dok je NSA kvantna kriptografija upozorenje pokrenulo masovne likvidacije od 1.79 mlrd USD i BTC pad na ~51K USD, najniže od kolovoza 2024. Fear & Greed indeks srušio se na 6 (ekstremni strah), 22. uzastopni dan u toj zoni, a kripto tržišni kapital pao ispod 2 bilijuna USD uz Brent naftu na 93 USD. Kratkoročno se očekuje nastavak bearish pritiska, ali JPMorgan signalizira potencijalni short-covering što bi moglo donijeti kratkotrajan odbitak.",
-    "warActive":  true,
-    "btcDom":  58.0,
-    "stableDom":  14.0,
-    "oil":  92.94
+    "aiSummary":  "DXY stabiliziran oko 105 uz šesti uzastopni tjedan rasta dolara, dok BTC skače ~9% na 48K USD nakon što su Anthropic i OpenAI zajedničkim priopćenjem smirili kvantnu kriptografijsku paniku koja je BTC gurnula ispod 41K USD. Fear & Greed indeks porastao je s rekordnih minimuma 4-6 na 15, ostajući u ekstremnom strahu, dok meme sektor bilježi +7.24% uz Pepe +16.59% i ADA +5.7% na post-kvantnom planu. Kratkoročno se očekuje povećana volatilnost uz kratke bear rally odskoke, no strukturalni bearish trend ostaje dok BTC ne proba SMA200.",
+    "warActive":  false,
+    "btcDom":  52.8,
+    "stableDom":  8.0,
+    "oil":  92.0
 }
