@@ -1,13 +1,13 @@
 {
-    "dxy":  104.95,
-    "changeSummary":  "Fear & Greed oporavio se s 15 na 24, BTC poskočio ~9% na $48K uz smirenje kvantnih strahova, dok DXY blago pao na 104.95 pred Fed tjednom.",
-    "lastUpdated":  "2026-12-07T16:00:00Z",
+    "dxy":  104.98,
+    "changeSummary":  "Fear & Greed oporavio se s rekordnih minimuma (4-7) na 34, BTC ostaje na ~$48K uz smirene kvantne strahove, ali ZK proof upozorenje ETH Foundationa uvodi novi rizik za DeFi sektor.",
+    "lastUpdated":  "2026-12-07T12:00:00Z",
     "warnings":  {
                      "ACT":  [
-                             "Meme bull trap rizik, bear trend strukturalno ostaje"
+
                              ],
                      "MEME":  [
-                              "Bull trap rizik — bearish struktura nije promijenjena"
+
                               ],
                      "ANIME":  [
 
@@ -25,7 +25,7 @@
 
                               ],
                      "PENGU":  [
-                               "Niska likvidnost, volatilnost pojačana u bear modu"
+
                                ],
                      "BOME":  [
 
@@ -40,7 +40,7 @@
 
                                 ],
                      "SOL":  [
-                             "BTC ispod SMA200 guši alt oporavke"
+
                              ],
                      "ADA":  [
 
@@ -52,31 +52,30 @@
 
                                ],
                      "ETH":  [
-                             "ETH ispod $1500, strukturalni bearish ostaje"
+                                 "ETH Foundation: BN254 krivulja ranjiva, ZK dokazi upitni"
                              ],
                      "LINK":  [
 
                               ],
                      "PUMP":  [
-                              "Meme pumpa može biti kratkotrajna bull trap"
+
                               ],
                      "TRUMP":  [
-                               "Politički token — visoka volatilnost"
+
                                ],
                      "BTC":  [
-                             "Strukturalni bear, BTC ispod SMA200",
-                             "FOMC i CPI ovaj tjedan — rizik od preokreta"
+                                 "Oporavak krhak, BTC ispod SMA200, kvantni rizik ostaje"
                              ]
                  },
-    "sp500Ret5d":  -0.1,
-    "fearGreed":  24,
+    "sp500Ret5d":  -0.01,
+    "fearGreed":  34,
     "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
-                              "Meme sektor +7.24%, ACT prati recovery"
+
                               ],
                       "MEME":  [
-                               "Meme sektor +7.24%, Pepe +16.59%"
+                                   "Dogecoin +8.8%, meme sektor predvodi tržišni oporavak"
                                ],
                       "ANIME":  [
 
@@ -94,10 +93,10 @@
 
                                ],
                       "PENGU":  [
-                                "Meme oporavak vuče sve meme tokene gore"
+
                                 ],
                       "BOME":  [
-                               "Meme sector recovery, BOME prati trend"
+
                                ],
                       "DOGS":  [
 
@@ -109,62 +108,61 @@
 
                                  ],
                       "SOL":  [
-                              "Tržišni oporavak diže sve L1 tokene"
+                                  "SOL +4.4% na $61.71, snažan oporavak"
                               ],
                       "ADA":  [
 
                               ],
                       "PNUT":  [
-                               "Meme sektor surging, PNUT u korelaciji"
+
                                ],
                       "AIXBT":  [
-                                "AI narativi jaki, kvantni strahovi jenjavaju"
+
                                 ],
                       "ETH":  [
-                              "Kvantni strahovi smirivani, ETH +7%",
-                              "ETH Foundation potvrdila: nema trenutne prijetnje"
+                                  "ETH oporavak na $1.5K uz globalni crypto rally"
                               ],
                       "LINK":  [
 
                                ],
                       "PUMP":  [
-                               "Meme pump momentum, +7% sektor"
+
                                ],
                       "TRUMP":  [
 
                                 ],
                       "BTC":  [
-                              "Bounce od $43.6K, kvantni strah jenjavat",
-                              "BTC rekuperira na $48K uz +9% rast"
+                                  "Kvantni strahovi smireni, BTC reklamira $48K",
+                                  "Fed sastanak 8-9.12. - mogući katalizator"
                               ]
                   },
-    "regime":  "BEAR",
+    "regime":  "VOLATILE",
     "sentimentScore":  {
-                           "ACT":  1,
-                           "MEME":  2,
+                           "ACT":  0,
+                           "MEME":  1,
                            "ANIME":  0,
                            "XRP":  0,
                            "BNB":  0,
                            "SUI":  0,
                            "AVAX":  0,
-                           "PENGU":  1,
-                           "BOME":  1,
+                           "PENGU":  0,
+                           "BOME":  0,
                            "DOGS":  0,
                            "NOT":  0,
                            "PEOPLE":  0,
                            "SOL":  1,
                            "ADA":  0,
-                           "PNUT":  1,
-                           "AIXBT":  1,
-                           "ETH":  1,
+                           "PNUT":  0,
+                           "AIXBT":  0,
+                           "ETH":  -1,
                            "LINK":  0,
-                           "PUMP":  1,
+                           "PUMP":  0,
                            "TRUMP":  0,
                            "BTC":  1
                        },
-    "aiSummary":  "DXY blago pao na 104.95 u iščekivanju FOMC sastanka i CPI podataka ovaj tjedan, dok BTC skače ~9% na $48K uz smirenje kvantno-kriptografskih strahova potvrđenih od Anthropic, OpenAI i ETH Foundation. Fear & Greed oporavio se s rekordnih minimuma na 24 (strah), meme sektor bilježi izvanredan +7.24% uz Pepe +16.59%, no strukturalni bearish trend ostaje dok BTC ne proba SMA200. Kratkoročno se očekuje povećana volatilnost uz mogući bull trap pred Fed tjednom.",
+    "aiSummary":  "DXY stabiliziran oko 104.98 uz iščekivanje Fed sastanka 8-9.12., dok BTC bilježi snažan oporavak na $48K nakon dramatičnog pada na $41K uzrokovanog kvantno-kriptografskim strahovima. Fear & Greed indeks oporavio se s rekordnih minimuma (4-7) na 34 (strah), tržišna kap porasla 5% na $1.82T, no oporavak ostaje krhak bez proboja SMA200. ETH Foundation upozorila na ranjivost BN254 ZK krivulje što pogađa DeFi ekosustav, a Fed tjedan donosi povećanu volatilnost za cijelo tržište.",
     "warActive":  false,
     "btcDom":  52.8,
-    "stableDom":  10.5,
-    "oil":  92.76
+    "stableDom":  6.5,
+    "oil":  92.5
 }
