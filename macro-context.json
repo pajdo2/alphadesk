@@ -1,7 +1,7 @@
 {
     "dxy":  104.65,
-    "changeSummary":  "BTC dominanca pala s 54.1% na 52.3% uz daljnji pad Fear & Greed indeksa na 30, dok Fed započinje dvodnevni sastanak koji bi mogao presudno utjecati na sentiment sutra.",
-    "lastUpdated":  "2026-12-08T12:00:00Z",
+    "changeSummary":  "F&G indeks pao je s 30 na 24 (Strah) uz BTC dominancu koja je porasla na 56%, dok su ETF odljevi od $1.38B i NYT izvještaj o ECC ranjivosti pojačali bearish pritisak.",
+    "lastUpdated":  "2026-12-08T18:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -52,7 +52,7 @@
 
                                ],
                      "ETH":  [
-                                 "Tornado Cash upozorenje, $400M pod rizikom"
+                                 "Kvantna ECC ranjivost - prijetnja Ethereum protokolu"
                              ],
                      "LINK":  [
 
@@ -64,12 +64,12 @@
 
                                ],
                      "BTC":  [
-                                 "ECC ranjivost - NYT izvještaj o kvantnoj prijetnji",
-                                 "OG rudar pomaknuo $879M BTC - signal straha od kvanta"
+                                 "Spot ETF odljevi $1.38B u prvih 5 dana prosinca",
+                                 "NYT: OpenAI replicirao ECC ranjivost - kvantna prijetnja"
                              ]
                  },
-    "sp500Ret5d":  -1.2,
-    "fearGreed":  30,
+    "sp500Ret5d":  -1.5,
+    "fearGreed":  24,
     "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
@@ -82,7 +82,7 @@
 
                                 ],
                       "XRP":  [
-                                  "Quantum otporni algoritmi testirani na XRP AlphaNet"
+
                               ],
                       "BNB":  [
 
@@ -118,10 +118,10 @@
 
                                ],
                       "AIXBT":  [
-
+                                    "Anthropic/OpenAI otkrili ECC slabost - AI x kripto"
                                 ],
                       "ETH":  [
-
+                                  "Glamsterdam mainnet datum zakljucan - upgrade blizu"
                               ],
                       "LINK":  [
 
@@ -133,15 +133,16 @@
 
                                 ],
                       "BTC":  [
-                                  "Fed hike od 25bps ugrađen u cijenu, nema neg. iznenađenja"
+                                  "BlackRock/Fidelity podrzavaju post-kvantnu zastitu BTC",
+                                  "Fed dvod. sastanak - 25 bps hike ~95% vjerojatnost"
                               ]
                   },
-    "regime":  "VOLATILE",
+    "regime":  "BEAR",
     "sentimentScore":  {
                            "ACT":  0,
                            "MEME":  0,
                            "ANIME":  0,
-                           "XRP":  1,
+                           "XRP":  0,
                            "BNB":  0,
                            "SUI":  0,
                            "AVAX":  0,
@@ -153,16 +154,16 @@
                            "SOL":  0,
                            "ADA":  0,
                            "PNUT":  0,
-                           "AIXBT":  0,
-                           "ETH":  -1,
+                           "AIXBT":  1,
+                           "ETH":  0,
                            "LINK":  0,
                            "PUMP":  0,
                            "TRUMP":  0,
                            "BTC":  -1
                        },
-    "aiSummary":  "DXY se stabilizirao na 104.65 dok Fed započinje dvodnevni sastanak uz 94.6% vjerojatnost povišice stopa za 25 bps koja je gotovo u potpunosti ugrađena u cijenu. Fear & Greed indeks pao je na 30 (Strah) dok BTC trguje oko $47,200 u nastavku oporavka od NSA kvantno-kriptografskog udara, a BTC dominanca klizila je na 52.3% uz ukupnu tržišnu kapitalizaciju od $1.79T. Kratkoročno se očekuje povećana volatilnost do Fed odluke 9.12. i daljnjih razvoja kvantnih prijetnji za blockchain protokole.",
+    "aiSummary":  "DXY se drzi stabilno oko 104.65 dok Fed pocinje dvodnevni sastanak uz ~95% vjerojatnost povishice stopa za 25 bps, sto drzi dolar pod umjerenim uzlaznim pritiskom. Fear & Greed indeks oporavio se na 24 (Strah) nakon rekordno niskih vrijednosti od 4-7 pocetkom prosinca, dok BTC trguje oko $47,200 s dominancom poraslom na ~56% uz eskalaciju zabrinutosti od kvantno-kriptografskih napada (NYT/Anthropic/OpenAI ECC ranjivost) i ETF odljeve od $1.38B. Kratkorocno se ocekuje nastavak bearish sentimenta uz povecanu volatilnost do Fed odluke 10.12. i mogucih reakcija trzishta na post-kvantne sigurnosne mjere.",
     "warActive":  false,
-    "btcDom":  52.3,
+    "btcDom":  56.0,
     "stableDom":  14.8,
-    "oil":  93.4
+    "oil":  92.0
 }
