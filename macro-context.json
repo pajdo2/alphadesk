@@ -1,66 +1,74 @@
 {
-    "dxy":  104.77,
-    "changeSummary":  "Ulje značajno palo s $92 na $81 dok DXY blago raste na 104.77 uoči Fed odluke, BTC dominanca lagano niža na 55.5%, a FG ostaje na 24 (Strah) uz nastavak bearish režima.",
-    "lastUpdated":  "2026-12-08T20:00:00Z",
+    "dxy":  104.75,
+    "changeSummary":  "Fear & Greed ostao na 24, BTC konsolidira oko $47.400 uz nepromijenjeni BEAR režim, DXY blago pao na 104.75 od 104.77, ENA predvodi altcoin rotaciju s +19.88%.",
+    "lastUpdated":  "2026-12-09T12:00:00Z",
     "warnings":  {
                      "ACT":  [
-                             "Memecoin bez katalizatora u bear trendu"
+                             "Bear tržište, nema katalizatora za rast"
                              ],
                      "MEME":  [
-                              "Memecoin bez katalizatora u bear trendu"
+                              "Meme coin u bear fazi, visok rizik pada"
                               ],
                      "ANIME":  [
-                               "Nema aktivnih vijesti, niska likvidnost"
+                               "Niska likvidnost, bear sentiment negativan"
                                ],
                      "XRP":  [
+                             "SEC amandmani za crypto custody u tijeku"
                              ],
                      "BNB":  [
-                             "EC sankcionira KuCoin - mogući pritisak ekosustava"
+                             "Bear market, regulatorni pritisak na burze"
                              ],
                      "SUI":  [
+                             "Nema katalizatora, bear mood tišti altcoine"
                              ],
                      "AVAX":  [
+                              "Bear sentiment unatoč dnevnom +1.08%"
                               ],
                      "PENGU":  [
-                               "NFT/memecoin - povećan rizik u bear trendu"
+                               "NFT-vezani token, bear tržište negativno"
                                ],
                      "BOME":  [
-                              "Nema vijesti, visoka volatilnost u padu"
+                              "Meme coin bez katalizatora, visok rizik"
                               ],
                      "DOGS":  [
-                              "Nema vijesti, niska likvidnost, risk-off"
+                              "TON ekosustav, bear market bez podrške"
                               ],
                      "NOT":  [
-                             "Nema vijesti, risk-off tržište, oprez"
+                             "TON ekosustav u bear fazi, pazi na pad"
                              ],
                      "PEOPLE":  [
-                                "Nema katalizatora, bear sentiment"
+                                "Nema vijesti, bear tržište dominira"
                                 ],
                      "SOL":  [
+                             "Token unlock rizici ove sedmice na tržištu"
                              ],
                      "ADA":  [
+                             "Bear market, nema kratkorocnih katalizatora"
                              ],
                      "PNUT":  [
-                              "Visoka volatilnost bez jasnih katalizatora"
+                              "Meme coin, bear tržište visok rizik"
                               ],
                      "AIXBT":  [
+                               "AI token, bear mood, nema jačeg potisaka"
                                ],
                      "ETH":  [
-                             "ECC kvantna ranjivost - oprez do kvantnog upd"
+                             "Fed/CPI volatilnost može ugroziti rast"
                              ],
                      "LINK":  [
+                              "Bear sentiment, nema kratkorocnih povoda"
                               ],
                      "PUMP":  [
-                              "Memecoin bez katalizatora u bear trendu"
+                              "Spekulativan token, bear faza visok rizik"
                               ],
                      "TRUMP":  [
-                               "Politički memecoin - povišen rizik u bear fazi"
+                               "Meme coin, politički rizik + bear market"
                                ],
                      "BTC":  [
-                             "ECC kvantna ranjivost - ETF odljevi $1.38B"
+                             "Fed odluka + CPI u srijeda/cetvrtak volatilnost",
+                             "Post-kvantne sigurnosne brige nastavljaju se"
                              ]
                  },
-    "sp500Ret5d":  -1.5,
+    "sp500Ret5d":  -1.7,
     "fearGreed":  24,
     "macroPenalty":  0,
     "catalysts":  {
@@ -71,13 +79,13 @@
                       "ANIME":  [
                                 ],
                       "XRP":  [
-                              "XRPL +15%, Stellar $5B tokeniziranih sredstava"
                               ],
                       "BNB":  [
                               ],
                       "SUI":  [
                               ],
                       "AVAX":  [
+                               "AVAX +1.08% danas, outperformance vs tržišta"
                                ],
                       "PENGU":  [
                                 ],
@@ -90,16 +98,17 @@
                       "PEOPLE":  [
                                  ],
                       "SOL":  [
+                              "ZetaChain migrira na Solana blockchain"
                               ],
                       "ADA":  [
                               ],
                       "PNUT":  [
                                ],
                       "AIXBT":  [
-                                "AI sektor - interes raste uz post-kvantne vijesti"
                                 ],
                       "ETH":  [
-                              "Glamsterdam mainnet: 26.1.2027., kvantna zastita"
+                              "Glamsterdam mainnet 26.1.2027. potvrden",
+                              "ETH +1.7% danas, outperformance vs BTC"
                               ],
                       "LINK":  [
                                ],
@@ -108,24 +117,25 @@
                       "TRUMP":  [
                                 ],
                       "BTC":  [
-                              "Fed odluka 10.12. - 25bps - moguc kratki rast"
+                              "Fed odluka danas, ocekuje se pauza stopa",
+                              "ENA +19.88%, altcoin rotacija aktivna"
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
-                           "ACT":  -1,
+                           "ACT":  0,
                            "MEME":  -1,
-                           "ANIME":  -1,
-                           "XRP":  1,
+                           "ANIME":  0,
+                           "XRP":  0,
                            "BNB":  0,
                            "SUI":  0,
-                           "AVAX":  -1,
-                           "PENGU":  -1,
+                           "AVAX":  0,
+                           "PENGU":  0,
                            "BOME":  -1,
                            "DOGS":  -1,
                            "NOT":  -1,
-                           "PEOPLE":  -1,
-                           "SOL":  0,
+                           "PEOPLE":  0,
+                           "SOL":  1,
                            "ADA":  0,
                            "PNUT":  -1,
                            "AIXBT":  0,
@@ -135,9 +145,9 @@
                            "TRUMP":  -1,
                            "BTC":  -1
                        },
-    "aiSummary":  "DXY stabiliziran na ~104.77 uoci dvodnevnog Fed sastanka uz ~95% vjerojatnost povishice kamatnih stopa za 25 bps u srijedu 10.12., sto drzi dolar pod umjerenim uzlaznim pritiskom. Fear & Greed ostaje na 24 (Strah) dok BTC trguje oko $47,200 s dominancom od 55.5% uz kontinuirane ECC/kvantne sigurnosne brige i ETF odljeve od $1.38B, a ETH dobiva impuls najavom Glamsterdam mainnet datuma 26.1.2027. Kratkorocno se ocekuje nastavak bearish sentimenta uz povecanu volatilnost oko Fed odluke i pracenje post-kvantnih sigurnosnih razvoja.",
+    "aiSummary":  "DXY stabiliziran na ~104.75 uoci Fed odluke danas koja se ocekuje kao pauza, dok CPI dolazi u cetvrtak te mogu povecati volatilnost. Fear & Greed ostaje na 24 (Strah) dok BTC trguje oko $47.400 s dominancom od 55.7% uz nastavak post-kvantnih sigurnosnih briga, a ETH dobiva potporu od potvrdenog Glamsterdam mainnet datuma 26.1.2027. Kratkorocno se ocekuje nastavak bearish sentimenta uz povecanu volatilnost oko Fed/CPI dogadaja.",
     "warActive":  false,
-    "btcDom":  55.5,
-    "stableDom":  15.9,
-    "oil":  81.0
+    "btcDom":  55.7,
+    "stableDom":  8.0,
+    "oil":  82.0
 }
