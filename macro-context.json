@@ -1,7 +1,7 @@
 {
-    "dxy":  104.73,
-    "changeSummary":  "BTC dominanca pala s 55.7% na 52.6% uz rotaciju prema altcoinima i stabilcoinima, dok DXY i nafta ostaju stabilni, a Fear & Greed zadrzava razinu straha od 24.",
-    "lastUpdated":  "2026-12-09T18:00:00Z",
+    "dxy":  104.80,
+    "changeSummary":  "DXY blago poraslo s 104.73 na 104.80, Fear & Greed nepromijenjen na 24, BTC dominanca stagnira na 52.6% dok ETF pritoci od $632M i Fed odluka danas uvode volatilnost.",
+    "lastUpdated":  "2026-12-09T12:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -13,7 +13,7 @@
 
                                ],
                      "XRP":  [
-                                 "Pad 18% tjedno, rezistencija na $0.80 nije odrzana"
+                                 "Ne drzi $0.80, strukturni support probijen"
                              ],
                      "BNB":  [
 
@@ -40,10 +40,10 @@
 
                                 ],
                      "SOL":  [
-                                 "PUMP token unlock dolazi, prodajni pritisak ocekivan"
+
                              ],
                      "ADA":  [
-                                 "Ispod kljucnih MA, nastavak bearish trenda"
+
                              ],
                      "PNUT":  [
 
@@ -52,22 +52,22 @@
 
                                ],
                      "ETH":  [
-                                 "ETF outflows prate se, moguci bearish pritisak"
+
                              ],
                      "LINK":  [
-
+                                  "Jedini od top kriptovaluta u minusu danas"
                               ],
                      "PUMP":  [
-                                  "Token unlock scheduliran, moguci prodajni pritisak"
+
                               ],
                      "TRUMP":  [
 
                                ],
                      "BTC":  [
-                                 "Pad 20% tjedno, post-kvantne sigurnosne brige traju"
+                                 "Tjedni pad -15.4%, najgori od lipnja 2022"
                              ]
                  },
-    "sp500Ret5d":  0.2,
+    "sp500Ret5d":  0.1,
     "fearGreed":  24,
     "macroPenalty":  0,
     "catalysts":  {
@@ -81,7 +81,7 @@
 
                                 ],
                       "XRP":  [
-                                  "XRPL 3.5.0 upgrade, PQ testiranje na AlphaNet"
+
                               ],
                       "BNB":  [
 
@@ -108,7 +108,7 @@
 
                                  ],
                       "SOL":  [
-                                  "ZetaChain migracija na Solanu katalizator ekosustava"
+                                  "Rast 3.6% na $61.95, outperforman vs BTC"
                               ],
                       "ADA":  [
 
@@ -120,10 +120,10 @@
 
                                 ],
                       "ETH":  [
-                                  "Glamsterdam rehearsal prosinca, mainnet 26.1.2027"
+                                  "Hegotá upgrade Q1 2027, post-kvantna sigurnost"
                               ],
                       "LINK":  [
-                                   "Chainlink PQ sigurnost prioritet 2027"
+
                                ],
                       "PUMP":  [
 
@@ -132,7 +132,8 @@
 
                                 ],
                       "BTC":  [
-                                  "Moguce dno na $41k (Arthur Hayes), oporavak u toku"
+                                  "ETF pritoci $632M u 2 dana, risk-on signal",
+                                  "OpenAI/Anthropic: kvantna prijetnja nije hitna"
                               ]
                   },
     "regime":  "BEAR",
@@ -149,19 +150,19 @@
                            "DOGS":  0,
                            "NOT":  0,
                            "PEOPLE":  0,
-                           "SOL":  -1,
-                           "ADA":  -1,
+                           "SOL":  1,
+                           "ADA":  0,
                            "PNUT":  0,
                            "AIXBT":  0,
                            "ETH":  1,
-                           "LINK":  1,
-                           "PUMP":  -1,
+                           "LINK":  -1,
+                           "PUMP":  0,
                            "TRUMP":  0,
-                           "BTC":  -1
+                           "BTC":  1
                        },
-    "aiSummary":  "DXY stabiliziran na ~104.73, nepromijenjeno od jutarnje analize, uz Fed odluku danas i CPI u cetvrtak koji mogu povecati volatilnost. Fear & Greed ostaje na 24 (Strah) dok BTC trguje oko $47.300, ali dominanca pada s 55.7% na 52.6% uz rotaciju prema altcoinima i stabilcoinima. Kratkorocno se ocekuje nastavak bearish sentimenta uz povecanu volatilnost oko makro dogadaja, no ETH dobiva potporu od Glamsterdam rehearsala u prosincu.",
+    "aiSummary":  "DXY stabiliziran na 104.80 uz ocekivani Fed hike od 25bp danas koji donosi kratkorocnu volatilnost i kratkorocno jacanje dolara. Fear & Greed ostaje na 24 (Strah) dok BTC trguje oko $47.400-$49.800 uz jake ETF pritoke od $632M u 2 dana, no tjedni pad od 15.4% oslabio je sentiment. BTC dominanca stagnira na 52.6% dok ETH dobiva potporu od prioritizacije post-kvantne sigurnosti za Hegotá upgrade u Q1 2027.",
     "warActive":  false,
     "btcDom":  52.6,
-    "stableDom":  15.5,
-    "oil":  82.1
+    "stableDom":  14.8,
+    "oil":  82.0
 }
