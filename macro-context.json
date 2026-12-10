@@ -1,7 +1,7 @@
 {
-    "dxy":  104.80,
-    "changeSummary":  "DXY blago poraslo s 104.73 na 104.80, Fear & Greed nepromijenjen na 24, BTC dominanca stagnira na 52.6% dok ETF pritoci od $632M i Fed odluka danas uvode volatilnost.",
-    "lastUpdated":  "2026-12-09T12:00:00Z",
+    "dxy":  104.7,
+    "changeSummary":  "Tržište se snažno oporavlja od ekstremnog straha s početka prosinca, BTC dostiže ~50.000 USD uz rast od 6%, no Fed podizanje kamate i AI kvantne prijetnje uvode novu neizvjesnost.",
+    "lastUpdated":  "2026-12-10T12:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -13,10 +13,10 @@
 
                                ],
                      "XRP":  [
-                                 "Ne drzi $0.80, strukturni support probijen"
+
                              ],
                      "BNB":  [
-
+                                 "Binance suspendira BTC depozite i isplate 10.12."
                              ],
                      "SUI":  [
 
@@ -49,13 +49,13 @@
 
                               ],
                      "AIXBT":  [
-
+                                   "AI kvantne prijetnje kriptografiji šire FUD na tržištu"
                                ],
                      "ETH":  [
 
                              ],
                      "LINK":  [
-                                  "Jedini od top kriptovaluta u minusu danas"
+
                               ],
                      "PUMP":  [
 
@@ -64,11 +64,12 @@
 
                                ],
                      "BTC":  [
-                                 "Tjedni pad -15.4%, najgori od lipnja 2022"
+                                 "Fed podigao kamate 25bp, BTC pao ispod 48k",
+                                 "Kongresna rasprava o AI kvantnoj prijetnji enkripciji"
                              ]
                  },
-    "sp500Ret5d":  0.1,
-    "fearGreed":  24,
+    "sp500Ret5d":  -1.5,
+    "fearGreed":  55,
     "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
@@ -108,7 +109,7 @@
 
                                  ],
                       "SOL":  [
-                                  "Rast 3.6% na $61.95, outperforman vs BTC"
+
                               ],
                       "ADA":  [
 
@@ -120,7 +121,7 @@
 
                                 ],
                       "ETH":  [
-                                  "Hegotá upgrade Q1 2027, post-kvantna sigurnost"
+                                  "Ethereum Foundation lansira Kernel infrastrukturu"
                               ],
                       "LINK":  [
 
@@ -132,37 +133,37 @@
 
                                 ],
                       "BTC":  [
-                                  "ETF pritoci $632M u 2 dana, risk-on signal",
-                                  "OpenAI/Anthropic: kvantna prijetnja nije hitna"
+                                  "Remixpoint kupuje 500M JPY BTC viška gotovinom",
+                                  "Globalna mcap raste 4.2% uz BTC na čelu oporavka"
                               ]
                   },
-    "regime":  "BEAR",
+    "regime":  "VOLATILE",
     "sentimentScore":  {
-                           "ACT":  0,
-                           "MEME":  0,
-                           "ANIME":  0,
-                           "XRP":  -1,
-                           "BNB":  0,
+                           "ACT":  -1,
+                           "MEME":  -1,
+                           "ANIME":  -1,
+                           "XRP":  0,
+                           "BNB":  -1,
                            "SUI":  0,
                            "AVAX":  0,
-                           "PENGU":  0,
-                           "BOME":  0,
-                           "DOGS":  0,
-                           "NOT":  0,
-                           "PEOPLE":  0,
-                           "SOL":  1,
+                           "PENGU":  -1,
+                           "BOME":  -1,
+                           "DOGS":  -1,
+                           "NOT":  -1,
+                           "PEOPLE":  -1,
+                           "SOL":  0,
                            "ADA":  0,
-                           "PNUT":  0,
-                           "AIXBT":  0,
+                           "PNUT":  -1,
+                           "AIXBT":  -2,
                            "ETH":  1,
-                           "LINK":  -1,
-                           "PUMP":  0,
-                           "TRUMP":  0,
+                           "LINK":  0,
+                           "PUMP":  -1,
+                           "TRUMP":  -1,
                            "BTC":  1
                        },
-    "aiSummary":  "DXY stabiliziran na 104.80 uz ocekivani Fed hike od 25bp danas koji donosi kratkorocnu volatilnost i kratkorocno jacanje dolara. Fear & Greed ostaje na 24 (Strah) dok BTC trguje oko $47.400-$49.800 uz jake ETF pritoke od $632M u 2 dana, no tjedni pad od 15.4% oslabio je sentiment. BTC dominanca stagnira na 52.6% dok ETH dobiva potporu od prioritizacije post-kvantne sigurnosti za Hegotá upgrade u Q1 2027.",
+    "aiSummary":  "DXY na 104.7 ostaje umjeren bez direktnog pritiska na kripto. Fear & Greed oporavio se na 55 (neutralno) nakon ekstremnog straha početkom prosinca kada je dostigao minimum od 4. Bitcoin dostigao ~50.000 USD uz rast od 6%, ali Fed podizanje kamate i AI kvantne prijetnje ostaju ključni kratkoročni rizici.",
     "warActive":  false,
-    "btcDom":  52.6,
-    "stableDom":  14.8,
-    "oil":  82.0
+    "btcDom":  53.4,
+    "stableDom":  15.0,
+    "oil":  89.7
 }
