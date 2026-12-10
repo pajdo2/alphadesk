@@ -1,7 +1,7 @@
 {
-    "dxy":  104.7,
-    "changeSummary":  "Tržište se snažno oporavlja od ekstremnog straha s početka prosinca, BTC dostiže ~50.000 USD uz rast od 6%, no Fed podizanje kamate i AI kvantne prijetnje uvode novu neizvjesnost.",
-    "lastUpdated":  "2026-12-10T12:00:00Z",
+    "dxy":  104.9,
+    "changeSummary":  "BTC oporavio s ~40.000 na ~49.500 USD uz short skvizu, ali Fed podizanje kamate i pad Fear&Greed na 24 pojačavaju nesigurnost u odnosu na jutarnju analizu.",
+    "lastUpdated":  "2026-12-10T18:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -16,7 +16,7 @@
 
                              ],
                      "BNB":  [
-                                 "Binance suspendira BTC depozite i isplate 10.12."
+
                              ],
                      "SUI":  [
 
@@ -49,7 +49,7 @@
 
                               ],
                      "AIXBT":  [
-                                   "AI kvantne prijetnje kriptografiji šire FUD na tržištu"
+
                                ],
                      "ETH":  [
 
@@ -64,12 +64,12 @@
 
                                ],
                      "BTC":  [
-                                 "Fed podigao kamate 25bp, BTC pao ispod 48k",
-                                 "Kongresna rasprava o AI kvantnoj prijetnji enkripciji"
+                                 "Fed podigao kamate na 4.00-4.25%, hawkish 2027",
+                                 "Upbit: kvantna prijetnja, BTC u nova hladna novčanika"
                              ]
                  },
-    "sp500Ret5d":  -1.5,
-    "fearGreed":  55,
+    "sp500Ret5d":  5.0,
+    "fearGreed":  24,
     "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
@@ -121,7 +121,7 @@
 
                                 ],
                       "ETH":  [
-                                  "Ethereum Foundation lansira Kernel infrastrukturu"
+                                  "Oporavak iznad 1.500 USD, DeFi sektor +2.6%"
                               ],
                       "LINK":  [
 
@@ -133,37 +133,37 @@
 
                                 ],
                       "BTC":  [
-                                  "Remixpoint kupuje 500M JPY BTC viška gotovinom",
-                                  "Globalna mcap raste 4.2% uz BTC na čelu oporavka"
+                                  "Kratka skviza: 250M USD short likvidacija",
+                                  "Hong Kong: porezne olakšice za kripto fondove"
                               ]
                   },
     "regime":  "VOLATILE",
     "sentimentScore":  {
-                           "ACT":  -1,
-                           "MEME":  -1,
-                           "ANIME":  -1,
+                           "ACT":  0,
+                           "MEME":  0,
+                           "ANIME":  0,
                            "XRP":  0,
-                           "BNB":  -1,
+                           "BNB":  0,
                            "SUI":  0,
                            "AVAX":  0,
-                           "PENGU":  -1,
-                           "BOME":  -1,
-                           "DOGS":  -1,
-                           "NOT":  -1,
-                           "PEOPLE":  -1,
+                           "PENGU":  0,
+                           "BOME":  0,
+                           "DOGS":  0,
+                           "NOT":  0,
+                           "PEOPLE":  0,
                            "SOL":  0,
                            "ADA":  0,
-                           "PNUT":  -1,
-                           "AIXBT":  -2,
+                           "PNUT":  0,
+                           "AIXBT":  0,
                            "ETH":  1,
                            "LINK":  0,
-                           "PUMP":  -1,
-                           "TRUMP":  -1,
-                           "BTC":  1
+                           "PUMP":  0,
+                           "TRUMP":  0,
+                           "BTC":  0
                        },
-    "aiSummary":  "DXY na 104.7 ostaje umjeren bez direktnog pritiska na kripto. Fear & Greed oporavio se na 55 (neutralno) nakon ekstremnog straha početkom prosinca kada je dostigao minimum od 4. Bitcoin dostigao ~50.000 USD uz rast od 6%, ali Fed podizanje kamate i AI kvantne prijetnje ostaju ključni kratkoročni rizici.",
+    "aiSummary":  "DXY na 104.9 ostaje umjeren bez direktnog pritiska na kripto, ali Fed je podigao kamate na 4.00-4.25% uz hawkish signale za 2027. Fear & Greed pao je na 24 (Strah) unatoč oporavku BTC-a s rekordnog minimuma ~40.000 USD na ~49.500 USD uz short skvizu. Volatilnost ostaje visoka - ocekujte dalje oscilacije dok tržište procesuira Fed odluku i kvantne sigurnosne rizike.",
     "warActive":  false,
-    "btcDom":  53.4,
-    "stableDom":  15.0,
-    "oil":  89.7
+    "btcDom":  53.44,
+    "stableDom":  6.5,
+    "oil":  89.0
 }
