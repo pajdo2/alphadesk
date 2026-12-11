@@ -1,19 +1,19 @@
 {
-    "dxy":  105.6,
-    "changeSummary":  "BTC pao s ~$48.000 na ~$47.000 s promjenom režima iz VOLATILE u BEAR, uz novu Ledger Taproot sigurnosnu prijetnju i S&P 500 padom ~3.2% tjednom, dok DXY i Fear & Greed ostaju nepromijenjeni na sličnim razinama.",
-    "lastUpdated":  "2026-12-11T14:00:00Z",
+    "dxy":  105.1,
+    "changeSummary":  "DXY blago pao na 105.1 s 105.6, BTC ostaje oko $47.000 u BEAR trendu dok Fear & Greed pada na 18, a Coinbase staking pravna pobjeda jedini je pozitivni signal.",
+    "lastUpdated":  "2026-12-11T16:00:00Z",
     "warnings":  {
                      "ACT":  [
 
                              ],
                      "MEME":  [
-
+                               "Meme tokeni pod pritiskom bear sentimenta"
                               ],
                      "ANIME":  [
 
                                ],
                      "XRP":  [
-                                 "XRP prekinuo 5-dnevni pozitivni niz"
+                              "Kraj 5-dnevnog rasta, otpor na razini $3.00"
                              ],
                      "BNB":  [
 
@@ -52,7 +52,7 @@
 
                                ],
                      "ETH":  [
-
+                              "$2B dormantni BTC u pokretu - nesigurnost tržišta"
                              ],
                      "LINK":  [
 
@@ -61,15 +61,14 @@
 
                               ],
                      "TRUMP":  [
-
+                               "Politički meme token pod BEAR pritiskom tržišta"
                                ],
                      "BTC":  [
-                                 "Ledger upozorenje: Taproot novčanici u riziku od drenaže",
-                                 "BTC ispod $50k uz Extreme Fear - bear territory"
+                              "Fed kamate na 4.25%, BTC ispod $50k"
                              ]
                  },
-    "sp500Ret5d":  -3.2,
-    "fearGreed":  24,
+    "sp500Ret5d":  -4.5,
+    "fearGreed":  18,
     "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
@@ -109,7 +108,7 @@
 
                                  ],
                       "SOL":  [
-                                  "Coinbase staking presuda - SOL staking legalan u SAD"
+                               "Staking pobjeda pogoduje SOL ekosustavu"
                               ],
                       "ADA":  [
 
@@ -118,10 +117,10 @@
 
                                ],
                       "AIXBT":  [
-
+                                "Post-kvantna roadmapa - Coinbase i PayPal uključeni"
                                 ],
                       "ETH":  [
-                                  "Coinbase staking presuda pozitivna za ETH ekosustav"
+                               "Coinbase staking nije VP - pravna pobjeda za ETH"
                               ],
                       "LINK":  [
 
@@ -133,15 +132,15 @@
 
                                 ],
                       "BTC":  [
-
+                               "ETF priljevi i kupnja kitova unatoč padu cijene"
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
                            "ACT":  0,
-                           "MEME":  0,
+                           "MEME":  -1,
                            "ANIME":  0,
-                           "XRP":  0,
+                           "XRP":  -1,
                            "BNB":  0,
                            "SUI":  0,
                            "AVAX":  0,
@@ -153,16 +152,16 @@
                            "SOL":  1,
                            "ADA":  0,
                            "PNUT":  0,
-                           "AIXBT":  0,
-                           "ETH":  0,
+                           "AIXBT":  1,
+                           "ETH":  1,
                            "LINK":  0,
                            "PUMP":  0,
-                           "TRUMP":  0,
+                           "TRUMP":  -1,
                            "BTC":  -1
                        },
-    "aiSummary":  "DXY ostaje visok na ~105.6 uz hawkish Fed koji je povisio kamate na 4.00-4.25%, nastavljajući pritisak na rizičnu imovinu dok BTC pada ispod $50.000 i trguje oko $47.000 s Fear & Greed indeksom na 24 (Strah). Novo Ledger sigurnosno upozorenje vezano uz Taproot novčanike pojačava nesigurnost, dok Coinbase staking presuda (staking nije vrijednosni papir) jedini je pozitivni signal za SOL i ETH ekosustav. Očekuje se nastavak bear trenda uz mogući retest $44.000-$46.000 razine podrške.",
+    "aiSummary":  "DXY je blago pao na 105.1 nakon Fed-ove odluke o podizanju kamata na 4.00-4.25%, dok Bitcoin trguje oko $47.000 uz Fear & Greed indeks u zoni straha (~18). Coinbase je izvojevao pravnu pobjedu (staking nije vrijednosni papir), no hawkish Fed i inflacija od 3.7% nastavljaju pritiskati kripto tržište. Očekuje se nastavak BEAR trenda uz podršku na $44.000-$46.000 i visoku volatilnost.",
     "warActive":  false,
     "btcDom":  52.52,
-    "stableDom":  6.8,
-    "oil":  85.0
+    "stableDom":  7.5,
+    "oil":  84.0
 }
