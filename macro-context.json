@@ -1,19 +1,19 @@
 {
-    "dxy":  105.1,
-    "changeSummary":  "DXY blago pao na 105.1 s 105.6, BTC ostaje oko $47.000 u BEAR trendu dok Fear & Greed pada na 18, a Coinbase staking pravna pobjeda jedini je pozitivni signal.",
-    "lastUpdated":  "2026-12-11T16:00:00Z",
+    "dxy":  105.17,
+    "changeSummary":  "DXY blago porastao na 105.17 (21-mj. vrh), BTC dominacija porasla na 53.4%, a Fed je podigao kamate na 4.00-4.25% dok Fear & Greed ostaje u zoni straha (~20) uz rastuću ETH exit queue od 1.4M ETH.",
+    "lastUpdated":  "2026-12-11T18:00:00Z",
     "warnings":  {
                      "ACT":  [
 
                              ],
                      "MEME":  [
-                               "Meme tokeni pod pritiskom bear sentimenta"
+                               "Meme coini pod pojačanim pritiskom u ekstremnom strahu"
                               ],
                      "ANIME":  [
 
                                ],
                      "XRP":  [
-                              "Kraj 5-dnevnog rasta, otpor na razini $3.00"
+                              "Prekinut 5-dnevni uzlazni niz, moguće iscrpljenje"
                              ],
                      "BNB":  [
 
@@ -49,10 +49,10 @@
 
                               ],
                      "AIXBT":  [
-
+                               "Nvidia -5.5%, AI dionice pod jakim pritiskom"
                                ],
                      "ETH":  [
-                              "$2B dormantni BTC u pokretu - nesigurnost tržišta"
+                              "Exit queue narastao na 1.4M ETH - rekord od 2025."
                              ],
                      "LINK":  [
 
@@ -61,14 +61,14 @@
 
                               ],
                      "TRUMP":  [
-                               "Politički meme token pod BEAR pritiskom tržišta"
+
                                ],
                      "BTC":  [
-                              "Fed kamate na 4.25%, BTC ispod $50k"
+                              "Fed podigao kamate na 4.00-4.25%, BTC pada na 46.7k"
                              ]
                  },
-    "sp500Ret5d":  -4.5,
-    "fearGreed":  18,
+    "sp500Ret5d":  -3.0,
+    "fearGreed":  20,
     "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
@@ -108,7 +108,7 @@
 
                                  ],
                       "SOL":  [
-                               "Staking pobjeda pogoduje SOL ekosustavu"
+
                               ],
                       "ADA":  [
 
@@ -117,10 +117,10 @@
 
                                ],
                       "AIXBT":  [
-                                "Post-kvantna roadmapa - Coinbase i PayPal uključeni"
+                                "PQ-Orbit: Ethereum konsenzus nadogradnja Q1 2027"
                                 ],
                       "ETH":  [
-                               "Coinbase staking nije VP - pravna pobjeda za ETH"
+                               "GENIUS Act pravila odobrena - stabilcoin regulativa jasnija"
                               ],
                       "LINK":  [
 
@@ -132,36 +132,36 @@
 
                                 ],
                       "BTC":  [
-                               "ETF priljevi i kupnja kitova unatoč padu cijene"
+                               "Post-kvantni prijedlog SHRINCS na razmatranju"
                               ]
                   },
     "regime":  "BEAR",
     "sentimentScore":  {
-                           "ACT":  0,
+                           "ACT":  -1,
                            "MEME":  -1,
-                           "ANIME":  0,
+                           "ANIME":  -1,
                            "XRP":  -1,
-                           "BNB":  0,
-                           "SUI":  0,
-                           "AVAX":  0,
-                           "PENGU":  0,
-                           "BOME":  0,
-                           "DOGS":  0,
-                           "NOT":  0,
-                           "PEOPLE":  0,
-                           "SOL":  1,
-                           "ADA":  0,
-                           "PNUT":  0,
-                           "AIXBT":  1,
-                           "ETH":  1,
-                           "LINK":  0,
-                           "PUMP":  0,
+                           "BNB":  -1,
+                           "SUI":  -1,
+                           "AVAX":  -1,
+                           "PENGU":  -1,
+                           "BOME":  -1,
+                           "DOGS":  -1,
+                           "NOT":  -1,
+                           "PEOPLE":  -1,
+                           "SOL":  -1,
+                           "ADA":  -1,
+                           "PNUT":  -1,
+                           "AIXBT":  -2,
+                           "ETH":  -2,
+                           "LINK":  -1,
+                           "PUMP":  -1,
                            "TRUMP":  -1,
                            "BTC":  -1
                        },
-    "aiSummary":  "DXY je blago pao na 105.1 nakon Fed-ove odluke o podizanju kamata na 4.00-4.25%, dok Bitcoin trguje oko $47.000 uz Fear & Greed indeks u zoni straha (~18). Coinbase je izvojevao pravnu pobjedu (staking nije vrijednosni papir), no hawkish Fed i inflacija od 3.7% nastavljaju pritiskati kripto tržište. Očekuje se nastavak BEAR trenda uz podršku na $44.000-$46.000 i visoku volatilnost.",
+    "aiSummary":  "DXY je dostigao 21-mjesečni vrh od 105.76 i blago pao na 105.17 nakon što je Fed podigao kamate na 4.00-4.25%, dok Bitcoin trguje oko 46.700 USD uz Fear & Greed indeks u zoni straha (~20). Ethereum exit queue narastao je na rekordnih 1,4M ETH, a S&P 500 bilježi tjedni pad od -3%, pojačavajući risk-off raspoloženje. Očekuje se nastavak BEAR trenda uz podršku na 44.000-46.000 USD uz povišenu volatilnost.",
     "warActive":  false,
-    "btcDom":  52.52,
-    "stableDom":  7.5,
+    "btcDom":  53.4,
+    "stableDom":  7.0,
     "oil":  84.0
 }
