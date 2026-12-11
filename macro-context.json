@@ -1,13 +1,13 @@
 {
-    "dxy":  104.9,
-    "changeSummary":  "BTC se oporavio s dna ~$40.000 na ~$49.000 kratkim skvizom i ublažavanjem kvantnih strahova, dok makro uvjeti ostaju stabilni s DXY-jem na 104.9 i F&G-om na 24.",
-    "lastUpdated":  "2026-12-10T20:00:00Z",
+    "dxy":  105.5,
+    "changeSummary":  "BTC pao s ~$49k na ~$47k nakon Fed povišice, DXY porastao na 105.5 (s 104.9), Fear & Greed ostao na 24, a dormantni rudar pomaknuo 19.800 BTC što pojačava rizik daljnjeg prodajnog pritiska.",
+    "lastUpdated":  "2026-12-11T12:00:00Z",
     "warnings":  {
                      "ACT":  [
 
                              ],
                      "MEME":  [
-
+                                 "Meme tokeni osjetljivi na opći prodajni pritisak"
                               ],
                      "ANIME":  [
 
@@ -40,7 +40,7 @@
 
                                 ],
                      "SOL":  [
-
+                                 "Globalna kripto tržišna kap pala na $1.79T"
                              ],
                      "ADA":  [
 
@@ -49,10 +49,10 @@
 
                               ],
                      "AIXBT":  [
-
+                                   "NVDA -5.5%, SK Hynix -7% - AI tech sektor pada"
                                ],
                      "ETH":  [
-
+                                 "MSTR -8.2%, COIN -6.3% - tech prodaja pritišće ETH"
                              ],
                      "LINK":  [
 
@@ -61,13 +61,13 @@
 
                               ],
                      "TRUMP":  [
-
+                                   "Meme tokeni osjetljivi na opći prodajni pritisak"
                                ],
                      "BTC":  [
-                                 "Fed podigao kamate na 4.00-4.25%, hawkish 2027"
+                                 "Dormantni rudar pomaknuo 19.800 BTC - rizik prodaje"
                              ]
                  },
-    "sp500Ret5d":  -1.8,
+    "sp500Ret5d":  -3.5,
     "fearGreed":  24,
     "macroPenalty":  0,
     "catalysts":  {
@@ -81,10 +81,10 @@
 
                                 ],
                       "XRP":  [
-                                  "Ripple potpisao post-kvantni sigurnosni pledge"
+                                  "Pet uzastopnih dana rasta prije korekcije"
                               ],
                       "BNB":  [
-
+                                  "Staking regulativa pozitivna za Binance ekosustav"
                               ],
                       "SUI":  [
 
@@ -120,7 +120,7 @@
 
                                 ],
                       "ETH":  [
-
+                                  "Coinbase staking nisu vrijednosni papiri - pozitivno"
                               ],
                       "LINK":  [
 
@@ -132,37 +132,36 @@
 
                                 ],
                       "BTC":  [
-                                  "ETF pritoci $809M u 3 dana, kvantni rizik ublažen",
-                                  "Short squeeze $380M likvidacija, BTC na ~$50K"
+
                               ]
                   },
     "regime":  "VOLATILE",
     "sentimentScore":  {
-                           "ACT":  0,
-                           "MEME":  0,
-                           "ANIME":  0,
-                           "XRP":  1,
+                           "ACT":  -1,
+                           "MEME":  -1,
+                           "ANIME":  -1,
+                           "XRP":  0,
                            "BNB":  0,
-                           "SUI":  0,
-                           "AVAX":  0,
-                           "PENGU":  0,
-                           "BOME":  0,
-                           "DOGS":  0,
-                           "NOT":  0,
-                           "PEOPLE":  0,
-                           "SOL":  0,
-                           "ADA":  0,
-                           "PNUT":  0,
-                           "AIXBT":  0,
+                           "SUI":  -1,
+                           "AVAX":  -1,
+                           "PENGU":  -1,
+                           "BOME":  -1,
+                           "DOGS":  -1,
+                           "NOT":  -1,
+                           "PEOPLE":  -1,
+                           "SOL":  -1,
+                           "ADA":  -1,
+                           "PNUT":  -1,
+                           "AIXBT":  -1,
                            "ETH":  0,
-                           "LINK":  0,
-                           "PUMP":  0,
-                           "TRUMP":  0,
-                           "BTC":  1
+                           "LINK":  -1,
+                           "PUMP":  -1,
+                           "TRUMP":  -1,
+                           "BTC":  -1
                        },
-    "aiSummary":  "DXY ostaje na 104.9 bez direktnog pritiska na kripto, ali Fed je podigao kamate na 4.00-4.25% s hawkish naznakama za 2027. Fear & Greed indeks je na 24 (Strah) unatoč oporavku BTC-a s ~$40.000 na ~$49.000 potaknutom short skvizom i ETF pritocima od $809M u tri dana. Volatilnost ostaje visoka - kvantna prijetnja je ublažena (Google: prijetnja nije do 2030+), ali tržište još procesuira Fed hawkishness i čeka CPI podatke.",
+    "aiSummary":  "DXY je dostigao 21-mjesečni maksimum na ~105.5 što vrši pritisak na rizičnu imovinu, dok je BTC pao ispod $50.000 nakon Fed povišice kamate na 4.00-4.25% s hawkish naznakama. Fear & Greed ostaje na 24 (Strah), dormantni rudar pomaknuo je 19.800 BTC (~$1B) što pojačava rizik prodajnog pritiska - očekuje se nastavak volatilnosti uz moguće testiranje $44.000-$45.000 razine podrške.",
     "warActive":  false,
-    "btcDom":  54.2,
-    "stableDom":  7.5,
-    "oil":  89.0
+    "btcDom":  52.52,
+    "stableDom":  8.5,
+    "oil":  87.0
 }
