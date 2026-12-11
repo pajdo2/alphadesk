@@ -1,19 +1,19 @@
 {
-    "dxy":  105.5,
-    "changeSummary":  "BTC pao s ~$49k na ~$47k nakon Fed povišice, DXY porastao na 105.5 (s 104.9), Fear & Greed ostao na 24, a dormantni rudar pomaknuo 19.800 BTC što pojačava rizik daljnjeg prodajnog pritiska.",
-    "lastUpdated":  "2026-12-11T12:00:00Z",
+    "dxy":  105.6,
+    "changeSummary":  "BTC pao s ~$48.000 na ~$47.000 s promjenom režima iz VOLATILE u BEAR, uz novu Ledger Taproot sigurnosnu prijetnju i S&P 500 padom ~3.2% tjednom, dok DXY i Fear & Greed ostaju nepromijenjeni na sličnim razinama.",
+    "lastUpdated":  "2026-12-11T14:00:00Z",
     "warnings":  {
                      "ACT":  [
 
                              ],
                      "MEME":  [
-                                 "Meme tokeni osjetljivi na opći prodajni pritisak"
+
                               ],
                      "ANIME":  [
 
                                ],
                      "XRP":  [
-
+                                 "XRP prekinuo 5-dnevni pozitivni niz"
                              ],
                      "BNB":  [
 
@@ -40,7 +40,7 @@
 
                                 ],
                      "SOL":  [
-                                 "Globalna kripto tržišna kap pala na $1.79T"
+
                              ],
                      "ADA":  [
 
@@ -49,10 +49,10 @@
 
                               ],
                      "AIXBT":  [
-                                   "NVDA -5.5%, SK Hynix -7% - AI tech sektor pada"
+
                                ],
                      "ETH":  [
-                                 "MSTR -8.2%, COIN -6.3% - tech prodaja pritišće ETH"
+
                              ],
                      "LINK":  [
 
@@ -61,13 +61,14 @@
 
                               ],
                      "TRUMP":  [
-                                   "Meme tokeni osjetljivi na opći prodajni pritisak"
+
                                ],
                      "BTC":  [
-                                 "Dormantni rudar pomaknuo 19.800 BTC - rizik prodaje"
+                                 "Ledger upozorenje: Taproot novčanici u riziku od drenaže",
+                                 "BTC ispod $50k uz Extreme Fear - bear territory"
                              ]
                  },
-    "sp500Ret5d":  -3.5,
+    "sp500Ret5d":  -3.2,
     "fearGreed":  24,
     "macroPenalty":  0,
     "catalysts":  {
@@ -81,10 +82,10 @@
 
                                 ],
                       "XRP":  [
-                                  "Pet uzastopnih dana rasta prije korekcije"
+
                               ],
                       "BNB":  [
-                                  "Staking regulativa pozitivna za Binance ekosustav"
+
                               ],
                       "SUI":  [
 
@@ -108,7 +109,7 @@
 
                                  ],
                       "SOL":  [
-
+                                  "Coinbase staking presuda - SOL staking legalan u SAD"
                               ],
                       "ADA":  [
 
@@ -120,7 +121,7 @@
 
                                 ],
                       "ETH":  [
-                                  "Coinbase staking nisu vrijednosni papiri - pozitivno"
+                                  "Coinbase staking presuda pozitivna za ETH ekosustav"
                               ],
                       "LINK":  [
 
@@ -135,33 +136,33 @@
 
                               ]
                   },
-    "regime":  "VOLATILE",
+    "regime":  "BEAR",
     "sentimentScore":  {
-                           "ACT":  -1,
-                           "MEME":  -1,
-                           "ANIME":  -1,
+                           "ACT":  0,
+                           "MEME":  0,
+                           "ANIME":  0,
                            "XRP":  0,
                            "BNB":  0,
-                           "SUI":  -1,
-                           "AVAX":  -1,
-                           "PENGU":  -1,
-                           "BOME":  -1,
-                           "DOGS":  -1,
-                           "NOT":  -1,
-                           "PEOPLE":  -1,
-                           "SOL":  -1,
-                           "ADA":  -1,
-                           "PNUT":  -1,
-                           "AIXBT":  -1,
+                           "SUI":  0,
+                           "AVAX":  0,
+                           "PENGU":  0,
+                           "BOME":  0,
+                           "DOGS":  0,
+                           "NOT":  0,
+                           "PEOPLE":  0,
+                           "SOL":  1,
+                           "ADA":  0,
+                           "PNUT":  0,
+                           "AIXBT":  0,
                            "ETH":  0,
-                           "LINK":  -1,
-                           "PUMP":  -1,
-                           "TRUMP":  -1,
+                           "LINK":  0,
+                           "PUMP":  0,
+                           "TRUMP":  0,
                            "BTC":  -1
                        },
-    "aiSummary":  "DXY je dostigao 21-mjesečni maksimum na ~105.5 što vrši pritisak na rizičnu imovinu, dok je BTC pao ispod $50.000 nakon Fed povišice kamate na 4.00-4.25% s hawkish naznakama. Fear & Greed ostaje na 24 (Strah), dormantni rudar pomaknuo je 19.800 BTC (~$1B) što pojačava rizik prodajnog pritiska - očekuje se nastavak volatilnosti uz moguće testiranje $44.000-$45.000 razine podrške.",
+    "aiSummary":  "DXY ostaje visok na ~105.6 uz hawkish Fed koji je povisio kamate na 4.00-4.25%, nastavljajući pritisak na rizičnu imovinu dok BTC pada ispod $50.000 i trguje oko $47.000 s Fear & Greed indeksom na 24 (Strah). Novo Ledger sigurnosno upozorenje vezano uz Taproot novčanike pojačava nesigurnost, dok Coinbase staking presuda (staking nije vrijednosni papir) jedini je pozitivni signal za SOL i ETH ekosustav. Očekuje se nastavak bear trenda uz mogući retest $44.000-$46.000 razine podrške.",
     "warActive":  false,
     "btcDom":  52.52,
-    "stableDom":  8.5,
-    "oil":  87.0
+    "stableDom":  6.8,
+    "oil":  85.0
 }
