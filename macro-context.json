@@ -1,7 +1,7 @@
 {
-    "dxy":  105.49,
-    "changeSummary":  "Fear & Greed oporavio s 20 na 38, BTC ostaje u bočnom kanalu oko 47.500 USD, DXY blago porastao na 105.49, a režim se mijenja iz BEAR u CRAB.",
-    "lastUpdated":  "2026-12-14T12:00:00Z",
+    "dxy":  105.73,
+    "changeSummary":  "DXY porastao na 105.73 uz hawkish Fed signale, S&P 500 pao -2.79% tjedan pojačavajući risk-off, BTC prekinuo 9-tjedno padanje uz povratak ETF neto pritoka od +570M USD, dok Fear & Greed ostaje u zoni straha na 38.",
+    "lastUpdated":  "2026-12-14T14:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -13,10 +13,10 @@
 
                                ],
                      "XRP":  [
-
+                                 "ETF odljevi nastavljaju, odbijanje od $0.785"
                              ],
                      "BNB":  [
-                             "BNB -2.34% u 24h, pad tržišnog raspoloženja"
+
                              ],
                      "SUI":  [
 
@@ -52,7 +52,7 @@
 
                                ],
                      "ETH":  [
-
+                                 "Ispod $1,500 otpora, slabiji momentum"
                              ],
                      "LINK":  [
 
@@ -64,10 +64,10 @@
 
                                ],
                      "BTC":  [
-                             "OI pao 62% od vrha, long likvidacije $40M u 24h"
+                                 "SEC tužba za mining tvrtku Bit Origin"
                              ]
                  },
-    "sp500Ret5d":  -3.2,
+    "sp500Ret5d":  -2.79,
     "fearGreed":  38,
     "macroPenalty":  0,
     "catalysts":  {
@@ -81,7 +81,7 @@
 
                                 ],
                       "XRP":  [
-                              "Južna Koreja odobrila kripto OTC posrednika"
+                                  "Blagi bounce, šira kripto stabilizacija"
                               ],
                       "BNB":  [
 
@@ -117,10 +117,10 @@
 
                                ],
                       "AIXBT":  [
-                                "AI sigurnosna kriza podiže interes za AI kripto projekte"
+
                                 ],
                       "ETH":  [
-                              "Lubin: AI kriza = katalizator za ETH infrastrukturu"
+
                               ],
                       "LINK":  [
 
@@ -132,7 +132,7 @@
 
                                 ],
                       "BTC":  [
-                              "ETF pritoci $571M tjedno, whale kupnja vraća povjerenje"
+                                  "ETF pritoci +570M neto tjedan, kraj 9-tjed. pada"
                               ]
                   },
     "regime":  "CRAB",
@@ -141,7 +141,7 @@
                            "MEME":  0,
                            "ANIME":  0,
                            "XRP":  0,
-                           "BNB":  -1,
+                           "BNB":  0,
                            "SUI":  0,
                            "AVAX":  0,
                            "PENGU":  0,
@@ -152,16 +152,16 @@
                            "SOL":  0,
                            "ADA":  0,
                            "PNUT":  0,
-                           "AIXBT":  1,
-                           "ETH":  1,
+                           "AIXBT":  0,
+                           "ETH":  -1,
                            "LINK":  0,
                            "PUMP":  0,
                            "TRUMP":  0,
                            "BTC":  1
                        },
-    "aiSummary":  "DXY je blago porastao na 105.49 uz tjedni rast od 0.57%, ostajući u zoni umjerene snage dolara, dok je Fear & Greed indeks oporavio s ekstremnog straha (20) na razinu straha (38), signalizirajući blagu stabilizaciju tržišnog raspoloženja. Bitcoin trguje u bočnom kanalu između 47.000-48.000 USD uz smanjeni open interest (pao 62% od vrha) i tržišnu kapitalizaciju od 1.73 bilijuna USD. Očekuje se nastavak CRAB trenda uz moguće testiranje podrške na 46.000-47.000 USD ako se risk-off sentiment nastavi, dok ETF pritoci i AI narativ pružaju kratkoročnu potporu.",
+    "aiSummary":  "DXY se drži blizu 105.73, blago porastao od 105.49 uz hawkish Fed signale i RSI od 76 u overbought zoni, dok S&P 500 bilježi tjedni pad od -2.79% koji pojačava risk-off pritisak na kripto. Fear & Greed indeks ostaje u zoni straha na razini 38, bez značajnog poboljšanja raspoloženja unatoč prvom tjednom rastu BTC-a nakon 9 uzastopnih tjednih padova. Bitcoin trguje u bočnom kanalu 47.000-48.000 USD uz povratak ETF neto pritoka (+570M USD tjedan), ali nastavak pada dionica i jaki dolar predstavljaju rizik za daljnji oporavak.",
     "warActive":  false,
     "btcDom":  52.5,
-    "stableDom":  9.0,
+    "stableDom":  7.5,
     "oil":  84.0
 }
