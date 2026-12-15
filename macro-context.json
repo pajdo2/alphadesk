@@ -1,7 +1,7 @@
 {
-    "dxy":  105.60,
-    "changeSummary":  "Fear & Greed pao s 38 na 36, BTC dominacija porasla na 55.5%, S&P 500 bilježi tjedni pad od -3.16%, DXY stabiliziran na 105.60.",
-    "lastUpdated":  "2026-12-14T17:00:00Z",
+    "dxy":  106.00,
+    "changeSummary":  "Bitcoin nastavlja pad prema $44.300 uz DXY porastao na 21-mj. maksimum od 106.00, Fear & Greed srušen s 36 na ekstremni strah (6), a BTC dominance blago pala s 55.5% na 54.8%.",
+    "lastUpdated":  "2026-12-15T07:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -13,7 +13,7 @@
 
                                ],
                      "XRP":  [
-                                 "Fondovi prodali 32M USD XRP, nastavak odljeva"
+                                 "$93M izlaz s Binanceu u 30 dana, pad nastavak"
                              ],
                      "BNB":  [
 
@@ -40,7 +40,7 @@
 
                                 ],
                      "SOL":  [
-                                 "Odljevi iz fondova, otpor na 60 USD"
+
                              ],
                      "ADA":  [
 
@@ -52,7 +52,7 @@
 
                                ],
                      "ETH":  [
-                                 "ETF odljevi, odbijanje ispod 1500 USD"
+                                 "Pad 4.9%, rizik od gubitka razine $1.300"
                              ],
                      "LINK":  [
 
@@ -61,14 +61,14 @@
 
                               ],
                      "TRUMP":  [
-                                   "Token -99% od ATH, nastavak pada, nema oporavka"
+
                                ],
                      "BTC":  [
-                                 "Pad ispod 47K, rizik retesta razine 46.700 USD"
+                                 "Pad prema $44.300, likvidacije $646M, jak dolar"
                              ]
                  },
     "sp500Ret5d":  -3.16,
-    "fearGreed":  36,
+    "fearGreed":  6,
     "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
@@ -84,7 +84,7 @@
 
                               ],
                       "BNB":  [
-                                  "BNB Chain Devnet-3 layer-1 lansiran 14.12."
+
                               ],
                       "SUI":  [
 
@@ -108,7 +108,7 @@
 
                                  ],
                       "SOL":  [
-                                  "EFG Bank trguje na Solana lancu"
+                                  "Post-kvantni upgrade: 18.000 TPS na klasteru"
                               ],
                       "ADA":  [
 
@@ -120,7 +120,7 @@
 
                                 ],
                       "ETH":  [
-                                  "Glamsterdam upgrade planiran ovaj tjedan"
+                                  "Vitalik predlaže 160-bit sigurnosni cilj"
                               ],
                       "LINK":  [
 
@@ -132,16 +132,16 @@
 
                                 ],
                       "BTC":  [
-                                  "Strategy kupuje 500 BTC, ETF neto pritoci u tjednu"
+
                               ]
                   },
-    "regime":  "CRAB",
+    "regime":  "BEAR",
     "sentimentScore":  {
                            "ACT":  0,
                            "MEME":  0,
                            "ANIME":  0,
                            "XRP":  -1,
-                           "BNB":  1,
+                           "BNB":  0,
                            "SUI":  0,
                            "AVAX":  0,
                            "PENGU":  0,
@@ -149,19 +149,19 @@
                            "DOGS":  0,
                            "NOT":  0,
                            "PEOPLE":  0,
-                           "SOL":  -1,
+                           "SOL":  1,
                            "ADA":  0,
                            "PNUT":  0,
                            "AIXBT":  0,
-                           "ETH":  -1,
+                           "ETH":  1,
                            "LINK":  0,
                            "PUMP":  0,
-                           "TRUMP":  -2,
-                           "BTC":  0
+                           "TRUMP":  0,
+                           "BTC":  -1
                        },
-    "aiSummary":  "DXY se drži blizu 105.60, ostajući u overbought zoni (RSI 76) uz hawkish Fed signale i očekivanja daljnjih povišenja kamata. Fear & Greed indeks pao je na 36 (Strah), dok Bitcoin trguje oko 46.900 USD u bočnom kanalu bez jasnog impulsa za proboj. Tjedni pad S&P 500 od -3.16% pojačava risk-off pritisak, a altcoini poput ETH i XRP bilježe odljeve iz fondova uz otpor na ključnim razinama.",
+    "aiSummary":  "DXY je dostigao 21-mjesečni maksimum od 106.00 potaknut hawkish Fed odlukom o povišenju kamata na 4.00-4.25% uz signale daljnjeg stezanja u 2027. Fear & Greed indeks srušio se na ekstremni strah (6), a Bitcoin pada prema 44.300 USD uz masovne likvidacije od 646 milijuna dolara i odljev kapitala iz altcoina. Bearish pritisak se nastavlja — potencijalna podrška tek oko 42.000-43.000 USD, oporavak nije izgledan bez zaokreta Fed politike.",
     "warActive":  false,
-    "btcDom":  55.5,
-    "stableDom":  16.7,
-    "oil":  85.4
+    "btcDom":  54.8,
+    "stableDom":  17.0,
+    "oil":  84.4
 }
