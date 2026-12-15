@@ -1,7 +1,7 @@
 {
-    "dxy":  106.00,
-    "changeSummary":  "Bitcoin nastavlja pad prema $44.300 uz DXY porastao na 21-mj. maksimum od 106.00, Fear & Greed srušen s 36 na ekstremni strah (6), a BTC dominance blago pala s 55.5% na 54.8%.",
-    "lastUpdated":  "2026-12-15T07:00:00Z",
+    "dxy":  106.01,
+    "changeSummary":  "DXY je neznatno porastao s 105.96 na 106.01 ulazeći u kaznenu zonu 106-108 što diže macroPenalty s -1 na 0, dok BTC stagnira oko 44.350 USD s nepromijenjenim ekstremnim strahom (FG=5) i BEAR režimom.",
+    "lastUpdated":  "2026-12-15T12:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -13,7 +13,7 @@
 
                                ],
                      "XRP":  [
-                                 "$93M izlaz s Binanceu u 30 dana, pad nastavak"
+                                 "24-state tužba vs CFTC, regulatorni rizik"
                              ],
                      "BNB":  [
 
@@ -52,7 +52,8 @@
 
                                ],
                      "ETH":  [
-                                 "Pad 4.9%, rizik od gubitka razine $1.300"
+                                 "BN254 ZK krivulja: sigurnosna ranjivost aktivna",
+                                 "ETH ispod 1.400 USD, visoka poluga"
                              ],
                      "LINK":  [
 
@@ -64,11 +65,11 @@
 
                                ],
                      "BTC":  [
-                                 "Pad prema $44.300, likvidacije $646M, jak dolar"
+                                 "Likvidacije 728M USD, BTC pada ispod 45K"
                              ]
                  },
-    "sp500Ret5d":  -3.16,
-    "fearGreed":  6,
+    "sp500Ret5d":  -3.2,
+    "fearGreed":  5,
     "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
@@ -108,7 +109,7 @@
 
                                  ],
                       "SOL":  [
-                                  "Post-kvantni upgrade: 18.000 TPS na klasteru"
+                                  "Post-kvantni upgrade: prototip klastera 18.000 TPS"
                               ],
                       "ADA":  [
 
@@ -120,7 +121,7 @@
 
                                 ],
                       "ETH":  [
-                                  "Vitalik predlaže 160-bit sigurnosni cilj"
+
                               ],
                       "LINK":  [
 
@@ -153,15 +154,15 @@
                            "ADA":  0,
                            "PNUT":  0,
                            "AIXBT":  0,
-                           "ETH":  1,
+                           "ETH":  -2,
                            "LINK":  0,
                            "PUMP":  0,
-                           "TRUMP":  0,
+                           "TRUMP":  -1,
                            "BTC":  -1
                        },
-    "aiSummary":  "DXY je dostigao 21-mjesečni maksimum od 106.00 potaknut hawkish Fed odlukom o povišenju kamata na 4.00-4.25% uz signale daljnjeg stezanja u 2027. Fear & Greed indeks srušio se na ekstremni strah (6), a Bitcoin pada prema 44.300 USD uz masovne likvidacije od 646 milijuna dolara i odljev kapitala iz altcoina. Bearish pritisak se nastavlja — potencijalna podrška tek oko 42.000-43.000 USD, oporavak nije izgledan bez zaokreta Fed politike.",
+    "aiSummary":  "DXY je porastao na 106.01 uz sedmi uzastopni tjedni dobitak dolara vođen hawkiškim Fedom i dva planirana povećanja kamatnih stopa u 2027. BTC se vratio ispod 45.000 USD uz likvidacije od 728M USD i ekstremni strah (FG=5), dok ETH klizi ispod 1.400 USD s aktivnom sigurnosnom ugrozicom BN254 ZK krivulje. Oporavak nije izgledan bez zaokreta Fed politike — SOL bilježi jedini pozitivan signal s napretkom post-kvantnog nadogradnje na 18.000 TPS.",
     "warActive":  false,
-    "btcDom":  54.8,
-    "stableDom":  17.0,
-    "oil":  84.4
+    "btcDom":  54.9,
+    "stableDom":  7.5,
+    "oil":  83.5
 }
