@@ -1,7 +1,7 @@
 {
-    "dxy":  106.01,
-    "changeSummary":  "DXY je neznatno porastao s 105.96 na 106.01 ulazeći u kaznenu zonu 106-108 što diže macroPenalty s -1 na 0, dok BTC stagnira oko 44.350 USD s nepromijenjenim ekstremnim strahom (FG=5) i BEAR režimom.",
-    "lastUpdated":  "2026-12-15T12:00:00Z",
+    "dxy":  106.0,
+    "changeSummary":  "Režim se promijenio iz BEAR u VOLATILE jer je Fear & Greed oporavio s 5 na 34 uz odskok BTC-a s 43.655 na 44.800 USD, dok DXY ostaje na 106.0 bez promjene makro pritiska.",
+    "lastUpdated":  "2026-12-16T12:00:00Z",
     "warnings":  {
                      "ACT":  [
 
@@ -13,7 +13,7 @@
 
                                ],
                      "XRP":  [
-                                 "24-state tužba vs CFTC, regulatorni rizik"
+                                 "XRP ispod 0.75 USD, slabi momentum"
                              ],
                      "BNB":  [
 
@@ -52,8 +52,7 @@
 
                                ],
                      "ETH":  [
-                                 "BN254 ZK krivulja: sigurnosna ranjivost aktivna",
-                                 "ETH ispod 1.400 USD, visoka poluga"
+                                 "BN254 ZK sigurnosna ugroza i dalje aktivna"
                              ],
                      "LINK":  [
 
@@ -65,12 +64,13 @@
 
                                ],
                      "BTC":  [
-                                 "Likvidacije 728M USD, BTC pada ispod 45K"
+                                 "Whale prebacio 6.245 BTC na Binance",
+                                 "Schiff upozorava na pad na 25.000 USD"
                              ]
                  },
-    "sp500Ret5d":  -3.2,
-    "fearGreed":  5,
-    "macroPenalty":  0,
+    "sp500Ret5d":  -1.8,
+    "fearGreed":  34,
+    "macroPenalty":  1,
     "catalysts":  {
                       "ACT":  [
 
@@ -109,7 +109,7 @@
 
                                  ],
                       "SOL":  [
-                                  "Post-kvantni upgrade: prototip klastera 18.000 TPS"
+                                  "Post-kvantna nadogradnja, 18.000 TPS"
                               ],
                       "ADA":  [
 
@@ -121,7 +121,7 @@
 
                                 ],
                       "ETH":  [
-
+                                  "Povratak ETH na 1.400 USD"
                               ],
                       "LINK":  [
 
@@ -133,10 +133,10 @@
 
                                 ],
                       "BTC":  [
-
+                                  "Tjedni TD Sequential buy signal na BTC grafikonu"
                               ]
                   },
-    "regime":  "BEAR",
+    "regime":  "VOLATILE",
     "sentimentScore":  {
                            "ACT":  0,
                            "MEME":  0,
@@ -154,15 +154,15 @@
                            "ADA":  0,
                            "PNUT":  0,
                            "AIXBT":  0,
-                           "ETH":  -2,
+                           "ETH":  0,
                            "LINK":  0,
                            "PUMP":  0,
-                           "TRUMP":  -1,
-                           "BTC":  -1
+                           "TRUMP":  0,
+                           "BTC":  0
                        },
-    "aiSummary":  "DXY je porastao na 106.01 uz sedmi uzastopni tjedni dobitak dolara vođen hawkiškim Fedom i dva planirana povećanja kamatnih stopa u 2027. BTC se vratio ispod 45.000 USD uz likvidacije od 728M USD i ekstremni strah (FG=5), dok ETH klizi ispod 1.400 USD s aktivnom sigurnosnom ugrozicom BN254 ZK krivulje. Oporavak nije izgledan bez zaokreta Fed politike — SOL bilježi jedini pozitivan signal s napretkom post-kvantnog nadogradnje na 18.000 TPS.",
+    "aiSummary":  "DXY ostaje na 106.0 uz hawkiški Fed i dva planirana povećanja kamatnih stopa u 2027., dok je Fear & Greed indeks oporavio s ekstremnog straha (5) na strah (34) što signalizira blago poboljšanje sentimenta. BTC se stabilizirao oko 44.800 USD uz tjedni TD Sequential buy signal, no rizik pada na 40.000 USD ostaje bez zaokreta Fed politike — SOL bilježi jedini pozitivan signal uz post-kvantnu nadogradnju na 18.000 TPS.",
     "warActive":  false,
-    "btcDom":  54.9,
-    "stableDom":  7.5,
+    "btcDom":  53.4,
+    "stableDom":  10.6,
     "oil":  83.5
 }
