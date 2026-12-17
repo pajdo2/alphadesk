@@ -26,8 +26,8 @@
       "ruleBreaks": [
         "jurenje"
       ],
-      "peakPrice": 0.2121,
-      "peakPct": 0,
+      "peakPrice": 0.2132,
+      "peakPct": 0.52,
       "maePrice": 0.2115,
       "maePct": -0.28
     },
@@ -10739,5 +10739,5 @@
       "fwdPct": null
     }
   ],
-  "updatedAt": "2026-12-17T16:36:33.536Z"
+  "updatedAt": "2026-12-17T16:37:09.966Z"
 }
