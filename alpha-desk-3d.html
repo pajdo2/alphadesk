@@ -483,7 +483,7 @@ html.theme-lift [stroke="#2979ff"]{stroke:#6fa8ff}
    VER se automatski ažurira pre-commit hookom (zamjenjuje svaku pojavu trenutne verzije).
    Za pregled bilo koje teme: dodaj ?theme=0..7 na adresu. */
 (function(){
-  var VER="v5.455";
+  var VER="v5.456";
   var T=[
     {n:"Crna",          d:1,bg:"#000000",s:["#0e0e0e","#161616","#1f1f1f","#282828"],a:[.72,.45,.24]},
     {n:"Bijela",        d:0,bg:"#ffffff",s:["#f3f3f3","#ebebeb","#e2e2e2","#d8d8d8"],a:[.76,.58,.40]},
@@ -529,7 +529,7 @@ html.theme-lift [stroke="#2979ff"]{stroke:#6fa8ff}
 <div class="app">
   <div class="hd">
     <div class="hd-logo">
-      <div class="hd-title">Alpha Desk <span>· 3D</span> <span style="font-size:11px;font-weight:500;color:var(--t3);letter-spacing:.5px;opacity:.7">v5.455</span></div>
+      <div class="hd-title">Alpha Desk <span>· 3D</span> <span style="font-size:11px;font-weight:500;color:var(--t3);letter-spacing:.5px;opacity:.7">v5.456</span></div>
       <div class="hd-status">
         <span class="hd-sub" id="hdsub">Učitavam…</span>
         <span class="hd-claude" id="claude-update" style="display:none;align-items:center;gap:5px">
@@ -547,6 +547,7 @@ html.theme-lift [stroke="#2979ff"]{stroke:#6fa8ff}
         <div class="live-dot" id="tgd"></div>
         <span class="live-txt" id="tgt" style="color:#2979ff">TG</span>
       </div>
+      <button class="hd-gear" onclick="openGuide()" title="Vodič — ključna objašnjenja">📖</button>
       <button class="hd-gear" onclick="openSearch()" title="Pretraži token">🔍</button>
       <button class="hd-gear" onclick="openSettings()">⚙️</button>
     </div>
@@ -854,7 +855,7 @@ function getMemeSYMS(){
 
 // Engine verzija — tag na svaku predikciju za mjerenje win-rate po verziji.
 // Pre-commit hook (sed s/v5.x/.../g) automatski drži ovo u sinku s headerom.
-var APP_VER="v5.455";
+var APP_VER="v5.456";
 
 // Settings
 var settings={minConf:45,targetPct:6,maxRisk:2,minRR:1.2,accountSize:1000,maxRiskPerTrade:1,winThreshold:5,btcDomBlock:57};
@@ -5798,7 +5799,7 @@ function hcRules(sorted){
   var h='<div style="background:var(--s1);border:.5px solid var(--sep);border-radius:14px;padding:14px;margin-bottom:12px">';
   h+='<div style="font-size:10px;color:var(--t3);font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px">📏 Po pravilima vs izvan pravila</div>';
   h+='<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">'+_grpCell("Po pravilima",_grpStats(inR))+_grpCell("Izvan pravila",_grpStats(outR))+'</div>';
-  h+='<div style="font-size:10px;color:var(--t4);margin-top:9px;line-height:1.5">Pravila: ne kupuj alt kad BTC dominira (> limit) i ne juri cijenu (ulaz samo na povlačenju). Računaju se tek tradovi zabilježeni od v5.455 (nemaju ih stariji); meme su izuzeti. Dok je svaka skupina ispod ~15 tradova, razliku ne tumači kao dokaz.</div>';
+  h+='<div style="font-size:10px;color:var(--t4);margin-top:9px;line-height:1.5">Pravila: ne kupuj alt kad BTC dominira (> limit) i ne juri cijenu (ulaz samo na povlačenju). Računaju se tek tradovi zabilježeni od v5.456 (nemaju ih stariji); meme su izuzeti. Dok je svaka skupina ispod ~15 tradova, razliku ne tumači kao dokaz.</div>';
   if(!c.length)h+='<div style="font-size:11px;color:var(--warn);margin-top:6px">Još nema zatvorenih tradova s ovom oznakom.</div>';
   h+='</div>';
   return h;
@@ -7028,6 +7029,7 @@ function rTracker(){
     h+='</div>';
 
     // ── 2. MINI GRAFIKON USPJEŠNOSTI ──────────────────────────────
+    h+='<button onclick="openGuide(\'rezultati\')" style="width:100%;margin-bottom:10px;padding:10px 14px;background:var(--s1);border:.5px solid var(--sep);border-radius:12px;color:var(--t2);font:inherit;font-size:13px;font-weight:700;text-align:left;cursor:pointer">📖 Kako čitati ove brojke <span style="float:right;color:var(--t4)">›</span></button>';
     h+=hcNewVersion();
     h+=renderMiniSuccessChart(sortedClosed);
     h+=hcBacktest();
@@ -8724,6 +8726,142 @@ function renderDebugLogs(){
 function closeModal(){document.getElementById("modal").classList.remove("open");}
 
 // ── WELCOME MODAL — pokazuje se jednom za nove user-e ────────────
+// ── VODIČ — ključna objašnjenja (prosinac 2026) ──────────────────
+// Prozor preko cijelog ekrana (ne 4. tab: navigacija je namjerno 3 taba). Otvara se iz
+// zaglavlja (📖) i iz Rezultata. <details> odjeljci rade bez stanja pa ih render() ne dira
+// (prozor je izvan #sc). Vrijednosti iz postavki se čitaju pri otvaranju, da su uvijek točne.
+// Kad se mijenja logika engine-a ili analitike, AŽURIRAJ i ovaj tekst.
+function openGuide(section){
+  closeGuide();
+  var wt=winThreshold(), dom=btcDomLimit(), risk=(settings&&settings.maxRiskPerTrade)||1;
+  var cost=TRADE_COST_PCT, theme=window.APP_THEME?APP_THEME.name:"—";
+  function sec(id,icon,title,body,open){
+    return '<details data-sec="'+id+'"'+(open?' open':'')+' style="background:var(--s1);border:.5px solid var(--sep);border-radius:14px;margin-bottom:10px;overflow:hidden;scroll-margin-top:76px">'
+      +'<summary style="cursor:pointer;padding:13px 15px;font-size:15px;font-weight:800;color:var(--t1);list-style:none;display:flex;align-items:center;gap:9px"><span style="font-size:18px">'+icon+'</span><span style="flex:1">'+title+'</span><span style="color:var(--t4);font-size:12px">▾</span></summary>'
+      +'<div style="padding:2px 15px 14px;font-size:13.5px;line-height:1.65;color:var(--t2)">'+body+'</div></details>';
+  }
+  function p(t){return '<p style="margin:0 0 9px">'+t+'</p>';}
+  function li(arr){return '<ul style="margin:0 0 9px;padding-left:18px">'+arr.map(function(x){return '<li style="margin-bottom:5px">'+x+'</li>';}).join('')+'</ul>';}
+  function b(t){return '<strong style="color:var(--t1)">'+t+'</strong>';}
+  function box(t,col){return '<div style="background:var(--s2);border-left:3px solid '+(col||"var(--info)")+';border-radius:8px;padding:9px 11px;margin:6px 0 10px;font-size:13px">'+t+'</div>';}
+
+  var h='';
+  h+=sec("ukratko","💡","Ukratko — najvažnije",
+    li([
+      b("Pogodak")+" = trade zatvoren s barem "+b("+"+wt+"%")+". Sve ispod, i mali plus, broji se kao promašaj.",
+      "Sve brojke u novcu su "+b("neto")+": od svakog trada oduzeto je "+cost+"% za proviziju i proklizavanje.",
+      b("Win rate nije mjera uspjeha.")+" Gledaj "+b("expectancy")+" (prosječni rezultat po tradu) i "+b("medijan")+". Profit je dosad dolazio od rijetkih velikih skokova (meme), a većina tradova je oko nule ili u minusu.",
+      "Kad engine ne daje signale, to je najčešće "+b("ispravno")+": u lošem tržištu najbolji trade je nikakav.",
+      "Nakon svakog ulaza "+b("odmah postavi stop-loss nalog na burzi")+". Aplikacija stop samo prati, ne izvršava ga.",
+      "Engine se ne mijenja dok nova verzija ne skupi "+b("30 zatvorenih tradova")+". Prije toga brojke su šum."
+    ]),section==null||section==="ukratko");
+
+  h+=sec("signal","🎯","Kako čitati signal",
+    li([
+      b("✅ Ulaz")+": prošao sve provjere. "+b("🟡 Oprez")+": dobar, ali nedostaje potvrda. "+b("🔵 Spekulativno")+": slab, samo mala pozicija.",
+      b("Pouzdanost (krug s brojem)")+": ocjena 0–100. Povijest kaže da 60–69 radi bolje od 70+, pa veći broj nije uvijek bolji.",
+      b("Potencijal 3–5 dana")+": realan doseg prema volatilnosti tokena, nije obećanje.",
+      b("Ulaz / Stop / Cilj")+": cijena signala, razina na kojoj prodaješ s gubitkom, i cilj za 3 dana.",
+      b("Limit ulaz")+": preporuka da kupiš 1,5–2% ispod cijene signala. Engine i sam prati tradove tako: trade se otvara tek kad cijena padne do limita, a ako ne padne u 24 h, poništava se.",
+      b("Prati")+": bilježi trade u povijest. Isti token ne može se zabilježiti dvaput (zaštita od duplog klika).",
+      b("Detalji")+": veličina pozicije, Kelly, kalibracija i razlozi signala."
+    ]),section==="signal");
+
+  h+=sec("pravila","📏","Pravila ulaza engine-a",
+    p("Engine automatski prati samo ulaze koji prolaze sva pravila:")
+    +li([
+      b("BTC dominacija ispod "+dom+"%")+": kad BTC dominira, novac bježi iz altova, pa nema kupnje altova (BTC i meme su izuzeti).",
+      b("Samo na povlačenju")+": RSI ispod 45, bullish divergencija ili cijena ispod donje Bollingerove trake. Ne juri cijenu.",
+      b("Ne juri snagu")+": poravnanje svih timeframeova, uzlazni trend i skok volumena ne dižu ocjenu; pregrijano (RSI iznad 65, cijena 6% iznad EMA50) je kazna.",
+      b("Više potvrde izvan straha")+": 3 od 6 kategorija signala, a u ekstremnom strahu dovoljno je 2.",
+      b("Watch signali")+" se više ne prate automatski (povijesno 7% pogodaka)."
+    ])
+    +box("Iskreno: backtest na 2,7 godine povijesti pokazuje da ova pravila (kao ni drugi indikatori) "+b("ne daju mjerljivu prednost")+" u tržištu koje pada. Pravila prvenstveno sprječavaju najgore ulaze, ne jamče dobitke.","var(--warn)")
+    +p("Ručni ulaz u alt koji krši pravila nije blokiran: dobiješ upozorenje, a trade se označi kao „izvan pravila\" da se vidi pomažu li pravila."),
+    section==="pravila");
+
+  h+=sec("uspjeh","📊","Kako se mjeri uspjeh",
+    li([
+      b("Pogodak ≥ "+wt+"%")+". Prag se mijenja u Postavkama i odmah preračuna cijelu povijest. Ista definicija vrijedi i za učenje engine-a.",
+      b("Neto")+": oduzeto "+cost+"% po tradu (provizija + proklizavanje).",
+      b("Expectancy")+": prosječni neto rezultat po tradu. Pozitivan = strategija zarađuje u prosjeku.",
+      b("Medijan")+": rezultat „tipičnog\" trada. Ako je expectancy pozitivan, a medijan negativan, dobit nose rijetki veliki pogoci.",
+      b("Izlaz")+": 50% pozicije prodaje se na prvom cilju, stop se diže na ulaznu cijenu, a ostatak vozi uz pomični stop dok trend ne pukne. Najdulje 5 dana."
+    ]),section==="uspjeh");
+
+  h+=sec("rezultati","📈","Rezultati — što znači koji panel",
+    li([
+      b("Scorecard")+": expectancy, pad računa i prednost nad BTC-om na prvi pogled.",
+      b("🆕 Nova verzija engine-a")+": samo tradovi od uvođenja novih pravila. Dok nema 30 zatvorenih, ne donosi zaključke.",
+      b("📉 Drawdown računa")+": najveći pad računa od vrha do dna, uz pretpostavku da gubitak do stopa iznosi "+risk+"% računa (Postavke → Risk po trade). Pokazuje koliko boli niz gubitaka.",
+      b("🆚 Trgovanje vs držanje BTC-a")+": tvoj prosjek po tradu prema BTC-u za isto vrijeme držanja. Trajanje se mjeri od prosinca 2026; dok nema 5 izmjerenih tradova, piše „procjena\".",
+      b("📍 MAE / MFE")+": koliko su tradovi išli u plus i u minus prije izlaza. Ako gubitnici nikad ne odu u plus, problem je ulaz; ako odu pa se vrate, problem je izlaz.",
+      b("📏 Po pravilima vs izvan")+": usporedba ručnih ulaza koji poštuju pravila i onih koji ih krše.",
+      b("📐 Sharpe / Sortino")+": povrat po jedinici rizika; iznad 1 je dobro.",
+      b("🧪 Backtest pravila")+": vidi sljedeći odjeljak."
+    ]),section==="rezultati");
+
+  h+=sec("backtest","🧪","Backtest — provjera pravila na povijesti",
+    p("U Rezultatima, odjeljak "+b("Backtest pravila")+". Za 40 tokena i ~1000 dana provjerava bi li kupnja dosegla cilj prije stopa, za 14 različitih uvjeta.")
+    +li([
+      "Odaberi cilj, stop i broj dana, pa pritisni "+b("Pokreni")+" (prvi put ~10 s).",
+      b("Starije i novije razdoblje")+" računaju se odvojeno. Uvjet ima prednost samo ako je u plusu u oba; inače je vjerojatno slučajnost.",
+      b("Nasumičan ulaz")+" je mjerilo: pravilo vrijedi samo ako je bolje od njega.",
+      "Ograničenja: samo dnevne cijene, nema povijesti BTC dominacije ni sentimenta, a testirani tokeni su oni koji su preživjeli (rezultati su zato malo bolji od stvarnosti)."
+    ])
+    +box("Pokreni ga ponovno kad se tržište promijeni. Kad neki uvjet dobije zelenu oznaku „ima prednost\", to je trenutak da ga ozbiljno razmotriš."),
+    section==="backtest");
+
+  h+=sec("nalaz","🔎","Što su podaci pokazali (prosinac 2026)",
+    li([
+      "Od listopada 2024. BTC je pao ~25%, a prosječni alt ~70%; samo 3 od 39 altova je u plusu.",
+      "Backtest: nasumičan ulaz gubi ~1% po tradu, a "+b("nijedan od 220 testiranih uvjeta")+" nije pozitivan u oba razdoblja.",
+      "Od 222 tvoja trada, samo ~14% je pogodak ≥ 5%. Ukupni plus nosi par meme skokova (FLOKI, M).",
+      "Gubitnici gotovo nikad ne odu u plus nakon ulaza: problem je kad se kupuje, ne kad se prodaje.",
+      "Ručni ulazi u altove protiv pravila engine-a donijeli su najveći dio gubitaka u zadnjim mjesecima."
+    ])
+    +box("Ovo je snimka stanja iz prosinca 2026. Za aktualno stanje pokreni Backtest i pogledaj panel Nova verzija.","var(--t4)"),
+    section==="nalaz");
+
+  h+=sec("provjere","🛡️","Automatske provjere i zaštite",
+    li([
+      b("Samoprovjera")+": pri svakom otvaranju aplikacija tiho pokrene "+(window.SELFTEST?(window.SELFTEST.pass+window.SELFTEST.fail):"~70")+" testova koji provjeravaju izračune. Ako nešto padne, u zaglavlju se pojavi "+b("crvena oznaka")+"; tada ne vjeruj brojkama dok se to ne riješi. Zadnji rezultat: "+(window.SELFTEST?(window.SELFTEST.fail?b(window.SELFTEST.fail+" palo"):"sve prošlo ✓"):"još se pokreće"),
+      b("Bot 24/7")+": na GitHubu svakih ~5 min zatvara tradove po stopu, cilju ili isteku, i kad je aplikacija zatvorena. GitHub zna kasniti pa stop nije zajamčen — zato nalog na burzi.",
+      b("Duplikati")+": isti trade ne može se zabilježiti dvaput, a stari duplikati se čiste automatski.",
+      b("Sinkronizacija")+": povijest se sprema na GitHub i usklađuje između uređaja."
+    ]),section==="provjere");
+
+  h+=sec("postavke","⚙️","Postavke koje vrijedi znati",
+    li([
+      b("Prag pogotka")+" (sad "+wt+"%): od koliko % se trade broji kao pogodak.",
+      b("BTC dom. limit")+" (sad "+dom+"%): iznad toga nema kupnje altova. 100 = isključeno.",
+      b("Risk po trade")+" (sad "+risk+"%): koliko računa smiješ izgubiti po tradu ako udari stop. Određuje veličinu pozicije i izračun pada računa.",
+      b("Tema")+" (sad "+theme+"): boja se mijenja sa svakom novom verzijom aplikacije."
+    ]),section==="postavke");
+
+  h+=sec("pravila-zlatna","🏅","Zlatna pravila",
+    li([
+      "Ne kupuj alt ručno kad engine kaže da ne treba.",
+      "Stop-loss nalog na burzi odmah, uvijek.",
+      "Meme trgovanje je lutrija: mali ulog, nikad novac koji ti treba.",
+      "Ne mijenjaj pravila nakon par loših tradova; čekaj 30 zatvorenih ili provjeri backtestom.",
+      "Kad je tržište u padu, sjediti u gotovini je pozicija."
+    ]),section==="pravila-zlatna");
+
+  var w=document.createElement("div");
+  w.id="guide-overlay";
+  w.style.cssText="position:fixed;inset:0;z-index:9000;background:var(--bg);overflow-y:auto;-webkit-overflow-scrolling:touch";
+  w.innerHTML='<div style="max-width:640px;margin:0 auto;padding:16px 14px calc(30px + env(safe-area-inset-bottom))">'
+    +'<div style="display:flex;align-items:center;gap:10px;margin-bottom:6px;position:sticky;top:0;background:var(--bg);padding:6px 0 10px;z-index:1">'
+    +'<div style="flex:1"><div style="font-size:20px;font-weight:900;color:var(--t1)">📖 Vodič</div><div style="font-size:12px;color:var(--t3)">Ključna objašnjenja · '+(typeof APP_VER!=="undefined"?APP_VER:"")+'</div></div>'
+    +'<button onclick="closeGuide()" aria-label="Zatvori vodič" style="background:var(--s2);border:.5px solid var(--sep);border-radius:12px;color:var(--t1);font:inherit;font-size:14px;font-weight:700;padding:9px 14px;cursor:pointer">✕ Zatvori</button></div>'
+    +h+'</div>';
+  document.body.appendChild(w);
+  if(section){var el=w.querySelector('[data-sec="'+section+'"]');if(el)setTimeout(function(){el.scrollIntoView({block:"start"});},30);}
+}
+function closeGuide(){var w=document.getElementById("guide-overlay");if(w)w.remove();}
+document.addEventListener("keydown",function(e){if(e.key==="Escape")closeGuide();});
+
 function showWelcomeModal(){
   if(lsGet("ad3d_welcomed")==="1")return;
   var w=document.createElement("div");
@@ -8753,7 +8891,7 @@ function showWelcomeModal(){
     +  '</div>'
     +'</div>'
     +'<div style="background:rgba(41,121,255,.05);border:.5px solid rgba(41,121,255,.2);border-radius:10px;padding:11px;margin-bottom:18px;font-size:11px;color:rgba(255,255,255,.7);line-height:1.5">'
-    +  '💡 <strong>Tip:</strong> Klikni <strong>Detalji</strong> na kartici da vidiš zašto je conf takav kakav je. Sve chips imaju tooltips na hover.'
+    +  '💡 <strong>Tip:</strong> Klikni <strong>Detalji</strong> na kartici da vidiš zašto je conf takav kakav je. Sva ključna objašnjenja su u <strong>📖 Vodiču</strong> (gumb gore desno).'
     +'</div>'
     +'<button onclick="dismissWelcome()" style="width:100%;padding:12px;background:linear-gradient(90deg,#00e676,#69f0ae);border:none;border-radius:11px;font-size:14px;font-weight:800;color:#0d1117;cursor:pointer;font-family:inherit;letter-spacing:.02em">Krećem ▸</button>'
     +'<div style="text-align:center;margin-top:10px"><a onclick="dismissWelcome()" style="font-size:11px;color:rgba(255,255,255,.35);cursor:pointer;text-decoration:underline">Preskoči</a></div>'
@@ -10896,7 +11034,7 @@ function disableNotifs(){
   showToast("Notifikacije isključene");render();
 }
 
-// emitEntryNotif uklonjen (v5.455) — korisnik želi SAMO 2 notif tipa (profit exit + bear reversal).
+// emitEntryNotif uklonjen (v5.456) — korisnik želi SAMO 2 notif tipa (profit exit + bear reversal).
 // Bila mrtva funkcija (nula poziva); uklonjena da se ne može slučajno ponovno spojiti.
 
 // ── EXIT NOTIFICATION — SAMO 2 TIPA (po korisnikovom zahtjevu) ──
