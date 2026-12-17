@@ -147,6 +147,7 @@ async function main() {
       p.closePct = finalPct;
       p.autoClose = true;
       p.closeReason = reason;
+      p.closedAt = Date.now(); // za mjerenje stvarnog trajanja trada (app: btcBench/holdDays)
       changed++;
       console.log(`  Zatvoren ${p.sym}: ${p.status} ${p.closePct}% (${reason})`);
     }
