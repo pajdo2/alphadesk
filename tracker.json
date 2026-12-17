@@ -28,8 +28,8 @@
       ],
       "peakPrice": 0.2121,
       "peakPct": 0,
-      "maePrice": 0.2121,
-      "maePct": 0
+      "maePrice": 0.2115,
+      "maePct": -0.28
     },
     {
       "id": "1796283238056",
@@ -7969,8 +7969,8 @@
     "_global": {
       "rsiOversold": 0.5,
       "rsiOverbought": 1,
-      "trendUp": 0.362,
-      "trendDown": 0.422,
+      "trendUp": 0.364,
+      "trendDown": 0.424,
       "bbBelow": 1,
       "divBullish": 0.3,
       "divBearish": 0.571,
@@ -7978,13 +7978,13 @@
       "macdBearCross": 1,
       "lsRatioBull": 1,
       "lsRatioExtreme": 1,
-      "basisBack": 0.532,
+      "basisBack": 0.538,
       "takerSell": 1,
-      "btcDomHigh": 1,
+      "btcDomHigh": 1.02,
       "btcDomLow": 1,
-      "volSpike": 0.331,
+      "volSpike": 0.334,
       "mtfAllUp": 0.4,
-      "fgExtremeFear": 0.453,
+      "fgExtremeFear": 0.458,
       "fgFear": 0.3
     },
     "BULL": {
@@ -10711,7 +10711,20 @@
       "correct": null,
       "fwdPrice": null,
       "fwdPct": null
+    },
+    {
+      "ts": 1797523403878,
+      "price": 68456,
+      "dir": "UP",
+      "th": 2.4,
+      "conf": 43,
+      "score": 2.05,
+      "verdict": "🔵 Spekulativno",
+      "graded": false,
+      "correct": null,
+      "fwdPrice": null,
+      "fwdPct": null
     }
   ],
-  "updatedAt": "2026-12-17T14:59:09.570Z"
+  "updatedAt": "2026-12-17T16:03:35.525Z"
 }
