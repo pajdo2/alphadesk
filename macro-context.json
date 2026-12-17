@@ -1,132 +1,167 @@
 {
-    "dxy":  106.35,
-    "changeSummary":  "DXY je blago porastao na 106.35 dok je Fear & Greed neznatno pao s 34 na 32 uz nastavak ETF odljeva i prodajnog pritiska kitova na BTC oko 44.000 USD.",
-    "lastUpdated":  "2026-12-16T14:00:00Z",
+    "dxy":  106.50,
+    "changeSummary":  "Makro slika minimalno poboljšana: Fear & Greed porastao s 32 na 37, BTC se vratio iznad 45.000 USD, ali DXY ostaje povišen na 106.50 uz nastavak hawkiških signala Feda.",
+    "lastUpdated":  "2026-12-17T12:00:00Z",
     "warnings":  {
                      "ACT":  [
+
                              ],
                      "MEME":  [
+
                               ],
                      "ANIME":  [
+
                                ],
                      "XRP":  [
+
                              ],
                      "BNB":  [
+
                              ],
                      "SUI":  [
+
                              ],
                      "AVAX":  [
+
                               ],
                      "PENGU":  [
+
                                ],
                      "BOME":  [
+
                               ],
                      "DOGS":  [
+
                               ],
                      "NOT":  [
+
                              ],
                      "PEOPLE":  [
+
                                 ],
                      "SOL":  [
+
                              ],
                      "ADA":  [
+
                              ],
                      "PNUT":  [
+
                               ],
                      "AIXBT":  [
-                               "Kvantni kriptografski rizik prema NSA upozorenju"
+
                                ],
                      "ETH":  [
-                             "Pad 50% godišnje, najniže u 6 godina"
+                                 "ETH na $1.392 — blizu godišnjeg minimuma"
                              ],
                      "LINK":  [
+
                               ],
                      "PUMP":  [
+
                               ],
                      "TRUMP":  [
-                               "Meme tokeni padaju >10% tjedno"
+
                                ],
                      "BTC":  [
-                             "Spot ETF odljevi se nastavljaju četvrti dan",
-                             "Kitovi prebacuju BTC na burze (281M USD)"
+                                 "DXY na 106.50, hawkiški Fed nastavlja pritiskati BTC"
                              ]
                  },
-    "sp500Ret5d":  -3.0,
-    "fearGreed":  32,
+    "sp500Ret5d":  -2.0,
+    "fearGreed":  37,
     "macroPenalty":  1,
     "catalysts":  {
                       "ACT":  [
+
                               ],
                       "MEME":  [
+
                                ],
                       "ANIME":  [
+
                                 ],
                       "XRP":  [
-                              "RBC patent listing povećava institucionalno povjerenje"
+                                  "Ripple šef bullish, XRP drži podršku iznad ključne zone"
                               ],
                       "BNB":  [
+
                               ],
                       "SUI":  [
+
                               ],
                       "AVAX":  [
+
                                ],
                       "PENGU":  [
+
                                 ],
                       "BOME":  [
+
                                ],
                       "DOGS":  [
+
                                ],
                       "NOT":  [
+                                  "NOT eksplodirao +132% u 24h — masivni spekulativni val"
                               ],
                       "PEOPLE":  [
+
                                  ],
                       "SOL":  [
+
                               ],
                       "ADA":  [
+
                               ],
                       "PNUT":  [
+
                                ],
                       "AIXBT":  [
+
                                 ],
                       "ETH":  [
+
                               ],
                       "LINK":  [
+
                                ],
                       "PUMP":  [
+
                                ],
                       "TRUMP":  [
+
                                 ],
                       "BTC":  [
-                              "BIP 363 prijedlog za privatnost transakcija"
+                                  "Robinhood podnio zahtjev OCC-u za kripto skrbništvo"
                               ]
                   },
     "regime":  "VOLATILE",
     "sentimentScore":  {
-                           "ACT":  -1,
-                           "MEME":  -1,
+                           "ACT":  0,
+                           "MEME":  0,
                            "ANIME":  0,
                            "XRP":  1,
                            "BNB":  0,
                            "SUI":  0,
                            "AVAX":  0,
-                           "PENGU":  -1,
-                           "BOME":  -1,
-                           "DOGS":  -1,
-                           "NOT":  -1,
-                           "PEOPLE":  -1,
+                           "PENGU":  0,
+                           "BOME":  0,
+                           "DOGS":  0,
+                           "NOT":  2,
+                           "PEOPLE":  0,
                            "SOL":  0,
-                           "ADA":  -1,
-                           "PNUT":  -1,
-                           "AIXBT":  -1,
+                           "ADA":  0,
+                           "PNUT":  0,
+                           "AIXBT":  0,
                            "ETH":  -1,
                            "LINK":  0,
-                           "PUMP":  -1,
-                           "TRUMP":  -1,
-                           "BTC":  -1
+                           "PUMP":  0,
+                           "TRUMP":  0,
+                           "BTC":  1
                        },
-    "aiSummary":  "DXY je porastao na 106.35 uz hawkiški Fed i nastavak makro pritiska, dok Fear & Greed indeks ostaje u zoni straha (32) nakon historijskog minimuma od 4 početkom prosinca. BTC se konsolidira oko 44.000 USD uz nastavak ETF odljeva i prodajnog pritiska kitova — bez zaokreta Fed politike daljnji testovi razine 40.000 USD ostaju mogući, a jedini pozitivni signal dolazi od XRP-a uz novi RBC patent.",
+    "aiSummary":  "DXY ostaje povišen na 106.50, blizu 21-mjesečnog maksimuma, uz hawkiški Fed koji nastavlja pritiskati rizičnu imovinu. Fear & Greed indeks blago se oporavio na 37 (strah) u usporedbi s jučerašnjih 32, ali sentiment ostaje negativan uz BTC koji oscilira između 43.000 i 45.000 USD. Bez zaokreta Fed politike i slabljenja dolara daljnja konsolidacija je vjerojatna, dok izolirani signali poput NOT +132% ukazuju na selektivni apetit za rizik.",
     "warActive":  false,
-    "btcDom":  53.5,
-    "stableDom":  8.2,
+    "btcDom":  54.0,
+    "stableDom":  8.0,
     "oil":  84.0
 }
