@@ -10724,7 +10724,20 @@
       "correct": null,
       "fwdPrice": null,
       "fwdPct": null
+    },
+    {
+      "ts": 1797525387643,
+      "price": 45505.91,
+      "dir": "DOWN",
+      "th": 4.42,
+      "conf": 28,
+      "score": -5.73,
+      "verdict": "🔴 Preskoči",
+      "graded": false,
+      "correct": null,
+      "fwdPrice": null,
+      "fwdPct": null
     }
   ],
-  "updatedAt": "2026-12-17T16:03:35.525Z"
+  "updatedAt": "2026-12-17T16:36:33.536Z"
 }
