@@ -483,7 +483,7 @@ html.theme-lift [stroke="#2979ff"]{stroke:#6fa8ff}
    VER se automatski ažurira pre-commit hookom (zamjenjuje svaku pojavu trenutne verzije).
    Za pregled bilo koje teme: dodaj ?theme=0..7 na adresu. */
 (function(){
-  var VER="v5.453";
+  var VER="v5.454";
   var T=[
     {n:"Crna",          d:1,bg:"#000000",s:["#0e0e0e","#161616","#1f1f1f","#282828"],a:[.72,.45,.24]},
     {n:"Bijela",        d:0,bg:"#ffffff",s:["#f3f3f3","#ebebeb","#e2e2e2","#d8d8d8"],a:[.76,.58,.40]},
@@ -529,7 +529,7 @@ html.theme-lift [stroke="#2979ff"]{stroke:#6fa8ff}
 <div class="app">
   <div class="hd">
     <div class="hd-logo">
-      <div class="hd-title">Alpha Desk <span>· 3D</span> <span style="font-size:11px;font-weight:500;color:var(--t3);letter-spacing:.5px;opacity:.7">v5.453</span></div>
+      <div class="hd-title">Alpha Desk <span>· 3D</span> <span style="font-size:11px;font-weight:500;color:var(--t3);letter-spacing:.5px;opacity:.7">v5.454</span></div>
       <div class="hd-status">
         <span class="hd-sub" id="hdsub">Učitavam…</span>
         <span class="hd-claude" id="claude-update" style="display:none;align-items:center;gap:5px">
@@ -854,7 +854,7 @@ function getMemeSYMS(){
 
 // Engine verzija — tag na svaku predikciju za mjerenje win-rate po verziji.
 // Pre-commit hook (sed s/v5.x/.../g) automatski drži ovo u sinku s headerom.
-var APP_VER="v5.453";
+var APP_VER="v5.454";
 
 // Settings
 var settings={minConf:45,targetPct:6,maxRisk:2,minRR:1.2,accountSize:1000,maxRiskPerTrade:1,winThreshold:5,btcDomBlock:57};
@@ -1058,6 +1058,19 @@ function runTests(){
       assertEq(scoreVolumeBoost({ratio: 2}, [], []), 0, "VolBoost: 2x = 0");
       // Null = 0
       assertEq(scoreVolumeBoost(null, [], []), 0, "VolBoost: null = 0");
+    })();
+
+    // ── Backtest: ishod jednog ulaza (prosinac 2026) ─────────────
+    (function(){
+      function K(arr){return arr.map(function(x){return{h:x[0],l:x[1],c:x[2]};});}
+      var up=K([[100,100,100],[103,99,102],[106,101,105],[106,104,105],[106,104,105],[106,104,105]]);
+      assertEq(_btOutcome(up,0,5,4,5),5,"Backtest: cilj +5% dosegnut dan 2 = +5");
+      var dn=K([[100,100,100],[101,98,99],[100,95,96],[100,95,96],[100,95,96],[100,95,96]]);
+      assertEq(_btOutcome(dn,0,5,4,5),-4,"Backtest: stop -4% = -4");
+      var both=K([[100,100,100],[106,95,100],[100,100,100],[100,100,100],[100,100,100],[100,100,100]]);
+      assertEq(_btOutcome(both,0,5,4,5),-4,"Backtest: isti dan cilj i stop = stop (konzervativno)");
+      var flat=K([[100,100,100],[102,99,101],[102,99,101],[102,99,101],[102,99,101],[102,99,102]]);
+      assertNear(_btOutcome(flat,0,5,4,5),2,0.001,"Backtest: ni cilj ni stop = promjena do kraja (+2%)");
     })();
 
     // ── ENTRY-RULE helperi (listopad 2026) ───────────────────────
@@ -5705,9 +5718,161 @@ function hcRules(sorted){
   var h='<div style="background:var(--s1);border:.5px solid var(--sep);border-radius:14px;padding:14px;margin-bottom:12px">';
   h+='<div style="font-size:10px;color:var(--t3);font-weight:700;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px">📏 Po pravilima vs izvan pravila</div>';
   h+='<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">'+_grpCell("Po pravilima",_grpStats(inR))+_grpCell("Izvan pravila",_grpStats(outR))+'</div>';
-  h+='<div style="font-size:10px;color:var(--t4);margin-top:9px;line-height:1.5">Pravila: ne kupuj alt kad BTC dominira (> limit) i ne juri cijenu (ulaz samo na povlačenju). Računaju se tek tradovi zabilježeni od v5.453 (nemaju ih stariji); meme su izuzeti. Dok je svaka skupina ispod ~15 tradova, razliku ne tumači kao dokaz.</div>';
+  h+='<div style="font-size:10px;color:var(--t4);margin-top:9px;line-height:1.5">Pravila: ne kupuj alt kad BTC dominira (> limit) i ne juri cijenu (ulaz samo na povlačenju). Računaju se tek tradovi zabilježeni od v5.454 (nemaju ih stariji); meme su izuzeti. Dok je svaka skupina ispod ~15 tradova, razliku ne tumači kao dokaz.</div>';
   if(!c.length)h+='<div style="font-size:11px;color:var(--warn);margin-top:6px">Još nema zatvorenih tradova s ovom oznakom.</div>';
   h+='</div>';
+  return h;
+}
+
+// ── BACKTEST PRAVILA (prosinac 2026) ─────────────────────────────
+// Provjera pravila ulaza na ~1000 dana povijesti za 40 likvidnih tokena, umjesto čekanja
+// mjesecima na stvarne tradove. Mjera: dosegne li cilj prije stopa u N dana (−0.5% trošak).
+// Podaci se dijele na starije (2/3) i novije (1/3) razdoblje: pravilo vrijedi samo ako
+// pobjeđuje u OBA, inače je vjerojatno slučajnost. Ograničenja: samo dnevne svijeće, nema
+// povijesti BTC dominacije / OI / on-chain / sentimenta; tokeni su "preživjeli" (pristranost naviše).
+var _btOpen=false, _btCache=null;
+var _bt={loading:false,err:null,res:null,tp:null,sl:4,h:5};
+var BT_SYMS=["BTC","ETH","SOL","XRP","BNB","ADA","DOGE","AVAX","LINK","DOT","LTC","BCH","NEAR","ATOM","UNI","AAVE","XLM","HBAR","TRX","SUI","APT","ARB","OP","INJ","FIL","ICP","ETC","RENDER","TIA","SEI","WLD","JUP","ALGO","VET","GRT","SAND","TON","PEPE","ENA","TAO"];
+function _btEma(c,p){var k=2/(p+1),e=c[0],r=[e];for(var i=1;i<c.length;i++){e=c[i]*k+e*(1-k);r.push(e);}return r;}
+function _btSma(c,p){var r=[],s=0;for(var i=0;i<c.length;i++){s+=c[i];if(i>=p)s-=c[i-p];r.push(i>=p-1?s/p:null);}return r;}
+function _btRsi(c,p){var r=[null],g=0,l=0;for(var i=1;i<c.length;i++){var d=c[i]-c[i-1],G=d>0?d:0,L=d<0?-d:0;
+  if(i<=p){g+=G;l+=L;if(i===p){g/=p;l/=p;r.push(100-100/(1+g/(l||1e-9)));}else r.push(null);}
+  else{g=(g*(p-1)+G)/p;l=(l*(p-1)+L)/p;r.push(100-100/(1+g/(l||1e-9)));}}return r;}
+// Ishod jednog ulaza na dan i: +tp ako dosegne cilj prije stopa, −sl ako prvo stop (isti dan = stop,
+// konzervativno), inače promjena do zatvaranja dana i+h. Vraća % prije troška.
+function _btOutcome(k,i,tp,sl,h){
+  var e=k[i].c;
+  for(var j=1;j<=h;j++){var b=k[i+j];if(b.l<=e*(1-sl/100))return -sl;if(b.h>=e*(1+tp/100))return tp;}
+  return (k[i+h].c-e)/e*100;
+}
+function _btLoad(){
+  var k={},done=0;
+  function prog(){var el=document.getElementById("bt-prog");if(el)el.textContent="Učitavam povijest cijena… "+done+"/"+BT_SYMS.length;}
+  var reqs=BT_SYMS.map(function(s){
+    return fetch("https://data-api.binance.vision/api/v3/klines?symbol="+s+"USDT&interval=1d&limit=1000")
+      .then(function(r){return r.ok?r.json():null;})
+      .then(function(a){if(a&&a.length>250)k[s]=a.map(function(x){return{t:x[0],h:+x[2],l:+x[3],c:+x[4],v:+x[5]};});})
+      .catch(function(){}).then(function(){done++;prog();});
+  });
+  var fgReq=fetch("https://api.alternative.me/fng/?limit=0&format=json").then(function(r){return r.json();})
+    .then(function(j){var m={};j.data.forEach(function(x){m[new Date(+x.timestamp*1000).toISOString().slice(0,10)]=+x.value;});return m;})
+    .catch(function(){return null;});
+  return Promise.all(reqs).then(function(){return fgReq;}).then(function(fg){
+    if(!k.BTC||Object.keys(k).length<10)throw new Error("Nije moguće dohvatiti dovoljno povijesti cijena.");
+    return _btPrep(k,fg);
+  });
+}
+function _btPrep(K,FG){
+  var btc=K.BTC, bc=btc.map(function(x){return x.c;}), b200=_btSma(bc,200), bi={};
+  btc.forEach(function(x,i){bi[x.t]=i;});
+  var rows=[];
+  Object.keys(K).forEach(function(s){
+    var k=K[s], c=k.map(function(x){return x.c;}), v=k.map(function(x){return x.v;});
+    var r=_btRsi(c,14), e50=_btEma(c,50), s200=_btSma(c,200), s20=_btSma(c,20), v20=_btSma(v,20);
+    for(var i=200;i<k.length-10;i++){
+      var sd=0;for(var j=i-19;j<=i;j++)sd+=(c[j]-s20[i])*(c[j]-s20[i]);sd=Math.sqrt(sd/20);
+      var b=bi[k[i].t];
+      rows.push({s:s,i:i,t:k[i].t,rsi:r[i],bbLow:c[i]<s20[i]-2*sd,ema50:(c[i]-e50[i])/e50[i]*100,
+        above200:c[i]>s200[i],r7:(c[i]-c[i-7])/c[i-7]*100,vr:v20[i]?v[i]/v20[i]:null,
+        btcAbove200:(b!=null&&b200[b])?bc[b]>b200[b]:null,
+        rs30:(b!=null&&b>=30)?((c[i]-c[i-30])/c[i-30]-(bc[b]-bc[b-30])/bc[b-30])*100:null,
+        fg:FG?FG[new Date(k[i].t).toISOString().slice(0,10)]:null});
+    }
+  });
+  var ts=rows.map(function(x){return x.t;}).sort(function(a,b){return a-b;});
+  var start=btc[200].t, end=btc[btc.length-1].t;
+  function bh(k){var a=k.filter(function(x){return x.t>=start;});return a.length>1?(a[a.length-1].c/a[0].c-1)*100:null;}
+  var alts=Object.keys(K).filter(function(s){return s!=="BTC";}).map(function(s){return bh(K[s]);}).filter(function(x){return x!=null;}).sort(function(a,b){return a-b;});
+  return {K:K,rows:rows,split:ts[Math.floor(ts.length*0.66)],start:start,end:end,
+    btcBH:bh(btc),altMed:alts[Math.floor(alts.length/2)],altUp:alts.filter(function(x){return x>0;}).length,altN:alts.length};
+}
+var BT_CONDS=[
+  ["Nasumičan ulaz (mjerilo)",function(){return true;}],
+  ["Pravilo engine-a: ulaz na povlačenju (RSI<45 ili ispod donje BB)",function(x){return x.rsi<45||x.bbLow;}],
+  ["Pravilo engine-a: nije pregrijano (RSI<65, <6% iznad EMA50)",function(x){return x.rsi<65&&x.ema50<6;}],
+  ["Oba pravila engine-a zajedno",function(x){return (x.rsi<45||x.bbLow)&&x.rsi<65&&x.ema50<6;}],
+  ["Jako preprodano (RSI<30)",function(x){return x.rsi<30;}],
+  ["Ispod donje Bollinger trake",function(x){return x.bbLow;}],
+  ["Token u uzlaznom trendu (iznad SMA200)",function(x){return x.above200;}],
+  ["BTC u uzlaznom trendu (iznad SMA200)",function(x){return x.btcAbove200===true;}],
+  ["Ekstremni strah (F&G<25)",function(x){return x.fg!=null&&x.fg<25;}],
+  ["Pohlepa (F&G>70)",function(x){return x.fg!=null&&x.fg>70;}],
+  ["Skok volumena (>2× prosjeka)",function(x){return x.vr>2;}],
+  ["Jači od BTC-a zadnjih 30 dana",function(x){return x.rs30!=null&&x.rs30>5;}],
+  ["Slabiji od BTC-a zadnjih 30 dana",function(x){return x.rs30!=null&&x.rs30<-5;}],
+  ["Pao >15% u zadnjih 7 dana",function(x){return x.r7<-15;}]
+];
+function _btSim(){
+  var C=_btCache, tp=_bt.tp||winThreshold(), sl=_bt.sl, h=_bt.h, COST=0.5;
+  var out=BT_CONDS.map(function(){return{tr:{n:0,s:0,w:0},te:{n:0,s:0,w:0}};});
+  C.rows.forEach(function(x){
+    var ret=null;
+    BT_CONDS.forEach(function(cd,ci){
+      if(!cd[1](x))return;
+      if(ret===null)ret=_btOutcome(C.K[x.s],x.i,tp,sl,h);
+      var o=x.t<C.split?out[ci].tr:out[ci].te; o.n++; o.s+=ret-COST; if(ret>=tp)o.w++;
+    });
+  });
+  _bt.res=out.map(function(o){
+    function f(q){return q.n?{n:q.n,exp:q.s/q.n,hit:q.w/q.n*100}:null;}
+    return {tr:f(o.tr),te:f(o.te)};
+  });
+  _bt.paramsUsed={tp:tp,sl:sl,h:h};
+}
+function runRuleBacktest(){ // NE "runBacktest": to ime već nosi stariji backtest (processBacktest) niže u datoteci
+  if(_bt.loading)return;
+  _bt.err=null;
+  if(_btCache){_btSim();render();return;}
+  _bt.loading=true;render();
+  _btLoad().then(function(c){_btCache=c;_btSim();})
+    .catch(function(e){_bt.err=String(e&&e.message||e);})
+    .then(function(){_bt.loading=false;render();});
+}
+function setBtParam(k,v){_bt[k]=parseFloat(v);if(_btCache){_btSim();render();}}
+function hcBacktest(){
+  var h='<div style="margin-bottom:10px">';
+  h+='<div onclick="_btOpen=!_btOpen;render()" style="display:flex;align-items:center;justify-content:space-between;cursor:pointer;background:var(--s2);border-radius:10px;padding:10px 14px">';
+  h+='<span style="font-size:11px;font-weight:700;color:var(--t2);letter-spacing:.04em">🧪 Backtest pravila</span>';
+  h+='<span style="font-size:11px;color:var(--t3)">'+(_btOpen?"▲ sakrij":"▾ provjeri pravila na ~1000 dana povijesti")+'</span></div>';
+  if(!_btOpen)return h+'</div>';
+  var tp=_bt.tp||winThreshold();
+  function sel(key,val,opts,suf){
+    return '<select onchange="setBtParam(\''+key+'\',this.value)" style="background:var(--s2);color:var(--t1);border:.5px solid var(--sep);border-radius:8px;padding:5px 6px;font:inherit;font-size:12px">'
+      +opts.map(function(o){return '<option value="'+o+'"'+(o==val?' selected':'')+'>'+o+suf+'</option>';}).join('')+'</select>';
+  }
+  h+='<div style="background:var(--s1);border:.5px solid var(--sep);border-radius:0 0 12px 12px;padding:12px 14px">';
+  h+='<div style="font-size:11px;color:var(--t3);line-height:1.5;margin-bottom:10px">Za svaki dan i 40 tokena: bi li kupnja dosegla cilj prije stopa? Pravilo ima prednost samo ako je bolje i u starijem i u novijem razdoblju.</div>';
+  h+='<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:12px;color:var(--t2);margin-bottom:10px">';
+  h+='Cilj '+sel("tp",tp,[3,5,8,10,15],"%")+' Stop '+sel("sl",_bt.sl,[3,4,6,8,10],"%")+' u '+sel("h",_bt.h,[3,5,7,10]," dana");
+  h+='<button onclick="runRuleBacktest()" '+(_bt.loading?'disabled ':'')+'style="margin-left:auto;padding:7px 14px;border-radius:9px;border:none;background:var(--info);color:#fff;font:inherit;font-size:12px;font-weight:700;cursor:pointer">'+(_bt.loading?"⏳ Računam…":(_btCache?"↻ Ponovi":"▶ Pokreni"))+'</button></div>';
+  if(_bt.loading)h+='<div id="bt-prog" style="font-size:11px;color:var(--t3)">Učitavam povijest cijena…</div>';
+  if(_bt.err)h+='<div style="font-size:11px;color:var(--bear)">⚠️ '+_bt.err+'</div>';
+  if(_bt.res&&_btCache){
+    var C=_btCache, R=_bt.res, base=R[0], P=_bt.paramsUsed;
+    function d(t){return new Date(t).toLocaleDateString("hr-HR",{month:"short",year:"numeric"});}
+    function pct(v){return (v>=0?"+":"")+v.toFixed(2)+"%";}
+    var stale=P.tp!==tp||P.sl!==_bt.sl||P.h!==_bt.h;
+    h+='<div style="font-size:11px;color:var(--t3);line-height:1.55;margin-bottom:8px">Razdoblje '+d(C.start)+' – '+d(C.end)+' · starije do '+d(C.split)+', novije poslije · '+C.rows.length.toLocaleString("hr-HR")+' primjera · trošak 0.5% po tradu'+(stale?' · <span style="color:var(--warn)">promijenjeni parametri, pritisni ↻</span>':'')+'<br>';
+    h+='Tržište u tom razdoblju: BTC <strong style="color:'+(C.btcBH>=0?"var(--bull)":"var(--bear)")+'">'+(C.btcBH>=0?"+":"")+C.btcBH.toFixed(0)+'%</strong>, prosječni alt <strong style="color:'+(C.altMed>=0?"var(--bull)":"var(--bear)")+'">'+(C.altMed>=0?"+":"")+C.altMed.toFixed(0)+'%</strong> ('+C.altUp+' od '+C.altN+' u plusu)</div>';
+    var edges=[];
+    R.forEach(function(r,i){
+      var lbl=BT_CONDS[i][0], v, col;
+      if(!r.tr||!r.te||r.tr.n<100||r.te.n<100){v="premalo podataka";col="var(--t4)";}
+      else if(i>0&&r.tr.exp>0&&r.te.exp>0){v="✅ ima prednost";col="var(--bull)";edges.push(lbl);}
+      else if(i>0&&r.tr.exp>base.tr.exp+0.2&&r.te.exp>base.te.exp+0.2){v="🟡 bolje od nasumičnog, ali gubi";col="var(--warn)";}
+      else if(i===0){v="mjerilo";col="var(--t3)";}
+      else {v="⚪ nema prednosti";col="var(--t3)";}
+      function cell(q){return q?'<span style="color:'+(q.exp>0?"var(--bull)":"var(--bear)")+';font-weight:700">'+pct(q.exp)+'</span> <span style="color:var(--t4)">('+q.hit.toFixed(0)+'% pog. · '+q.n+')</span>':'—';}
+      h+='<div style="padding:8px 0;border-top:.5px solid var(--sep);'+(i===0?'background:rgba(var(--ink),.03);':'')+'">';
+      h+='<div style="display:flex;justify-content:space-between;gap:8px;font-size:12px"><span style="color:var(--t1);font-weight:'+(i===0?'700':'600')+'">'+lbl+'</span><span style="color:'+col+';font-size:11px;white-space:nowrap">'+v+'</span></div>';
+      h+='<div style="font-size:11px;color:var(--t3);margin-top:3px">Starije '+cell(r.tr)+' · Novije '+cell(r.te)+'</div></div>';
+    });
+    h+='<div style="font-size:11px;margin-top:10px;line-height:1.5;color:'+(edges.length?"var(--bull)":"var(--warn)")+'">'+(edges.length
+      ?'✅ Prednost u oba razdoblja: '+edges.join(", ")+'. Provjeri i s drugim ciljem/stopom prije nego mu vjeruješ.'
+      :'⚠️ Nijedan uvjet nije pozitivan u oba razdoblja. S ovim ciljem i stopom ovi signali ne daju pouzdanu prednost za kupnju — u takvom tržištu najbolje je trgovati malo ili nikako.')+'</div>';
+    h+='<div style="font-size:10px;color:var(--t4);margin-top:8px;line-height:1.5">Brojke = prosječni rezultat po tradu nakon troška (u zagradi % pogodaka ≥ cilja i broj primjera). Ograničenja: samo dnevne svijeće; nema povijesti BTC dominacije, OI-ja, on-chain ni sentimenta; tokeni su oni koji danas postoje (rezultati su zato malo bolji od stvarnosti); isti dan cilj i stop = računa se stop.</div>';
+  }
+  h+='</div></div>';
   return h;
 }
 
@@ -6792,6 +6957,7 @@ function rTracker(){
     // ── 2. MINI GRAFIKON USPJEŠNOSTI ──────────────────────────────
     h+=hcNewVersion();
     h+=renderMiniSuccessChart(sortedClosed);
+    h+=hcBacktest();
 
     // ── 3. KORELACIJA UPOZORENJE (samo kad relevantno) ─────────────
     if(allActive.length>=3){
@@ -10657,7 +10823,7 @@ function disableNotifs(){
   showToast("Notifikacije isključene");render();
 }
 
-// emitEntryNotif uklonjen (v5.453) — korisnik želi SAMO 2 notif tipa (profit exit + bear reversal).
+// emitEntryNotif uklonjen (v5.454) — korisnik želi SAMO 2 notif tipa (profit exit + bear reversal).
 // Bila mrtva funkcija (nula poziva); uklonjena da se ne može slučajno ponovno spojiti.
 
 // ── EXIT NOTIFICATION — SAMO 2 TIPA (po korisnikovom zahtjevu) ──
