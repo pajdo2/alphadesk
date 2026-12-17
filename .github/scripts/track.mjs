@@ -54,6 +54,23 @@ async function main() {
     console.log('Nema tracker.json ili predictions niza — izlazim.');
     return;
   }
+  // Ukloni duplikate (isti sym + isti ulaz + vrijeme unutar 60 s) — viseklik na "Prati" je ranije
+  // bilježio isti trade 2-3x. Isto radi i app (dedupePreds); ovdje cistimo i sam tracker.json.
+  {
+    const seen = [], out = [];
+    const byId = [...data.predictions].filter(Boolean).sort((a, b) => (parseInt(a.id) || 0) - (parseInt(b.id) || 0));
+    for (const p of byId) {
+      const ts = p.timestamp || parseInt(p.id) || 0;
+      if (seen.some(s => s.sym === p.sym && s.entry === p.entry && Math.abs(s.ts - ts) < 60000)) continue;
+      seen.push({ sym: p.sym, entry: p.entry, ts }); out.push(p);
+    }
+    if (out.length !== data.predictions.length) {
+      console.log(`Uklonjeno duplikata: ${data.predictions.length - out.length}`);
+      data.predictions = out.sort((a, b) => (parseInt(b.id) || 0) - (parseInt(a.id) || 0));
+      data.updatedAt = new Date().toISOString();
+      fs.writeFileSync(FILE, JSON.stringify(data, null, 2));
+    }
+  }
   const active = data.predictions.filter(p => p && p.status === 'AKTIVAN');
   if (!active.length) { console.log('Nema aktivnih predikcija.'); return; }
   console.log(`Aktivnih predikcija: ${active.length}`);
