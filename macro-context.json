@@ -1,6 +1,6 @@
 {
-    "dxy":  106.50,
-    "changeSummary":  "Makro slika minimalno poboljšana: Fear & Greed porastao s 32 na 37, BTC se vratio iznad 45.000 USD, ali DXY ostaje povišen na 106.50 uz nastavak hawkiških signala Feda.",
+    "dxy":  106.20,
+    "changeSummary":  "Fear & Greed indeks drastično pao s 37 na 8 (Ekstremni strah), DXY blago korigirao na 106.20, ali BTC se oporavio na $45.5k od nedavnih minimuma.",
     "lastUpdated":  "2026-12-17T12:00:00Z",
     "warnings":  {
                      "ACT":  [
@@ -40,7 +40,7 @@
 
                                 ],
                      "SOL":  [
-
+                             "Kvantna prijetnja Alpenglow protokolu - dugorocni rizik"
                              ],
                      "ADA":  [
 
@@ -52,7 +52,7 @@
 
                                ],
                      "ETH":  [
-                                 "ETH na $1.392 — blizu godišnjeg minimuma"
+                             "USDT prestizao ETH po trzisnoj kapitalizaciji"
                              ],
                      "LINK":  [
 
@@ -64,12 +64,13 @@
 
                                ],
                      "BTC":  [
-                                 "DXY na 106.50, hawkiški Fed nastavlja pritiskati BTC"
+                             "ETF odljevi nastavljaju rasti unatoc reboundu",
+                             "Moguci retest $42k razine uz pad likvidnosti"
                              ]
                  },
-    "sp500Ret5d":  -2.0,
-    "fearGreed":  37,
-    "macroPenalty":  1,
+    "sp500Ret5d":  -3.2,
+    "fearGreed":  8,
+    "macroPenalty":  0,
     "catalysts":  {
                       "ACT":  [
 
@@ -81,10 +82,10 @@
 
                                 ],
                       "XRP":  [
-                                  "Ripple šef bullish, XRP drži podršku iznad ključne zone"
+                              "XRP +3.6% uz jak volumen, nastavak trzisnog oporavka"
                               ],
                       "BNB":  [
-
+                              "BNB +2.3% dnevni rast"
                               ],
                       "SUI":  [
 
@@ -102,13 +103,13 @@
 
                                ],
                       "NOT":  [
-                                  "NOT eksplodirao +132% u 24h — masivni spekulativni val"
+
                               ],
                       "PEOPLE":  [
 
                                  ],
                       "SOL":  [
-
+                              "SOL +3.5%, prijedlog kvantne otpornosti SIMD-0772"
                               ],
                       "ADA":  [
 
@@ -120,7 +121,7 @@
 
                                 ],
                       "ETH":  [
-
+                              "ETH +4.2% uz porast kupovnog pritiska"
                               ],
                       "LINK":  [
 
@@ -132,7 +133,7 @@
 
                                 ],
                       "BTC":  [
-                                  "Robinhood podnio zahtjev OCC-u za kripto skrbništvo"
+                              "BTC rebound od $42.6k na $45.5k, +3.6% u 24h"
                               ]
                   },
     "regime":  "VOLATILE",
@@ -141,25 +142,25 @@
                            "MEME":  0,
                            "ANIME":  0,
                            "XRP":  1,
-                           "BNB":  0,
+                           "BNB":  1,
                            "SUI":  0,
                            "AVAX":  0,
                            "PENGU":  0,
                            "BOME":  0,
                            "DOGS":  0,
-                           "NOT":  2,
+                           "NOT":  0,
                            "PEOPLE":  0,
-                           "SOL":  0,
+                           "SOL":  1,
                            "ADA":  0,
                            "PNUT":  0,
                            "AIXBT":  0,
-                           "ETH":  -1,
+                           "ETH":  1,
                            "LINK":  0,
                            "PUMP":  0,
                            "TRUMP":  0,
-                           "BTC":  1
+                           "BTC":  0
                        },
-    "aiSummary":  "DXY ostaje povišen na 106.50, blizu 21-mjesečnog maksimuma, uz hawkiški Fed koji nastavlja pritiskati rizičnu imovinu. Fear & Greed indeks blago se oporavio na 37 (strah) u usporedbi s jučerašnjih 32, ali sentiment ostaje negativan uz BTC koji oscilira između 43.000 i 45.000 USD. Bez zaokreta Fed politike i slabljenja dolara daljnja konsolidacija je vjerojatna, dok izolirani signali poput NOT +132% ukazuju na selektivni apetit za rizik.",
+    "aiSummary":  "DXY se blago povukao na 106.20 s 21-mjesecnog maksimuma od 106.65, no Fed nastavlja signalizirati daljnje povisenje kamatnih stopa uz stalnu podrsku dolaru. Fear & Greed indeks dostigao je ekstremni minimum od 8, odrazavajuci panicnu prodaju u prosincu nakon BTC-ovog pada na ispod $41k. BTC se oporavio na $45.5k, ali bez zaokreta monetarne politike i slabljenja dolara, daljnja volatilnost i moguc retest nizih razina ostaju vjerojatni.",
     "warActive":  false,
     "btcDom":  54.0,
     "stableDom":  8.0,
