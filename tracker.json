@@ -15,10 +15,10 @@
       "stop": 0.205737,
       "conf": 55,
       "targetPct": 8,
-      "status": "AKTIVAN",
-      "closePrice": null,
-      "closePct": null,
-      "autoClose": false,
+      "status": "PROMAŠAJ",
+      "closePrice": 0.203,
+      "closePct": -4.29,
+      "autoClose": true,
       "engineVer": "v5.452",
       "d1Hit": false,
       "d2Hit": false,
@@ -28,8 +28,10 @@
       ],
       "peakPrice": 0.2134,
       "peakPct": 0.61,
-      "maePrice": 0.2115,
-      "maePct": -0.28
+      "maePrice": 0.203,
+      "maePct": -4.29,
+      "closeReason": "🛑 Stop-loss (24/7)",
+      "closedAt": 1797601886807
     },
     {
       "id": "1796283238056",
@@ -10739,5 +10741,5 @@
       "fwdPct": null
     }
   ],
-  "updatedAt": "2026-12-17T16:37:23.192Z"
+  "updatedAt": "2026-12-18T13:51:26.808Z"
 }
