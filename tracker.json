@@ -10748,10 +10748,10 @@
       "conf": 42,
       "score": 1.65,
       "verdict": "🔵 Spekulativno",
-      "graded": false,
-      "correct": null,
-      "fwdPrice": null,
-      "fwdPct": null
+      "graded": true,
+      "correct": false,
+      "fwdPrice": 68456,
+      "fwdPct": 0
     },
     {
       "ts": 1797851303686,
@@ -10765,7 +10765,46 @@
       "correct": null,
       "fwdPrice": null,
       "fwdPct": null
+    },
+    {
+      "ts": 1797925013551,
+      "price": 68456,
+      "dir": "NEUTRAL",
+      "th": 2.4,
+      "conf": 40,
+      "score": 0.85,
+      "verdict": "🔵 Spekulativno",
+      "graded": false,
+      "correct": null,
+      "fwdPrice": null,
+      "fwdPct": null
+    },
+    {
+      "ts": 1797931480359,
+      "price": 68456,
+      "dir": "DOWN",
+      "th": 2.4,
+      "conf": 31,
+      "score": -2.98,
+      "verdict": "🔴 Preskoči",
+      "graded": false,
+      "correct": null,
+      "fwdPrice": null,
+      "fwdPct": null
+    },
+    {
+      "ts": 1797935609865,
+      "price": 45650.38,
+      "dir": "UP",
+      "th": 4.99,
+      "conf": 49,
+      "score": 2.67,
+      "verdict": "🟡 Oprez",
+      "graded": false,
+      "correct": null,
+      "fwdPrice": null,
+      "fwdPct": null
     }
   ],
-  "updatedAt": "2026-12-21T11:08:26.688Z"
+  "updatedAt": "2026-12-22T10:33:32.866Z"
 }
