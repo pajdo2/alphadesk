@@ -10787,10 +10787,10 @@
       "conf": 31,
       "score": -2.98,
       "verdict": "🔴 Preskoči",
-      "graded": false,
-      "correct": null,
-      "fwdPrice": null,
-      "fwdPct": null
+      "graded": true,
+      "correct": false,
+      "fwdPrice": 68456,
+      "fwdPct": 0
     },
     {
       "ts": 1797935609865,
@@ -10800,10 +10800,10 @@
       "conf": 49,
       "score": 2.67,
       "verdict": "🟡 Oprez",
-      "graded": false,
-      "correct": null,
-      "fwdPrice": null,
-      "fwdPct": null
+      "graded": true,
+      "correct": true,
+      "fwdPrice": 68456,
+      "fwdPct": 49.96
     },
     {
       "ts": 1798011694805,
@@ -10830,7 +10830,20 @@
       "correct": null,
       "fwdPrice": null,
       "fwdPct": null
+    },
+    {
+      "ts": 1798067308161,
+      "price": 68456,
+      "dir": "NEUTRAL",
+      "th": 2.4,
+      "conf": 41,
+      "score": 1.05,
+      "verdict": "🔵 Spekulativno",
+      "graded": false,
+      "correct": null,
+      "fwdPrice": null,
+      "fwdPct": null
     }
   ],
-  "updatedAt": "2026-12-23T08:30:11.420Z"
+  "updatedAt": "2026-12-23T23:08:31.260Z"
 }
